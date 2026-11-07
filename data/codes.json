@@ -1,6 +1,6 @@
 {
- "asOf": "2026-10-31",
- "lastChecked": "2026-10-31",
+ "asOf": "2026-11-07",
+ "lastChecked": "2026-11-07",
  "howToRedeem": [
   "There is no code box inside the game (removed in Dec 2020). Codes are redeemed on Lilith's web portal.",
   "In AFK Arena, tap your avatar (top-left) and copy your UID, the number shown under your player name. Classic and Companions accounts have different UIDs.",
@@ -138,7 +138,7 @@
    "rewards": null,
    "firstSeen": "2026-09-03",
    "expires": "2026-10-31",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://boostbot.org/blog/afk-arena-codes/",
     "https://www.mrguider.org/codes/afk-arena-codes/",
@@ -154,7 +154,7 @@
    "rewards": null,
    "firstSeen": "2026-09-03",
    "expires": "2026-10-31",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://boostbot.org/blog/afk-arena-codes/",
     "https://www.mrguider.org/codes/afk-arena-codes/",
@@ -170,7 +170,7 @@
    "rewards": null,
    "firstSeen": "2026-08-19",
    "expires": "2026-10-31",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://boostbot.org/blog/afk-arena-codes/",
     "https://www.mrguider.org/codes/afk-arena-codes/",
@@ -185,7 +185,7 @@
    "rewards": null,
    "firstSeen": "2026-08-19",
    "expires": "2026-10-31",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://boostbot.org/blog/afk-arena-codes/",
     "https://www.mrguider.org/codes/afk-arena-codes/",

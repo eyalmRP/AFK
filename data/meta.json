@@ -1,8 +1,8 @@
 {
- "asOf": "2026-10-31",
- "nextUpdate": "2026-11-07",
+ "asOf": "2026-11-07",
+ "nextUpdate": "2026-11-14",
  "gameVersion": "v1.206 (Oct 29, 2026)",
- "summary": "End of October 2026. Two Graveborn heroes arrived this month: Awakened Theowyn (v1.205, around Oct 20) and Greisman - Endless Pursuit, a Mage who weakens enemies and passes their stats to allies (v1.206, Oct 29); neither is rated by a tier list yet. Envydiel, Liberta and Palmer are still S+ on every recent list, with Hybris, Sung Jinwoo, Daemia, Ivan and Rosaline close behind. New this week: community teams for Cursed Realm (boss Idre), Treasure Scramble (Pure Realm debuff) and the current Nightmare Corridor rotation, from Manuel Alcayaga's Oct 2026 guides.",
+ "summary": "Early November 2026. No new patch since v1.206 (Oct 29, Greisman), and Greisman now has his game data and portrait. Envydiel, Liberta and Palmer are still S+ on every recent list. Manuel Alcayaga's October usage tier list (2,000 players' Nightmare Corridor, Cursed Realm and Treasure Scramble teams) is in: it rates Awakened Theowyn A, and every hero it shows now carries its usage grade, though usage only sets a tier where no other list rates the hero. Cursed Realm's boss this week is Dune Destroyer (no healing, shields matter); its six community teams replace last week's Idre teams.",
  "mustBuild": [
   "envydiel",
   "liberta",
@@ -16,6 +16,10 @@
   "sung-jinwoo"
  ],
  "metaShifts": [
+  {
+   "date": "2026-11",
+   "text": "Cursed Realm boss Dune Destroyer (Crystallized: no healing, shields 70% stronger, heroes without a shield deal much less damage). Manuel Alcayaga's October usage list has Elthara, Dracula, Athena, Hybris, Lan, Thalassa and Velufira in its top tier."
+  },
   {
    "date": "2026-10",
    "text": "v1.205 (around Oct 20): Awakened Theowyn (Graveborn). v1.206 (Oct 29): Greisman - Endless Pursuit, an Intelligence Mage (Graveborn) who deciphers enemies, lowers their attributes and transfers them to allies, plus Ghoulish Gallery West Zone collections. Cursed Realm's boss is Idre, who blocks ultimates and rewards normal attacks."
@@ -71,12 +75,12 @@
   "Signature Item caps: patch 1.134 raised the cap to +50, but some 2025 guides still stop at +40. Check in game.",
   "Seraphic Tide (Support artifact) has no effect text or rating yet.",
   "Beast ratings come from one overall tier list (AFK Global, Oct 22 2026). PvE, PvP and boss grades only differ where a guide says a beast stands out in that mode, and beast picks per Nightmare Corridor comp could not be read. Bosses ratings now come from the r/afkarena usage tier list (Sept 2026) where it lists the beast.",
-  "113 heroes were missing from the tier lists as first read. 109 now have ratings from AFK Global's list and Pocket Tactics (Apr 30, 2026). AFK Global's list (page dated Oct 3) is AllClash's Aug 20, 2026 list with the bottom two tiers relabelled (AllClash C+ and C shown as C and D), so it counts as one source with AllClash. AllClash's A+ counts as A. Kafka Hibino is A from the r/afkarena usage tier list's notes (its full list is an image not read yet). Awakened Theowyn, Kikoru Shinomiya, Oren and Greisman are not rated by any list yet and count as B in team building. AllClash's list (title updated about Oct 29 \"with Awakened Theowyn\") now includes her, but its grade could not be read: AllClash blocks scripts, so a PDF or copy of the page from the user would fill it in.",
+  "113 heroes were missing from the tier lists as first read. 109 now have ratings from AFK Global's list and Pocket Tactics (Apr 30, 2026). AFK Global's list (page dated Oct 3) is AllClash's Aug 20, 2026 list with the bottom two tiers relabelled (AllClash C+ and C shown as C and D), so it counts as one source with AllClash. AllClash's A+ counts as A. Kafka Hibino is A from the r/afkarena usage tier list's notes (its full list is an image not read yet). Kikoru Shinomiya, Oren and Greisman are not rated by any list yet and count as B in team building. Awakened Theowyn is A from the October usage tier list only; AllClash's list now includes her too, but its grade could not be read (AllClash blocks scripts; a PDF or copy of the page from the user would fill it in).",
   "Counter data (which heroes beat which) exists for almost no hero this week, so the counter builds your strongest team for the mode, adjusted for faction advantage, and says so on the result. AllClash's C+ and C tiers both count as C.",
   "afk.guide's 2026 PvP and Legends Championship pages list teams but say nothing about which team beats which; its counter guides date from 2020 and 2023 and are not used. Its January 2026 Legends Championship guide (22 teams) is left out in favour of Groody's October 2026 one. Arena of Heroes now has afk.guide's eight full PvP lineups (June 2026) in place of the partial cores; positions are inferred.",
   "Team-vs-team results come from Groody's Legends Championship guides on r/afkarena (May to October 2026; for most older guides only the first gallery image could be read) and the 'Counter a team' thread (Sep 30 2026). Results the author or a player tested count fully, commenters' suggestions half. Opinions and 'beats every team' claims are not used.",
-  "Greisman (v1.206, Oct 29) was added by hand from the in-game patch notes: the game data the roster sync reads doesn't have him yet, so he has no portrait and only the patch notes' one-line kit. The sync links him once the data has him.",
-  "This week afk.global, MrGuider, LOLVVV and BoostBot pages could not be opened from the update environment (their hosts don't resolve), so patch and code checks relied on search summaries and r/afkarena. Groody's Oct 25 Nightmare Corridor profiles and TheAFKGuys' Treasure Scramble debuff guide were found but not read yet."
+  "Greisman (v1.206, Oct 29) has his game data and portrait now, but no tier list rates him yet and his kit is only the patch notes' one line.",
+  "Pages on afk.global, MrGuider, LOLVVV and BoostBot can't be opened from the update environment (their hosts don't resolve), so patch and code checks rely on search summaries and r/afkarena. One hero in the October usage tier list (row E) could not be matched to a portrait and was left out. Groody's Nightmare Corridor profiles and Cursed Realm guide, and TheAFKGuys' Treasure Scramble guides (Pure Realm, Swap) were found but not read; the Treasure Scramble teams cover the Pure Realm debuff only."
  ],
  "limits": {
   "level": 800,
@@ -842,9 +846,25 @@
    "url": "https://www.reddit.com/r/afkarena/comments/1xhhy7n/oct_29_patch_notes/",
    "date": "2026-10-28",
    "kind": "patch"
+  },
+  {
+   "id": "redditusage-oct",
+   "name": "r/afkarena - Usage Tierlist & Hero Investments October 2026 (ManuelAlcayaga)",
+   "url": "https://www.reddit.com/r/afkarena/comments/1xlsrfn/usage_tierlist_hero_investments_october_2026/",
+   "date": "2026-11-02",
+   "kind": "tiers"
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-07",
+   "changes": [
+    "Greisman linked to the game data, with his portrait.",
+    "Manuel Alcayaga's October usage tier list read for 88 heroes: each now shows its usage grade, and Awakened Theowyn is rated A from it. Usage only sets a tier where no other list rates the hero, since it shows what top players use, not what is strongest.",
+    "Cursed Realm: six teams for this week's boss Dune Destroyer, and its mechanic, replace last week's Idre teams. AI lineups recalculated.",
+    "Codes: no new codes; the four that expired on Oct 31 are marked expired."
+   ]
+  },
   {
    "date": "2026-10-31",
    "changes": [

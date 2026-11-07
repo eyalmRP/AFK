@@ -30,7 +30,8 @@
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -145,7 +146,8 @@
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: A-tier",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (live list, Oct 2026)",
+    "redditusage": "E usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -216,7 +218,8 @@
    },
    "raw": {
     "driffle": "S (DPS / utility)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -475,7 +478,8 @@
    },
    "raw": {
     "allclash": "S (live list, Oct 2026)",
-    "pocketgamer": "General SS"
+    "pocketgamer": "General SS",
+    "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -510,7 +514,8 @@
    },
    "raw": {
     "driffle": "S (control / debuffs); #9 in its boss-damage ranking",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "E usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -583,7 +588,8 @@
     "afkguide": "Celestial guide v1.197: S-tier",
     "rosenberry": "PvP S+ ('Dimensional team')",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -656,7 +662,8 @@
     "allclash": "S+ (live list, Oct 2026)",
     "driffle": "S+ (in its PvP team)",
     "pockettactics": "SS",
-    "afkguide": "Celestial guide v1.197: S-tier"
+    "afkguide": "Celestial guide v1.197: S-tier",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -732,7 +739,8 @@
    "raw": {
     "driffle": "S (mage / burst DPS)",
     "rosenberry": "PvP S+",
-    "allclash": "A+ (live list, Oct 2026); earlier: Awakened priority #2 (after Envydiel)"
+    "allclash": "A+ (live list, Oct 2026); earlier: Awakened priority #2 (after Envydiel)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -836,7 +844,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -870,7 +879,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -939,7 +949,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -974,7 +985,8 @@
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1009,7 +1021,8 @@
    },
    "raw": {
     "pockettactics": "SS",
-    "allclash": "S+ (live list, Oct 2026)"
+    "allclash": "S+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1046,7 +1059,8 @@
     "boss": "S"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026)"
+    "allclash": "S (live list, Oct 2026)",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -1081,7 +1095,8 @@
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1116,7 +1131,8 @@
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1150,7 +1166,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -1286,11 +1303,15 @@
    "counteredBy": [],
    "investment": null,
    "modes": [],
-   "tiers": {},
-   "raw": {},
-   "consensus": null,
+   "tiers": {
+    "overall": "A"
+   },
+   "raw": {
+    "redditusage": "A usage (Oct 2026)"
+   },
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": null,
+   "tierNote": "Rated 2026-11-07: A on Manuel Alcayaga's r/afkarena usage tier list (October 2026), the only list that rates her so far. AllClash's list now includes her too, but its grade could not be read.",
    "gameId": 258
   },
   {
@@ -1321,7 +1342,8 @@
    },
    "raw": {
     "afkguide": "Graveborn guide: S-tier",
-    "allclash": "S (live list, Oct 2026)"
+    "allclash": "S (live list, Oct 2026)",
+    "redditusage": "E usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1392,7 +1414,8 @@
    "raw": {
     "afkguide": "Draconis guide v1.191: S-tier ('top-tier buffer across all game modes')",
     "driffle": "A (support / utility)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1498,7 +1521,8 @@
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1720,7 +1744,8 @@
     "allclash": "S+ (live list, Oct 2026)",
     "driffle": "S+",
     "pockettactics": "SS (top-tier pick)",
-    "afkguide": "Celestial guide v1.197: S-tier; Meta in most modes"
+    "afkguide": "Celestial guide v1.197: S-tier; Meta in most modes",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1790,7 +1815,8 @@
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1825,7 +1851,8 @@
     "overall": "B"
    },
    "raw": {
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -1968,7 +1995,8 @@
    "raw": {
     "pocketgamer": "General SS, PvE SS (PvP SS appeared in one snippet only, so it is not counted)",
     "afkguide": "Celestial guide v1.197: B-tier",
-    "allclash": "S (live list, Oct 2026)"
+    "allclash": "S (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -2004,7 +2032,8 @@
    },
    "raw": {
     "allclash": "A+ (live list, Oct 2026)",
-    "afkguide": "Draconis guide v1.191: S-tier"
+    "afkguide": "Draconis guide v1.191: S-tier",
+    "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -2115,7 +2144,8 @@
     "allclash": "S+ (live list, Oct 2026)",
     "driffle": "S+ (DPS / damage dealer)",
     "afkguide": "Hypogean guide v1.194: S-tier; 'strongest DPS hero in the entire game, great on literally all game modes'",
-    "rosenberry": "PvP S+ (core of 'Dimensional team')"
+    "rosenberry": "PvP S+ (core of 'Dimensional team')",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -2431,7 +2461,8 @@
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: B-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -2502,7 +2533,8 @@
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -2606,7 +2638,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -2641,7 +2674,8 @@
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -2728,7 +2762,7 @@
    "release": "2026-10",
    "awakened": false,
    "isNew": true,
-   "img": null,
+   "img": "img/heroes/greisman.webp",
    "roles": [
     "debuffer",
     "buffer"
@@ -2745,8 +2779,8 @@
    "raw": {},
    "consensus": null,
    "trend": null,
-   "tierNote": "New Graveborn Mage from the Oct 29, 2026 patch (v1.206). Not rated by any list yet; counts as B in team building. Added by hand from the patch notes: the game data the roster sync reads doesn't have him yet, so there is no portrait.",
-   "gameId": null
+   "tierNote": "New Graveborn Mage from the Oct 29, 2026 patch (v1.206). Not rated by any list yet; counts as B in team building. Added by hand from the patch notes, then linked to the game data on Nov 7.",
+   "gameId": 259
   },
   {
    "id": "grezhul",
@@ -2778,7 +2812,8 @@
    "raw": {
     "pocketgamer": "Bosses SS ('ideal tank for boss encounters')",
     "afkguide": "Graveborn guide: A-tier",
-    "allclash": "S (live list, Oct 2026)"
+    "allclash": "S (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -2884,7 +2919,8 @@
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier",
     "pockettactics": "S",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -2954,7 +2990,8 @@
    },
    "raw": {
     "afkguide": "Hypogean guide v1.194: B-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3024,7 +3061,8 @@
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier ('buy from store; do not spend temple cards')",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3096,7 +3134,8 @@
     "allclash": "S+ (live list, Oct 2026)",
     "driffle": "S+",
     "pocketgamer": "General SS",
-    "afkguide": "Hypogean guide v1.194: S-tier; afk.guide Guild Trials team guide is built around Hybris"
+    "afkguide": "Hypogean guide v1.194: S-tier; afk.guide Guild Trials team guide is built around Hybris",
+    "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3130,7 +3169,8 @@
     "overall": "B"
    },
    "raw": {
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -3202,7 +3242,8 @@
     "allclash": "S+ (live list, Oct 2026)",
     "driffle": "S+ (in its PvP team)",
     "pockettactics": "SS (top-tier pick)",
-    "afkguide": "Graveborn guide: S-tier"
+    "afkguide": "Graveborn guide: S-tier",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3308,7 +3349,8 @@
     "overall": "S+"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)"
+    "allclash": "S+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -3379,7 +3421,8 @@
    "raw": {
     "pocketgamer": "General SS",
     "allclash": "A (live list, Oct 2026)",
-    "driffle": "A (mage / control)"
+    "driffle": "A (mage / control)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -3416,7 +3459,8 @@
     "allclash": "A (live list, Oct 2026)",
     "driffle": "A (DPS / utility)",
     "afkguide": "Draconis guide v1.191: A-tier",
-    "pocketgamer": "S (category unclear in snippet)"
+    "pocketgamer": "S (category unclear in snippet)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3462,7 +3506,7 @@
     "overall": "A"
    },
    "raw": {
-    "redditusage": "A (2026-10-01)"
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -3742,7 +3786,8 @@
    "raw": {
     "allclash": "A+ (live list, Oct 2026)",
     "afkguide": "Hypogean guide v1.194: S-tier; highest Hypogean ascension priority",
-    "mobigg": "S+? (tentative)"
+    "mobigg": "S+? (tentative)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3778,7 +3823,8 @@
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: B-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3851,7 +3897,8 @@
     "overall": "S"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026); earlier: build guide: Campaign S+, Dragonforge S+, NC S, CR S+"
+    "allclash": "S (live list, Oct 2026); earlier: build guide: Campaign S+, Dragonforge S+, NC S, CR S+",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -3938,7 +3985,8 @@
    "raw": {
     "pocketgamer": "Bosses S",
     "afkguide": "Dimensional guide v1.190: S-tier",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -3975,7 +4023,8 @@
     "afkguide": "Draconis guide v1.191: S-tier; 'one of the strongest supports in the game'",
     "pockettactics": "S",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4013,7 +4062,8 @@
    "raw": {
     "pocketgamer": "PvP SS, Bosses SS",
     "afkguide": "Hypogean guide v1.194: S-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4154,7 +4204,8 @@
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: S-tier",
-    "allclash": "S (live list, Oct 2026)"
+    "allclash": "S (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4196,7 +4247,8 @@
     "pockettactics": "SS",
     "afkguide": "Celestial guide v1.197: S-tier; Meta in Nightmare Corridor, Temporal Rift, Campaign/King's Tower",
     "pocketgamer": "Bosses SS",
-    "rosenberry": "PvP S+"
+    "rosenberry": "PvP S+",
+    "redditusage": "E usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4231,7 +4283,8 @@
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4381,7 +4434,8 @@
    "raw": {
     "pockettactics": "S",
     "mobigg": "S+? (tentative)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -4417,7 +4471,8 @@
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier ('great across all game modes, works even at Elite')",
     "driffle": "A (support / buffs)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4452,7 +4507,8 @@
    },
    "raw": {
     "afkguide": "Hypogean guide v1.194: A-tier",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4529,7 +4585,8 @@
    "raw": {
     "pocketgamer": "Bosses S",
     "afkguide": "Dimensional guide v1.190: S-tier",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -4573,7 +4630,8 @@
     "overall": "S"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026)"
+    "allclash": "S (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -4646,7 +4704,8 @@
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4790,7 +4849,8 @@
    "raw": {
     "pocketgamer": "Bosses S",
     "afkguide": "Graveborn guide: A-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "E usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4829,7 +4889,8 @@
    "raw": {
     "allclash": "A (live list, Oct 2026)",
     "pocketgamer": "General SS (not in PvE/PvP SS)",
-    "afkguide": "Celestial guide v1.197: S-tier; 'strongest Celestial for PvP'; Good in CR/NC, Meta in Treasure Scramble"
+    "afkguide": "Celestial guide v1.197: S-tier; 'strongest Celestial for PvP'; Good in CR/NC, Meta in Treasure Scramble",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -4865,7 +4926,8 @@
    "raw": {
     "driffle": "S (control / team support)",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -5356,7 +5418,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -5491,7 +5554,8 @@
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -5571,7 +5635,8 @@
     "pockettactics": "SS",
     "pocketgamer": "General SS, PvE SS, PvP SS",
     "rosenberry": "PvP S+",
-    "mobigg": "S+? (tentative)"
+    "mobigg": "S+? (tentative)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -5746,7 +5811,8 @@
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: B-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -5781,7 +5847,8 @@
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -5853,7 +5920,8 @@
    "raw": {
     "afkguide": "Graveborn guide: S-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -5923,7 +5991,8 @@
    "raw": {
     "afkguide": "Dimensional guide v1.190: S-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6029,7 +6098,8 @@
    "raw": {
     "driffle": "S (DPS / control / support)",
     "afkguide": "Dimensional guide v1.190: A-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6140,7 +6210,8 @@
    },
    "raw": {
     "pockettactics": "SS",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -6211,7 +6282,8 @@
    "raw": {
     "pockettactics": "S",
     "afkguide": "Dimensional guide v1.190: S-tier (event-only)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -6423,7 +6495,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -6458,7 +6531,8 @@
    },
    "raw": {
     "afkguide": "Hypogean guide v1.194: A-tier",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6526,7 +6600,8 @@
     "overall": "A"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -6564,7 +6639,8 @@
    "raw": {
     "pocketgamer": "PvE S, Bosses S",
     "afkguide": "Dimensional guide v1.190: A-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6637,7 +6713,8 @@
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: S-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6714,7 +6791,8 @@
    "raw": {
     "pocketgamer": "PvE SS, PvP SS, Bosses SS",
     "afkguide": "Draconis guide v1.191: S-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6819,7 +6897,8 @@
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: S-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6935,7 +7014,8 @@
     "allclash": "S+ (live list, Oct 2026)",
     "driffle": "S+",
     "afkguide": "Dimensional guide v1.190: S-tier (event-only)",
-    "pocketgamer": "PvE S"
+    "pocketgamer": "PvE S",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6970,7 +7050,8 @@
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -7011,7 +7092,8 @@
    "raw": {
     "pocketgamer": "PvE SS, PvP SS",
     "driffle": "A (support / utility)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (live list, Oct 2026)",
+    "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -7046,7 +7128,8 @@
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -7151,7 +7234,8 @@
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -7233,7 +7317,8 @@
     "overall": "S"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026)"
+    "allclash": "S (live list, Oct 2026)",
+    "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
@@ -7776,7 +7861,8 @@
    },
    "raw": {
     "allclash": "A (live list, Oct 2026)",
-    "driffle": "A (tank / frontline)"
+    "driffle": "A (tank / frontline)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -7811,7 +7897,8 @@
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: B-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -7847,7 +7934,8 @@
    "raw": {
     "allclash": "S+ (live list, Oct 2026)",
     "driffle": "S+",
-    "afkguide": "Draconis guide v1.191: A-tier"
+    "afkguide": "Draconis guide v1.191: A-tier",
+    "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
@@ -8093,7 +8181,8 @@
    "raw": {
     "pockettactics": "D",
     "afkguide": "Celestial guide v1.197: F-tier",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -8235,7 +8324,8 @@
    "raw": {
     "pocketgamer": "PvE SS",
     "afkguide": "Celestial guide v1.197: A-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (live list, Oct 2026)",
+    "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -8270,7 +8360,8 @@
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,

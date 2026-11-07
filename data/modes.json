@@ -949,6 +949,10 @@
    "whatMatters": "Total damage across six fights. Your score is damage to the boss plus the five Shadow Guard fights, and only your best attempt counts. The boss and guards get stronger as they lose HP, so roster depth (about 30 heroes) matters. afk.guide rates Liberta and Awakened Pippa top tier here, and AllClash rates Sung Jinwoo S+.",
    "bosses": [
     {
+     "name": "Dune Destroyer",
+     "mechanics": "Crystallized: your heroes can't regain health, their shields are 70% stronger, and heroes without a shield deal much less damage, so shielders are key (Manuel Alcayaga's guide, Nov 2026)."
+    },
+    {
      "name": "Idre",
      "mechanics": "Shadow Fangs: your heroes can't cast ultimates. Each time a hero's Energy reaches 1000 it is spent and their normal-attack damage rises by 100%, up to 800%. Favours rangers and normal-attack heroes; ultimate-based mages should not be used (Manuel Alcayaga's guide, Oct 2026)."
     },
@@ -969,13 +973,13 @@
    ],
    "community": [
     {
-     "name": "Idre: Shadow Guard round 1",
+     "name": "Dune Destroyer: Shadow Guard round 1",
      "consensus": "common",
-     "why": "Round 1 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Idre (Oct 25, 2026; the author's run scored 276B). The guide gives Kaelon and Skriath variants. Heroes and beast read from the guide's portraits.",
+     "why": "Round 1 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewo6z/cursed_realm_idre_276b_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
      ],
-     "date": "2026-10-25",
+     "date": "2026-11-01",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -983,36 +987,36 @@
      "options": [],
      "heroes": [
       {
-       "id": "grezhul",
+       "id": "envydiel",
        "pos": "F1"
       },
       {
-       "id": "kaelon",
+       "id": "tavriel",
        "pos": "F2"
       },
       {
-       "id": "elijah-lailah",
+       "id": "lavatune",
        "pos": "B1"
       },
       {
-       "id": "tavriel",
+       "id": "palmer",
        "pos": "B2"
       },
       {
-       "id": "aurelia",
+       "id": "awakened-pippa",
        "pos": "B3"
       }
      ],
-     "beast": "trickery-chest"
+     "beast": "blazefang"
     },
     {
-     "name": "Idre: Shadow Guard round 2",
+     "name": "Dune Destroyer: Shadow Guard round 2",
      "consensus": "common",
-     "why": "Round 2 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Idre (Oct 25, 2026; the author's run scored 276B). Heroes and beast read from the guide's portraits.",
+     "why": "Round 2 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewo6z/cursed_realm_idre_276b_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
      ],
-     "date": "2026-10-25",
+     "date": "2026-11-01",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -1024,11 +1028,11 @@
        "pos": "F1"
       },
       {
-       "id": "misfortis",
+       "id": "odysseus",
        "pos": "F2"
       },
       {
-       "id": "hybris",
+       "id": "kyno",
        "pos": "B1"
       },
       {
@@ -1036,20 +1040,20 @@
        "pos": "B2"
       },
       {
-       "id": "dracula",
+       "id": "melion",
        "pos": "B3"
       }
      ],
      "beast": "count-snickerfang"
     },
     {
-     "name": "Idre: Shadow Guard round 3",
+     "name": "Dune Destroyer: Shadow Guard round 3",
      "consensus": "common",
-     "why": "Round 3 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Idre (Oct 25, 2026; the author's run scored 276B). Flutterplume Owl is shown as the other beast. Heroes and beast read from the guide's portraits.",
+     "why": "Round 3 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). The guide notes this team has some luck in it and can occasionally fail. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewo6z/cursed_realm_idre_276b_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
      ],
-     "date": "2026-10-25",
+     "date": "2026-11-01",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -1057,122 +1061,11 @@
      "options": [],
      "heroes": [
       {
-       "id": "odysseus",
+       "id": "hybris",
        "pos": "F1"
       },
       {
-       "id": "begris",
-       "pos": "F2"
-      },
-      {
-       "id": "knox",
-       "pos": "B1"
-      },
-      {
-       "id": "melion",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-pippa",
-       "pos": "B3"
-      }
-     ],
-     "beast": "twinlum-spirit"
-    },
-    {
-     "name": "Idre: Shadow Guard round 4",
-     "consensus": "common",
-     "why": "Round 4 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Idre (Oct 25, 2026; the author's run scored 276B). Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewo6z/cursed_realm_idre_276b_guide_with_investments/"
-     ],
-     "date": "2026-10-25",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "gorok",
-       "pos": "F1"
-      },
-      {
-       "id": "sion",
-       "pos": "F2"
-      },
-      {
-       "id": "awakened-lyca",
-       "pos": "B1"
-      },
-      {
-       "id": "talimar",
-       "pos": "B2"
-      },
-      {
-       "id": "shuna",
-       "pos": "B3"
-      }
-     ],
-     "beast": "aureus"
-    },
-    {
-     "name": "Idre: Shadow Guard round 5",
-     "consensus": "common",
-     "why": "Round 5 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Idre (Oct 25, 2026; the author's run scored 276B). The guide says to use Pegasus only at level 27 or higher. Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewo6z/cursed_realm_idre_276b_guide_with_investments/"
-     ],
-     "date": "2026-10-25",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "elthara",
-       "pos": "F1"
-      },
-      {
-       "id": "awakened-skriath",
-       "pos": "F2"
-      },
-      {
-       "id": "lan",
-       "pos": "B1"
-      },
-      {
-       "id": "judy-punch",
-       "pos": "B2"
-      },
-      {
-       "id": "skylan",
-       "pos": "B3"
-      }
-     ],
-     "beast": "nightfall-pegasus"
-    },
-    {
-     "name": "Idre: final boss (round 6)",
-     "consensus": "common",
-     "why": "Round 6 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Idre (Oct 25, 2026; the author's run scored 276B). The guide says this round is all about Velufira's magic penetration (MP). Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewo6z/cursed_realm_idre_276b_guide_with_investments/"
-     ],
-     "date": "2026-10-25",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "athena",
-       "pos": "F1"
-      },
-      {
-       "id": "kafka-hibino",
+       "id": "selene",
        "pos": "F2"
       },
       {
@@ -1180,7 +1073,44 @@
        "pos": "B1"
       },
       {
-       "id": "envydiel",
+       "id": "talimar",
+       "pos": "B2"
+      },
+      {
+       "id": "dracula",
+       "pos": "B3"
+      }
+     ],
+     "beast": "treatspector"
+    },
+    {
+     "name": "Dune Destroyer: Shadow Guard round 4",
+     "consensus": "common",
+     "why": "Round 4 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
+     ],
+     "date": "2026-11-01",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "begris",
+       "pos": "F1"
+      },
+      {
+       "id": "awakened-skriath",
+       "pos": "F2"
+      },
+      {
+       "id": "zohra",
+       "pos": "B1"
+      },
+      {
+       "id": "lysander",
        "pos": "B2"
       },
       {
@@ -1188,7 +1118,80 @@
        "pos": "B3"
       }
      ],
-     "beast": "blazefang"
+     "beast": "trickery-chest"
+    },
+    {
+     "name": "Dune Destroyer: Shadow Guard round 5",
+     "consensus": "common",
+     "why": "Round 5 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
+     ],
+     "date": "2026-11-01",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "misfortis",
+       "pos": "F1"
+      },
+      {
+       "id": "queen",
+       "pos": "F2"
+      },
+      {
+       "id": "elthara",
+       "pos": "B1"
+      },
+      {
+       "id": "ivan",
+       "pos": "B2"
+      },
+      {
+       "id": "lorsan",
+       "pos": "B3"
+      }
+     ],
+     "beast": "twinlum-spirit"
+    },
+    {
+     "name": "Dune Destroyer: final boss (round 6)",
+     "consensus": "common",
+     "why": "Round 6 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). The beast for this round could not be read. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
+     ],
+     "date": "2026-11-01",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "awakened-lucius",
+       "pos": "F1"
+      },
+      {
+       "id": "athena",
+       "pos": "F2"
+      },
+      {
+       "id": "medusa",
+       "pos": "B1"
+      },
+      {
+       "id": "aurelia",
+       "pos": "B2"
+      },
+      {
+       "id": "severin",
+       "pos": "B3"
+      }
+     ]
     }
    ],
    "ai": [
@@ -1196,7 +1199,7 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "grezhul",
+       "id": "jerome",
        "pos": "F1"
       },
       {
@@ -1212,63 +1215,27 @@
        "pos": "B2"
       },
       {
-       "id": "awakened-lyca",
+       "id": "envydiel",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "grezhul": "duras-call",
+      "jerome": "duras-eye",
       "hybris": "duras-eye",
       "liberta": "duras-call",
       "lucilla": "duras-call",
-      "awakened-lyca": "duras-eye"
+      "envydiel": "duras-eye"
      },
-     "score": 67.7,
-     "why": "Built around Grezhul (S+ BOSS) and Hybris (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Grezhul, Hybris, Awakened Lyca. Adds Liberta, Lucilla, which the community teams don't name.",
+     "score": 67.2,
+     "why": "Built around Hybris (S+ BOSS) and Envydiel (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Hybris, Envydiel. Adds Jerome, Liberta, Lucilla, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 2",
      "heroes": [
       {
-       "id": "athena",
-       "pos": "F1"
-      },
-      {
        "id": "cha-hae-in",
-       "pos": "F2"
-      },
-      {
-       "id": "sung-jinwoo",
-       "pos": "B1"
-      },
-      {
-       "id": "envydiel",
-       "pos": "B2"
-      },
-      {
-       "id": "sion",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "athena": "duras-call",
-      "cha-hae-in": "duras-eye",
-      "sung-jinwoo": "duras-eye",
-      "envydiel": "duras-eye",
-      "sion": "duras-eye"
-     },
-     "score": 65.8,
-     "why": "Built around Envydiel (S+ BOSS) and Sion (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
-     "differs": "Agrees on Athena, Envydiel, Sion. Adds Cha Hae-in, Sung Jinwoo, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 3",
-     "heroes": [
-      {
-       "id": "jerome",
        "pos": "F1"
       },
       {
@@ -1276,11 +1243,47 @@
        "pos": "F2"
       },
       {
-       "id": "awakened-solise",
+       "id": "sung-jinwoo",
        "pos": "B1"
       },
       {
-       "id": "rosaline",
+       "id": "palmer",
+       "pos": "B2"
+      },
+      {
+       "id": "ivan",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "cha-hae-in": "duras-eye",
+      "awakened-athalia": "duras-eye",
+      "sung-jinwoo": "duras-eye",
+      "palmer": "duras-call",
+      "ivan": "duras-call"
+     },
+     "score": 66.3,
+     "why": "Built around Palmer (S+ BOSS) and Ivan (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
+     "differs": "Agrees on Palmer, Ivan. Adds Cha Hae-in, Awakened Athalia, Sung Jinwoo, which the community teams don't name.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 3",
+     "heroes": [
+      {
+       "id": "athena",
+       "pos": "F1"
+      },
+      {
+       "id": "grezhul",
+       "pos": "F2"
+      },
+      {
+       "id": "medusa",
+       "pos": "B1"
+      },
+      {
+       "id": "lavatune",
        "pos": "B2"
       },
       {
@@ -1289,22 +1292,22 @@
       }
      ],
      "artifacts": {
-      "jerome": "duras-eye",
-      "awakened-athalia": "duras-eye",
-      "awakened-solise": "duras-call",
-      "rosaline": "duras-call",
+      "athena": "duras-call",
+      "grezhul": "duras-call",
+      "medusa": "duras-eye",
+      "lavatune": "duras-call",
       "velufira": "duras-call"
      },
-     "score": 64,
-     "why": "Built around Velufira (S+ BOSS) and Jerome (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Velufira. Adds Jerome, Awakened Athalia, Awakened Solise, Rosaline, which the community teams don't name.",
+     "score": 65.3,
+     "why": "Built around Lavatune (S+ BOSS) and Velufira (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Athena + Medusa.",
+     "differs": "Agrees on Athena, Medusa, Lavatune, Velufira. Adds Grezhul, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 4",
      "heroes": [
       {
-       "id": "leviathan",
+       "id": "kyno",
        "pos": "F1"
       },
       {
@@ -1312,47 +1315,47 @@
        "pos": "F2"
       },
       {
-       "id": "ivan",
+       "id": "awakened-baden",
        "pos": "B1"
       },
       {
-       "id": "marcille",
+       "id": "awakened-lyca",
        "pos": "B2"
       },
       {
-       "id": "awakened-baden",
+       "id": "marcille",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "leviathan": "duras-call",
+      "kyno": "duras-call",
       "laios": "duras-eye",
-      "ivan": "duras-call",
-      "marcille": "duras-eye",
-      "awakened-baden": "duras-eye"
+      "awakened-baden": "duras-eye",
+      "awakened-lyca": "duras-eye",
+      "marcille": "duras-eye"
      },
      "score": 61.8,
-     "why": "Built around Ivan (S+ BOSS) and Awakened Baden (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Laios + Marcille.",
-     "differs": "Agrees on Leviathan, Laios. Adds Ivan, Marcille, Awakened Baden, which the community teams don't name.",
+     "why": "Built around Awakened Baden (S+ BOSS) and Awakened Lyca (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Laios + Marcille.",
+     "differs": "Agrees on Kyno, Laios. Adds Awakened Baden, Awakened Lyca, Marcille, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 5",
      "heroes": [
       {
-       "id": "saurus",
+       "id": "leviathan",
        "pos": "F1"
       },
       {
-       "id": "awakened-antandra",
+       "id": "saurus",
        "pos": "F2"
       },
       {
-       "id": "lavatune",
+       "id": "rosaline",
        "pos": "B1"
       },
       {
-       "id": "palmer",
+       "id": "awakened-solise",
        "pos": "B2"
       },
       {
@@ -1361,15 +1364,15 @@
       }
      ],
      "artifacts": {
+      "leviathan": "duras-call",
       "saurus": "duras-eye",
-      "awakened-antandra": "duras-eye",
-      "lavatune": "duras-call",
-      "palmer": "duras-call",
+      "rosaline": "duras-call",
+      "awakened-solise": "duras-call",
       "scarlet": "duras-eye"
      },
-     "score": 60.2,
-     "why": "Built around Lavatune (S+ BOSS) and Palmer (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Adds Saurus, Awakened Antandra, Lavatune, Palmer, Scarlet, which the community teams don't name.",
+     "score": 61.2,
+     "why": "Built around Rosaline (S+ BOSS) and Awakened Solise (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Leviathan. Adds Saurus, Rosaline, Awakened Solise, Scarlet, which the community teams don't name.",
      "confidence": "medium"
     },
     {
@@ -1380,7 +1383,7 @@
        "pos": "F1"
       },
       {
-       "id": "umbriel",
+       "id": "awakened-antandra",
        "pos": "F2"
       },
       {
@@ -1388,29 +1391,29 @@
        "pos": "B1"
       },
       {
-       "id": "awakened-pippa",
+       "id": "sion",
        "pos": "B2"
       },
       {
-       "id": "elijah-lailah",
+       "id": "awakened-pippa",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "awakened-thoran": "duras-call",
-      "umbriel": "duras-eye",
+      "awakened-antandra": "duras-eye",
       "thalassa": "duras-call",
-      "awakened-pippa": "duras-eye",
-      "elijah-lailah": "duras-call"
+      "sion": "duras-eye",
+      "awakened-pippa": "duras-eye"
      },
-     "score": 58,
-     "why": "Built around Thalassa (S BOSS) and Awakened Pippa (S BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Thalassa, Awakened Pippa, Elijah & Lailah. Adds Awakened Thoran, Umbriel, which the community teams don't name.",
+     "score": 58.5,
+     "why": "Built around Sion (S+ BOSS) and Thalassa (S BOSS). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Thalassa, Awakened Pippa. Adds Awakened Thoran, Awakened Antandra, Sion, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
    "group": "boss",
-   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's Oct 2026 guide also uses 30 different heroes across its six rounds. This week's boss, Idre, blocks ultimates and rewards normal attacks, so the calculated lineups (which don't model that) are a weaker guide than the community's Idre teams above."
+   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's guides also use 30 different heroes across six rounds. This week's boss, Dune Destroyer, stops healing and makes shields count, so heroes without shields hit much softer; the calculated lineups don't model that, so the community's Dune Destroyer teams above are the better guide."
   },
   {
    "id": "nightmare-corridor",
@@ -4104,11 +4107,12 @@
      "medusa"
     ],
     "name": "Athena + Medusa",
-    "why": "Paired in 6 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Athena brings tank, Medusa brings debuffer.",
+    "why": "Paired in 7 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Cursed Realm…). Athena brings tank, Medusa brings debuffer.",
     "modes": [
      "King's Tower",
      "Arcane Labyrinth",
      "Abyssal Expedition",
+     "Cursed Realm",
      "Legends Championship",
      "Treasure Scramble",
      "Guild Trials"
@@ -4160,6 +4164,48 @@
    },
    {
     "heroes": [
+     "rosaline",
+     "scarlet"
+    ],
+    "name": "Rosaline + Scarlet",
+    "why": "Paired in 4 calculated lineups (Faction Towers, Twisted Realm, Cursed Realm, Guild Hunts (Wrizz / Soren)). Rosaline brings buffer, Scarlet brings burst.",
+    "modes": [
+     "Faction Towers",
+     "Twisted Realm",
+     "Cursed Realm",
+     "Guild Hunts (Wrizz / Soren)"
+    ]
+   },
+   {
+    "heroes": [
+     "envydiel",
+     "hybris"
+    ],
+    "name": "Envydiel + Hybris",
+    "why": "Paired in 4 calculated lineups (Faction Towers, Cursed Realm, Nightmare Corridor, Legends Championship). Envydiel brings sustained-dps, Hybris brings burst.",
+    "modes": [
+     "Faction Towers",
+     "Cursed Realm",
+     "Nightmare Corridor",
+     "Legends Championship"
+    ]
+   },
+   {
+    "heroes": [
+     "hybris",
+     "jerome"
+    ],
+    "name": "Hybris + Jerome",
+    "why": "Paired in 4 calculated lineups (Abyssal Expedition, Cursed Realm, Treasure Scramble, Guild Trials). Hybris brings burst, Jerome brings buffer.",
+    "modes": [
+     "Abyssal Expedition",
+     "Cursed Realm",
+     "Treasure Scramble",
+     "Guild Trials"
+    ]
+   },
+   {
+    "heroes": [
      "athena",
      "awakened-baden"
     ],
@@ -4200,45 +4246,6 @@
      "Guild Trials"
     ],
     "reviewed": true
-   },
-   {
-    "heroes": [
-     "awakened-athalia",
-     "awakened-lyca"
-    ],
-    "name": "Awakened Athalia + Awakened Lyca",
-    "why": "Paired in 3 calculated lineups (King's Tower, Abyssal Expedition, Guild Trials). Awakened Athalia brings burst, Awakened Lyca brings sustained-dps.",
-    "modes": [
-     "King's Tower",
-     "Abyssal Expedition",
-     "Guild Trials"
-    ]
-   },
-   {
-    "heroes": [
-     "awakened-baden",
-     "medusa"
-    ],
-    "name": "Awakened Baden + Medusa",
-    "why": "Paired in 3 calculated lineups (King's Tower, Arcane Labyrinth, Guild Trials). Awakened Baden brings sustained-dps, Medusa brings debuffer.",
-    "modes": [
-     "King's Tower",
-     "Arcane Labyrinth",
-     "Guild Trials"
-    ]
-   },
-   {
-    "heroes": [
-     "awakened-lyca",
-     "medusa"
-    ],
-    "name": "Awakened Lyca + Medusa",
-    "why": "Paired in 3 calculated lineups (King's Tower, Abyssal Expedition, Guild Trials). Awakened Lyca brings sustained-dps, Medusa brings debuffer.",
-    "modes": [
-     "King's Tower",
-     "Abyssal Expedition",
-     "Guild Trials"
-    ]
    }
   ]
  },
