@@ -1,8 +1,8 @@
 {
- "asOf": "2026-11-07",
- "nextUpdate": "2026-11-14",
- "gameVersion": "v1.206 (Oct 29, 2026)",
- "summary": "Early November 2026. No new patch since v1.206 (Oct 29, Greisman), and Greisman now has his game data and portrait. Envydiel, Liberta and Palmer are still S+ on every recent list. Manuel Alcayaga's October usage tier list (2,000 players' Nightmare Corridor, Cursed Realm and Treasure Scramble teams) is in: it rates Awakened Theowyn A, and every hero it shows now carries its usage grade, though usage only sets a tier where no other list rates the hero. Cursed Realm's boss this week is Dune Destroyer (no healing, shields matter); its six community teams replace last week's Idre teams.",
+ "asOf": "2026-11-14",
+ "nextUpdate": "2026-11-21",
+ "gameVersion": "Nov 12, 2026 patch (Brenna)",
+ "summary": "Mid-November 2026. The Nov 12 patch adds Brenna - Blighted Vanguard, a Draconis Strength Warrior who creates fissures and enters Blightform to suppress enemies while protecting allies; no list rates her yet. Envydiel, Liberta and Palmer are still S+ on every recent list. New teams this week: Groody's November Legends Championship lineups (MVP: Awakened Estrilda, Kyno, Thalassa, Odysseus, Elthara), Cursed Realm for Burning Brute, the new Nightmare Corridor rotation, and Treasure Scramble under the Fog debuff.",
  "mustBuild": [
   "envydiel",
   "liberta",
@@ -16,6 +16,10 @@
   "sung-jinwoo"
  ],
  "metaShifts": [
+  {
+   "date": "2026-11",
+   "text": "Nov 12 patch: Brenna - Blighted Vanguard (Draconis Strength Warrior). Cursed Realm boss Burning Brute (Shattering Incursion: attributes can't rise once a fight starts). Treasure Scramble debuff Fog (every hero factionless). Groody's November Legends Championship guide has a new MVP team built to enable a stronger Hybris team."
+  },
   {
    "date": "2026-11",
    "text": "Cursed Realm boss Dune Destroyer (Crystallized: no healing, shields 70% stronger, heroes without a shield deal much less damage). Manuel Alcayaga's October usage list has Elthara, Dracula, Athena, Hybris, Lan, Thalassa and Velufira in its top tier."
@@ -79,8 +83,8 @@
   "Counter data (which heroes beat which) exists for almost no hero this week, so the counter builds your strongest team for the mode, adjusted for faction advantage, and says so on the result. AllClash's C+ and C tiers both count as C.",
   "afk.guide's 2026 PvP and Legends Championship pages list teams but say nothing about which team beats which; its counter guides date from 2020 and 2023 and are not used. Its January 2026 Legends Championship guide (22 teams) is left out in favour of Groody's October 2026 one. Arena of Heroes now has afk.guide's eight full PvP lineups (June 2026) in place of the partial cores; positions are inferred.",
   "Team-vs-team results come from Groody's Legends Championship guides on r/afkarena (May to October 2026; for most older guides only the first gallery image could be read) and the 'Counter a team' thread (Sep 30 2026). Results the author or a player tested count fully, commenters' suggestions half. Opinions and 'beats every team' claims are not used.",
-  "Greisman (v1.206, Oct 29) has his game data and portrait now, but no tier list rates him yet and his kit is only the patch notes' one line.",
-  "Pages on afk.global, MrGuider, LOLVVV and BoostBot can't be opened from the update environment (their hosts don't resolve), so patch and code checks rely on search summaries and r/afkarena. One hero in the October usage tier list (row E) could not be matched to a portrait and was left out. Groody's Nightmare Corridor profiles and Cursed Realm guide, and TheAFKGuys' Treasure Scramble guides (Pure Realm, Swap) were found but not read; the Treasure Scramble teams cover the Pure Realm debuff only."
+  "Greisman (v1.206) and Brenna (Nov 12) are not rated by any list yet and have only their patch notes' one-line kits. Brenna was added by hand: the game data the roster sync reads doesn't have her yet, so she has no portrait; the sync links her once it does.",
+  "Pages on afk.global, MrGuider, LOLVVV and BoostBot can't be opened from the update environment (their hosts don't resolve), so patch and code checks rely on search summaries and r/afkarena. Groody's Nightmare Corridor profiles and Cursed Realm guide, and TheAFKGuys' Treasure Scramble guides, were found but not read. Treasure Scramble teams cover the Fog debuff only; Legends Championship team-vs-team results still come from the October guides."
  ],
  "limits": {
   "level": 800,
@@ -853,9 +857,40 @@
    "url": "https://www.reddit.com/r/afkarena/comments/1xlsrfn/usage_tierlist_hero_investments_october_2026/",
    "date": "2026-11-02",
    "kind": "tiers"
+  },
+  {
+   "id": "alcayaga-nov",
+   "name": "r/afkarena - Manuel Alcayaga's guides (Cursed Realm Brute 286B, Nightmare Corridor 1:08, Treasure Scramble Fog 7 teams)",
+   "url": "https://www.reddit.com/r/afkarena/comments/1xr3lz6/cursed_realm_brute_286b_guide_with_investments/",
+   "date": "2026-11-08 to 2026-11-13",
+   "kind": "teams"
+  },
+  {
+   "id": "groody-lc-nov",
+   "name": "r/afkarena - Groody, Legends Championship Kraken Meta Teams, 14 teams (November 2026)",
+   "url": "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/",
+   "date": "2026-11-07",
+   "kind": "teams"
+  },
+  {
+   "id": "patch-nov12",
+   "name": "r/afkarena - November 12 Patch Notes (in-game screenshot)",
+   "url": "https://www.reddit.com/r/afkarena/comments/1xtd4be/november_12_patch_notes/",
+   "date": "2026-11-11",
+   "kind": "patch"
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-14",
+   "changes": [
+    "New hero Brenna - Blighted Vanguard (Draconis Strength Warrior, Nov 12 patch), from the in-game patch notes. No rating or portrait yet.",
+    "Legends Championship: Groody's 14 November teams, with roles and beasts, replace October's.",
+    "Cursed Realm: six teams for this week's boss Burning Brute, and its mechanic. Nightmare Corridor: one team per boss for the new rotation (1:08 in total). Treasure Scramble: seven teams for the Fog debuff. All with heroes and beasts read from the guides' portraits.",
+    "Alna identified on the October usage list (E) and in two guides; her portrait art is cropped differently there.",
+    "AI lineups recalculated. Codes: none new."
+   ]
+  },
   {
    "date": "2026-11-07",
    "changes": [

@@ -949,6 +949,10 @@
    "whatMatters": "Total damage across six fights. Your score is damage to the boss plus the five Shadow Guard fights, and only your best attempt counts. The boss and guards get stronger as they lose HP, so roster depth (about 30 heroes) matters. afk.guide rates Liberta and Awakened Pippa top tier here, and AllClash rates Sung Jinwoo S+.",
    "bosses": [
     {
+     "name": "Burning Brute",
+     "mechanics": "Shattering Incursion: once a battle starts, your heroes' attributes can't be increased, so heroes that buff themselves or allies mid-fight are weaker, and buffers do best with F.ATK, which counts toward starting attributes (Manuel Alcayaga's guide, Nov 2026)."
+    },
+    {
      "name": "Dune Destroyer",
      "mechanics": "Crystallized: your heroes can't regain health, their shields are 70% stronger, and heroes without a shield deal much less damage, so shielders are key (Manuel Alcayaga's guide, Nov 2026)."
     },
@@ -973,13 +977,13 @@
    ],
    "community": [
     {
-     "name": "Dune Destroyer: Shadow Guard round 1",
+     "name": "Burning Brute: Shadow Guard round 1",
      "consensus": "common",
-     "why": "Round 1 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
+     "why": "Round 1 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Burning Brute (Nov 8, 2026; the author's run scored 286B). Heroes read from the guide's portraits; its beast could not be read.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xr3lz6/cursed_realm_brute_286b_guide_with_investments/"
      ],
-     "date": "2026-11-01",
+     "date": "2026-11-08",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -987,73 +991,35 @@
      "options": [],
      "heroes": [
       {
-       "id": "envydiel",
+       "id": "atheus",
        "pos": "F1"
-      },
-      {
-       "id": "tavriel",
-       "pos": "F2"
-      },
-      {
-       "id": "lavatune",
-       "pos": "B1"
-      },
-      {
-       "id": "palmer",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-pippa",
-       "pos": "B3"
-      }
-     ],
-     "beast": "blazefang"
-    },
-    {
-     "name": "Dune Destroyer: Shadow Guard round 2",
-     "consensus": "common",
-     "why": "Round 2 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
-     ],
-     "date": "2026-11-01",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "leviathan",
-       "pos": "F1"
-      },
-      {
-       "id": "odysseus",
-       "pos": "F2"
-      },
-      {
-       "id": "kyno",
-       "pos": "B1"
       },
       {
        "id": "laios",
+       "pos": "F2"
+      },
+      {
+       "id": "velufira",
+       "pos": "B1"
+      },
+      {
+       "id": "talimar",
        "pos": "B2"
       },
       {
-       "id": "melion",
+       "id": "marcille",
        "pos": "B3"
       }
-     ],
-     "beast": "count-snickerfang"
+     ]
     },
     {
-     "name": "Dune Destroyer: Shadow Guard round 3",
+     "name": "Burning Brute: Shadow Guard round 2",
      "consensus": "common",
-     "why": "Round 3 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). The guide notes this team has some luck in it and can occasionally fail. Heroes and beast read from the guide's portraits.",
+     "why": "Round 2 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Burning Brute (Nov 8, 2026; the author's run scored 286B). Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xr3lz6/cursed_realm_brute_286b_guide_with_investments/"
      ],
-     "date": "2026-11-01",
+     "date": "2026-11-08",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -1065,32 +1031,106 @@
        "pos": "F1"
       },
       {
-       "id": "selene",
+       "id": "dracula",
        "pos": "F2"
       },
       {
-       "id": "thalassa",
+       "id": "knox",
        "pos": "B1"
       },
       {
-       "id": "talimar",
+       "id": "thalassa",
        "pos": "B2"
       },
       {
-       "id": "dracula",
+       "id": "aurelia",
        "pos": "B3"
       }
      ],
-     "beast": "treatspector"
+     "beast": "blazefang"
     },
     {
-     "name": "Dune Destroyer: Shadow Guard round 4",
+     "name": "Burning Brute: Shadow Guard round 3",
      "consensus": "common",
-     "why": "Round 4 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
+     "why": "Round 3 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Burning Brute (Nov 8, 2026; the author's run scored 286B). Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xr3lz6/cursed_realm_brute_286b_guide_with_investments/"
      ],
-     "date": "2026-11-01",
+     "date": "2026-11-08",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "orthros",
+       "pos": "F1"
+      },
+      {
+       "id": "kafka-hibino",
+       "pos": "F2"
+      },
+      {
+       "id": "gavus",
+       "pos": "B1"
+      },
+      {
+       "id": "shuna",
+       "pos": "B2"
+      },
+      {
+       "id": "liberta",
+       "pos": "B3"
+      }
+     ],
+     "beast": "nightfall-pegasus"
+    },
+    {
+     "name": "Burning Brute: Shadow Guard round 4",
+     "consensus": "common",
+     "why": "Round 4 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Burning Brute (Nov 8, 2026; the author's run scored 286B). Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xr3lz6/cursed_realm_brute_286b_guide_with_investments/"
+     ],
+     "date": "2026-11-08",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "adrian-elyse",
+       "pos": "F1"
+      },
+      {
+       "id": "elthara",
+       "pos": "F2"
+      },
+      {
+       "id": "lorsan",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-theowyn",
+       "pos": "B2"
+      },
+      {
+       "id": "numisu",
+       "pos": "B3"
+      }
+     ],
+     "beast": "fox-fatale"
+    },
+    {
+     "name": "Burning Brute: Shadow Guard round 5",
+     "consensus": "common",
+     "why": "Round 5 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Burning Brute (Nov 8, 2026; the author's run scored 286B). Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xr3lz6/cursed_realm_brute_286b_guide_with_investments/"
+     ],
+     "date": "2026-11-08",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -1102,81 +1142,44 @@
        "pos": "F1"
       },
       {
+       "id": "melion",
+       "pos": "F2"
+      },
+      {
+       "id": "lavatune",
+       "pos": "B1"
+      },
+      {
        "id": "awakened-skriath",
-       "pos": "F2"
-      },
-      {
-       "id": "zohra",
-       "pos": "B1"
-      },
-      {
-       "id": "lysander",
        "pos": "B2"
       },
       {
-       "id": "velufira",
+       "id": "sion",
        "pos": "B3"
       }
      ],
-     "beast": "trickery-chest"
+     "beast": "count-snickerfang"
     },
     {
-     "name": "Dune Destroyer: Shadow Guard round 5",
+     "name": "Burning Brute: final boss (round 6)",
      "consensus": "common",
-     "why": "Round 5 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). Heroes and beast read from the guide's portraits.",
+     "why": "Round 6 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Burning Brute (Nov 8, 2026; the author's run scored 286B). Heroes read from the guide's portraits; its beast could not be read.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xr3lz6/cursed_realm_brute_286b_guide_with_investments/"
      ],
-     "date": "2026-11-01",
+     "date": "2026-11-08",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
      "subs": {},
      "options": [],
      "heroes": [
-      {
-       "id": "misfortis",
-       "pos": "F1"
-      },
-      {
-       "id": "queen",
-       "pos": "F2"
-      },
-      {
-       "id": "elthara",
-       "pos": "B1"
-      },
-      {
-       "id": "ivan",
-       "pos": "B2"
-      },
-      {
-       "id": "lorsan",
-       "pos": "B3"
-      }
-     ],
-     "beast": "twinlum-spirit"
-    },
-    {
-     "name": "Dune Destroyer: final boss (round 6)",
-     "consensus": "common",
-     "why": "Round 6 of 6 in Manuel Alcayaga's Cursed Realm guide for the boss Dune Destroyer (Nov 1, 2026; the author's run scored 296B). The beast for this round could not be read. Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xkxxcq/cursed_realm_dune_296b_guide_with_investments/"
-     ],
-     "date": "2026-11-01",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "awakened-lucius",
-       "pos": "F1"
-      },
       {
        "id": "athena",
+       "pos": "F1"
+      },
+      {
+       "id": "gorok",
        "pos": "F2"
       },
       {
@@ -1184,11 +1187,11 @@
        "pos": "B1"
       },
       {
-       "id": "aurelia",
+       "id": "severin",
        "pos": "B2"
       },
       {
-       "id": "severin",
+       "id": "daemia",
        "pos": "B3"
       }
      ]
@@ -1199,7 +1202,7 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "jerome",
+       "id": "cha-hae-in",
        "pos": "F1"
       },
       {
@@ -1207,75 +1210,39 @@
        "pos": "F2"
       },
       {
-       "id": "liberta",
+       "id": "sung-jinwoo",
        "pos": "B1"
       },
       {
-       "id": "lucilla",
+       "id": "liberta",
        "pos": "B2"
       },
       {
-       "id": "envydiel",
+       "id": "lucilla",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "jerome": "duras-eye",
+      "cha-hae-in": "duras-eye",
       "hybris": "duras-eye",
+      "sung-jinwoo": "duras-eye",
       "liberta": "duras-call",
-      "lucilla": "duras-call",
-      "envydiel": "duras-eye"
+      "lucilla": "duras-call"
      },
-     "score": 67.2,
-     "why": "Built around Hybris (S+ BOSS) and Envydiel (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Hybris, Envydiel. Adds Jerome, Liberta, Lucilla, which the community teams don't name.",
+     "score": 68.5,
+     "why": "Built around Hybris (S+ BOSS) and Liberta (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
+     "differs": "Agrees on Hybris, Liberta. Adds Cha Hae-in, Sung Jinwoo, Lucilla, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 2",
      "heroes": [
       {
-       "id": "cha-hae-in",
-       "pos": "F1"
-      },
-      {
-       "id": "awakened-athalia",
-       "pos": "F2"
-      },
-      {
-       "id": "sung-jinwoo",
-       "pos": "B1"
-      },
-      {
-       "id": "palmer",
-       "pos": "B2"
-      },
-      {
-       "id": "ivan",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "cha-hae-in": "duras-eye",
-      "awakened-athalia": "duras-eye",
-      "sung-jinwoo": "duras-eye",
-      "palmer": "duras-call",
-      "ivan": "duras-call"
-     },
-     "score": 66.3,
-     "why": "Built around Palmer (S+ BOSS) and Ivan (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
-     "differs": "Agrees on Palmer, Ivan. Adds Cha Hae-in, Awakened Athalia, Sung Jinwoo, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 3",
-     "heroes": [
-      {
        "id": "athena",
        "pos": "F1"
       },
       {
-       "id": "grezhul",
+       "id": "jerome",
        "pos": "F2"
       },
       {
@@ -1287,31 +1254,67 @@
        "pos": "B2"
       },
       {
-       "id": "velufira",
+       "id": "sion",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "athena": "duras-call",
-      "grezhul": "duras-call",
+      "jerome": "duras-eye",
       "medusa": "duras-eye",
       "lavatune": "duras-call",
-      "velufira": "duras-call"
+      "sion": "duras-eye"
      },
-     "score": 65.3,
-     "why": "Built around Lavatune (S+ BOSS) and Velufira (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Athena + Medusa.",
-     "differs": "Agrees on Athena, Medusa, Lavatune, Velufira. Adds Grezhul, which the community teams don't name.",
+     "score": 65.8,
+     "why": "Built around Lavatune (S+ BOSS) and Sion (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Athena + Medusa.",
+     "differs": "Agrees on Athena, Medusa, Lavatune, Sion. Adds Jerome, which the community teams don't name.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 3",
+     "heroes": [
+      {
+       "id": "grezhul",
+       "pos": "F1"
+      },
+      {
+       "id": "saurus",
+       "pos": "F2"
+      },
+      {
+       "id": "velufira",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-solise",
+       "pos": "B2"
+      },
+      {
+       "id": "scarlet",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "grezhul": "duras-call",
+      "saurus": "duras-eye",
+      "velufira": "duras-call",
+      "awakened-solise": "duras-call",
+      "scarlet": "duras-eye"
+     },
+     "score": 64.9,
+     "why": "Built around Velufira (S+ BOSS) and Grezhul (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Velufira. Adds Grezhul, Saurus, Awakened Solise, Scarlet, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 4",
      "heroes": [
       {
-       "id": "kyno",
+       "id": "laios",
        "pos": "F1"
       },
       {
-       "id": "laios",
+       "id": "awakened-athalia",
        "pos": "F2"
       },
       {
@@ -1328,51 +1331,51 @@
       }
      ],
      "artifacts": {
-      "kyno": "duras-call",
       "laios": "duras-eye",
+      "awakened-athalia": "duras-eye",
       "awakened-baden": "duras-eye",
       "awakened-lyca": "duras-eye",
       "marcille": "duras-eye"
      },
-     "score": 61.8,
+     "score": 63.3,
      "why": "Built around Awakened Baden (S+ BOSS) and Awakened Lyca (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Laios + Marcille.",
-     "differs": "Agrees on Kyno, Laios. Adds Awakened Baden, Awakened Lyca, Marcille, which the community teams don't name.",
+     "differs": "Agrees on Laios, Marcille. Adds Awakened Athalia, Awakened Baden, Awakened Lyca, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 5",
      "heroes": [
       {
-       "id": "leviathan",
+       "id": "awakened-antandra",
        "pos": "F1"
       },
       {
-       "id": "saurus",
+       "id": "envydiel",
        "pos": "F2"
       },
       {
-       "id": "rosaline",
+       "id": "ivan",
        "pos": "B1"
       },
       {
-       "id": "awakened-solise",
+       "id": "palmer",
        "pos": "B2"
       },
       {
-       "id": "scarlet",
+       "id": "rosaline",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "leviathan": "duras-call",
-      "saurus": "duras-eye",
-      "rosaline": "duras-call",
-      "awakened-solise": "duras-call",
-      "scarlet": "duras-eye"
+      "awakened-antandra": "duras-eye",
+      "envydiel": "duras-eye",
+      "ivan": "duras-call",
+      "palmer": "duras-call",
+      "rosaline": "duras-call"
      },
-     "score": 61.2,
-     "why": "Built around Rosaline (S+ BOSS) and Awakened Solise (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Leviathan. Adds Saurus, Rosaline, Awakened Solise, Scarlet, which the community teams don't name.",
+     "score": 59.5,
+     "why": "Built around Envydiel (S+ BOSS) and Ivan (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Adds Awakened Antandra, Envydiel, Ivan, Palmer, Rosaline, which the community teams don't name.",
      "confidence": "medium"
     },
     {
@@ -1383,7 +1386,7 @@
        "pos": "F1"
       },
       {
-       "id": "awakened-antandra",
+       "id": "umbriel",
        "pos": "F2"
       },
       {
@@ -1391,7 +1394,7 @@
        "pos": "B1"
       },
       {
-       "id": "sion",
+       "id": "daemia",
        "pos": "B2"
       },
       {
@@ -1401,19 +1404,19 @@
      ],
      "artifacts": {
       "awakened-thoran": "duras-call",
-      "awakened-antandra": "duras-eye",
+      "umbriel": "duras-eye",
       "thalassa": "duras-call",
-      "sion": "duras-eye",
+      "daemia": "duras-eye",
       "awakened-pippa": "duras-eye"
      },
-     "score": 58.5,
-     "why": "Built around Sion (S+ BOSS) and Thalassa (S BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Thalassa, Awakened Pippa. Adds Awakened Thoran, Awakened Antandra, Sion, which the community teams don't name.",
+     "score": 57,
+     "why": "Built around Thalassa (S BOSS) and Daemia (S BOSS). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Thalassa, Daemia. Adds Awakened Thoran, Umbriel, Awakened Pippa, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
    "group": "boss",
-   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's guides also use 30 different heroes across six rounds. This week's boss, Dune Destroyer, stops healing and makes shields count, so heroes without shields hit much softer; the calculated lineups don't model that, so the community's Dune Destroyer teams above are the better guide."
+   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's guides also use 30 different heroes across six rounds. This week's boss, Burning Brute, stops attributes rising once a fight starts, so mid-fight buffers fall off (F.ATK is their best stat); the calculated lineups don't model that, so the community's Burning Brute teams above are the better guide."
   },
   {
    "id": "nightmare-corridor",
@@ -1431,160 +1434,13 @@
    ],
    "community": [
     {
-     "name": "Current rotation, boss 1 (6s kill)",
+     "name": "Current rotation, boss 1 (13s kill)",
      "consensus": "common",
-     "why": "Round 1 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Oct 25, 2026; 0:53 in total). Kill time with this team: 6 seconds. Without Severin the guide expects about 1:05 to 1:15 in total. Heroes and beast read from the guide's portraits.",
+     "why": "Round 1 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Nov 8, 2026; 1:08 in total). Kill time with this team: 13 seconds. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewq3g/nightmare_corridor_053_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xr3rfy/nightmare_corridor_108_guide_with_investments/"
      ],
-     "date": "2026-10-25",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "alvida",
-       "pos": "F1"
-      },
-      {
-       "id": "elthara",
-       "pos": "F2"
-      },
-      {
-       "id": "rowan",
-       "pos": "B1"
-      },
-      {
-       "id": "misha",
-       "pos": "B2"
-      },
-      {
-       "id": "severin",
-       "pos": "B3"
-      }
-     ],
-     "beast": "twinlum-spirit"
-    },
-    {
-     "name": "Current rotation, boss 2 (9s kill)",
-     "consensus": "common",
-     "why": "Round 2 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Oct 25, 2026; 0:53 in total). Kill time with this team: 9 seconds. Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewq3g/nightmare_corridor_053_guide_with_investments/"
-     ],
-     "date": "2026-10-25",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "misfortis",
-       "pos": "F1"
-      },
-      {
-       "id": "kyno",
-       "pos": "F2"
-      },
-      {
-       "id": "lan",
-       "pos": "B1"
-      },
-      {
-       "id": "kaelon",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-safiya",
-       "pos": "B3"
-      }
-     ],
-     "beast": "blazefang"
-    },
-    {
-     "name": "Current rotation, boss 3 (7s kill)",
-     "consensus": "common",
-     "why": "Round 3 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Oct 25, 2026; 0:53 in total). Kill time with this team: 7 seconds. Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewq3g/nightmare_corridor_053_guide_with_investments/"
-     ],
-     "date": "2026-10-25",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "harvey",
-       "pos": "F1"
-      },
-      {
-       "id": "kafka-hibino",
-       "pos": "F2"
-      },
-      {
-       "id": "sion",
-       "pos": "B1"
-      },
-      {
-       "id": "tavriel",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-pippa",
-       "pos": "B3"
-      }
-     ],
-     "beast": "count-snickerfang"
-    },
-    {
-     "name": "Current rotation, boss 4 (14s kill)",
-     "consensus": "common",
-     "why": "Round 4 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Oct 25, 2026; 0:53 in total). Kill time with this team: 14 seconds. The beast for this round could not be read. Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewq3g/nightmare_corridor_053_guide_with_investments/"
-     ],
-     "date": "2026-10-25",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "gorok",
-       "pos": "F1"
-      },
-      {
-       "id": "envydiel",
-       "pos": "F2"
-      },
-      {
-       "id": "aurelia",
-       "pos": "B1"
-      },
-      {
-       "id": "talimar",
-       "pos": "B2"
-      },
-      {
-       "id": "thalassa",
-       "pos": "B3"
-      }
-     ]
-    },
-    {
-     "name": "Current rotation, boss 5 (13s kill)",
-     "consensus": "common",
-     "why": "Round 5 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Oct 25, 2026; 0:53 in total). Kill time with this team: 13 seconds. The guide says Pegasus needs level 27. Heroes and beast read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewq3g/nightmare_corridor_053_guide_with_investments/"
-     ],
-     "date": "2026-10-25",
+     "date": "2026-11-08",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -1596,15 +1452,125 @@
        "pos": "F1"
       },
       {
-       "id": "begris",
+       "id": "talimar",
        "pos": "F2"
       },
       {
-       "id": "lysander",
+       "id": "awakened-skriath",
        "pos": "B1"
       },
       {
+       "id": "dracula",
+       "pos": "B2"
+      },
+      {
+       "id": "tavriel",
+       "pos": "B3"
+      }
+     ],
+     "beast": "count-snickerfang"
+    },
+    {
+     "name": "Current rotation, boss 2 (10s kill)",
+     "consensus": "common",
+     "why": "Round 2 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Nov 8, 2026; 1:08 in total). Kill time with this team: 10 seconds. Heroes read from the guide's portraits; its beast could not be read.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xr3rfy/nightmare_corridor_108_guide_with_investments/"
+     ],
+     "date": "2026-11-08",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "laios",
+       "pos": "F1"
+      },
+      {
+       "id": "sion",
+       "pos": "F2"
+      },
+      {
+       "id": "serenmira",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-pippa",
+       "pos": "B2"
+      },
+      {
+       "id": "lorsan",
+       "pos": "B3"
+      }
+     ]
+    },
+    {
+     "name": "Current rotation, boss 3 (14s kill)",
+     "consensus": "common",
+     "why": "Round 3 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Nov 8, 2026; 1:08 in total). Kill time with this team: 14 seconds. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xr3rfy/nightmare_corridor_108_guide_with_investments/"
+     ],
+     "date": "2026-11-08",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "atheus",
+       "pos": "F1"
+      },
+      {
+       "id": "gorok",
+       "pos": "F2"
+      },
+      {
+       "id": "envydiel",
+       "pos": "B1"
+      },
+      {
+       "id": "aurelia",
+       "pos": "B2"
+      },
+      {
+       "id": "misha",
+       "pos": "B3"
+      }
+     ],
+     "beast": "winged-lion"
+    },
+    {
+     "name": "Current rotation, boss 4 (13s kill)",
+     "consensus": "common",
+     "why": "Round 4 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Nov 8, 2026; 1:08 in total). Kill time with this team: 13 seconds. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xr3rfy/nightmare_corridor_108_guide_with_investments/"
+     ],
+     "date": "2026-11-08",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "begris",
+       "pos": "F1"
+      },
+      {
+       "id": "lysander",
+       "pos": "F2"
+      },
+      {
        "id": "daemia",
+       "pos": "B1"
+      },
+      {
+       "id": "lavatune",
        "pos": "B2"
       },
       {
@@ -1615,13 +1581,50 @@
      "beast": "nightfall-pegasus"
     },
     {
-     "name": "Current rotation, boss 6 (6s kill)",
+     "name": "Current rotation, boss 5 (11s kill)",
      "consensus": "common",
-     "why": "Round 6 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Oct 25, 2026; 0:53 in total). Kill time with this team: 6 seconds. Heroes and beast read from the guide's portraits.",
+     "why": "Round 5 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Nov 8, 2026; 1:08 in total). Kill time with this team: 11 seconds. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xewq3g/nightmare_corridor_053_guide_with_investments/"
+      "https://www.reddit.com/r/afkarena/comments/1xr3rfy/nightmare_corridor_108_guide_with_investments/"
      ],
-     "date": "2026-10-25",
+     "date": "2026-11-08",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "kyno",
+       "pos": "F1"
+      },
+      {
+       "id": "leviathan",
+       "pos": "F2"
+      },
+      {
+       "id": "elthara",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-theowyn",
+       "pos": "B2"
+      },
+      {
+       "id": "judy-punch",
+       "pos": "B3"
+      }
+     ],
+     "beast": "twinlum-spirit"
+    },
+    {
+     "name": "Current rotation, boss 6 (8s kill)",
+     "consensus": "common",
+     "why": "Round 6 of 6 in Manuel Alcayaga's Nightmare Corridor guide for the current boss rotation (Nov 8, 2026; 1:08 in total). Kill time with this team: 8 seconds. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xr3rfy/nightmare_corridor_108_guide_with_investments/"
+     ],
+     "date": "2026-11-08",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -1633,23 +1636,23 @@
        "pos": "F1"
       },
       {
-       "id": "hybris",
+       "id": "misfortis",
        "pos": "F2"
       },
       {
-       "id": "lavatune",
+       "id": "hybris",
        "pos": "B1"
       },
       {
-       "id": "awakened-theowyn",
+       "id": "lan",
        "pos": "B2"
       },
       {
-       "id": "dracula",
+       "id": "thalassa",
        "pos": "B3"
       }
      ],
-     "beast": "trickery-chest"
+     "beast": "blazefang"
     },
     {
      "name": "Dual-Mantle kill comps (Sion/Cha Hae-in, Envydiel/Kaelon, Elthara, Marcille)",
@@ -2574,143 +2577,33 @@
    "bossesUnknown": [],
    "community": [
     {
-     "name": "Groody LC Team 1 (filler)",
-     "consensus": "common",
-     "why": "Team 1 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: filler. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
+     "name": "Groody LC Team 1 (hard-carry)",
+     "consensus": "strong",
+     "why": "Team 1 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: hard-carry. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
      ],
-     "date": "2026-10-24",
+     "date": "2026-11-07",
      "dated": false,
-     "heroes": [
-      {
-       "id": "cha-hae-in",
-       "pos": "F1"
-      },
-      {
-       "id": "zolrath",
-       "pos": "F2"
-      },
-      {
-       "id": "sung-jinwoo",
-       "pos": "B1"
-      },
-      {
-       "id": "shuna",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-pippa",
-       "pos": "B3"
-      }
-     ],
      "partial": false,
      "positionsInferred": true,
      "subs": {},
      "options": [],
-     "beast": "blazefang",
-     "role": "filler"
-    },
-    {
-     "name": "Groody LC Team 2 (filler)",
-     "consensus": "common",
-     "why": "Team 2 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: filler. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
      "heroes": [
       {
-       "id": "kregor",
+       "id": "leviathan",
        "pos": "F1"
-      },
-      {
-       "id": "gorok",
-       "pos": "F2"
-      },
-      {
-       "id": "envydiel",
-       "pos": "B1"
-      },
-      {
-       "id": "selene",
-       "pos": "B2"
-      },
-      {
-       "id": "daemia",
-       "pos": "B3"
-      }
-     ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "beast": "flutterplume-owl",
-     "role": "filler"
-    },
-    {
-     "name": "Groody LC Team 3 (filler)",
-     "consensus": "common",
-     "why": "Team 3 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: filler. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
-     "heroes": [
-      {
-       "id": "awakened-lucius",
-       "pos": "F1"
-      },
-      {
-       "id": "jerome",
-       "pos": "F2"
-      },
-      {
-       "id": "aurelia",
-       "pos": "B1"
-      },
-      {
-       "id": "lavatune",
-       "pos": "B2"
-      },
-      {
-       "id": "eugene",
-       "pos": "B3"
-      }
-     ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "beast": "shroom-spooder",
-     "role": "filler"
-    },
-    {
-     "name": "Groody LC Team 4 (semi-carry)",
-     "consensus": "common",
-     "why": "Team 4 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: semi-carry. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
-     "heroes": [
-      {
-       "id": "harvey",
-       "pos": "F1"
-      },
-      {
-       "id": "rem",
-       "pos": "F2"
       },
       {
        "id": "hybris",
+       "pos": "F2"
+      },
+      {
+       "id": "lan",
        "pos": "B1"
       },
       {
-       "id": "valeri",
+       "id": "dracula",
        "pos": "B2"
       },
       {
@@ -2718,109 +2611,33 @@
        "pos": "B3"
       }
      ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "beast": "trickery-chest",
-     "role": "semi-carry"
-    },
-    {
-     "name": "Groody LC Team 5 (filler)",
-     "consensus": "common",
-     "why": "Team 5 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: filler. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
-     "heroes": [
-      {
-       "id": "albedo",
-       "pos": "F1"
-      },
-      {
-       "id": "ivan",
-       "pos": "F2"
-      },
-      {
-       "id": "awakened-skriath",
-       "pos": "B1"
-      },
-      {
-       "id": "severin",
-       "pos": "B2"
-      },
-      {
-       "id": "sion",
-       "pos": "B3"
-      }
-     ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "beast": "talismane",
-     "role": "filler"
-    },
-    {
-     "name": "Groody LC Team 6 (hard-carry)",
-     "consensus": "common",
-     "why": "Team 6 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: hard-carry. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
-     "heroes": [
-      {
-       "id": "awakened-thoran",
-       "pos": "F1"
-      },
-      {
-       "id": "kafka-hibino",
-       "pos": "F2"
-      },
-      {
-       "id": "shalltear-bloodfallen",
-       "pos": "B1"
-      },
-      {
-       "id": "kikoru-shinomiya",
-       "pos": "B2"
-      },
-      {
-       "id": "flora",
-       "pos": "B3"
-      }
-     ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "beast": "slumber-seal",
+     "beast": "treatspector",
      "role": "hard-carry"
     },
     {
-     "name": "Groody LC Team 7 (filler)",
+     "name": "Groody LC Team 2 (filler)",
      "consensus": "common",
-     "why": "Team 7 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: filler. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
+     "why": "Team 2 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: filler. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
      ],
-     "date": "2026-10-24",
+     "date": "2026-11-07",
      "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
      "heroes": [
       {
        "id": "alna",
        "pos": "F1"
       },
       {
-       "id": "kaelon",
+       "id": "kikoru-shinomiya",
        "pos": "F2"
       },
       {
-       "id": "liberta",
+       "id": "skylan",
        "pos": "B1"
       },
       {
@@ -2832,37 +2649,37 @@
        "pos": "B3"
       }
      ],
+     "beast": "trickery-chest",
+     "role": "filler"
+    },
+    {
+     "name": "Groody LC Team 3 (filler)",
+     "consensus": "common",
+     "why": "Team 3 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: filler. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
      "partial": false,
      "positionsInferred": true,
      "subs": {},
      "options": [],
-     "beast": "ice-crown",
-     "role": "filler"
-    },
-    {
-     "name": "Groody LC Team 8 (semi-carry)",
-     "consensus": "common",
-     "why": "Team 8 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: semi-carry. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
      "heroes": [
       {
        "id": "alvida",
        "pos": "F1"
       },
       {
-       "id": "haelia",
+       "id": "shalltear-bloodfallen",
        "pos": "F2"
       },
       {
-       "id": "awakened-athalia",
+       "id": "haelia",
        "pos": "B1"
       },
       {
-       "id": "awakened-lyca",
+       "id": "serenmira",
        "pos": "B2"
       },
       {
@@ -2870,71 +2687,33 @@
        "pos": "B3"
       }
      ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
      "beast": "pearlcrest-ibis",
-     "role": "semi-carry"
-    },
-    {
-     "name": "Groody LC Team 9 (filler)",
-     "consensus": "common",
-     "why": "Team 9 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: filler. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
-     "heroes": [
-      {
-       "id": "begris",
-       "pos": "F1"
-      },
-      {
-       "id": "awakened-eironn",
-       "pos": "F2"
-      },
-      {
-       "id": "misha",
-       "pos": "B1"
-      },
-      {
-       "id": "judy-punch",
-       "pos": "B2"
-      },
-      {
-       "id": "knox",
-       "pos": "B3"
-      }
-     ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "beast": "fox-fatale",
      "role": "filler"
     },
     {
-     "name": "Groody LC Team 10 (hard-carry)",
-     "consensus": "common",
-     "why": "Team 10 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: hard-carry. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
+     "name": "Groody LC Team 4 (hard-carry)",
+     "consensus": "strong",
+     "why": "Team 4 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: hard-carry. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
      ],
-     "date": "2026-10-24",
+     "date": "2026-11-07",
      "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
      "heroes": [
       {
        "id": "awakened-shemira",
        "pos": "F1"
       },
       {
-       "id": "leviathan",
+       "id": "athena",
        "pos": "F2"
       },
       {
-       "id": "athena",
+       "id": "misfortis",
        "pos": "B1"
       },
       {
@@ -2946,98 +2725,60 @@
        "pos": "B3"
       }
      ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
      "beast": "nightfall-pegasus",
      "role": "hard-carry"
     },
     {
-     "name": "Groody LC Team 11 (MVP team)",
+     "name": "Groody LC Team 5 (carry)",
      "consensus": "common",
-     "why": "Team 11 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: MVP team. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
+     "why": "Team 5 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: carry. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
      ],
-     "date": "2026-10-24",
+     "date": "2026-11-07",
      "dated": false,
-     "heroes": [
-      {
-       "id": "misfortis",
-       "pos": "F1"
-      },
-      {
-       "id": "hildwin",
-       "pos": "F2"
-      },
-      {
-       "id": "dracula",
-       "pos": "B1"
-      },
-      {
-       "id": "awakened-theowyn",
-       "pos": "B2"
-      },
-      {
-       "id": "gavus",
-       "pos": "B3"
-      }
-     ],
      "partial": false,
      "positionsInferred": true,
      "subs": {},
      "options": [],
-     "beast": "twinlum-spirit",
-     "role": "MVP team"
-    },
-    {
-     "name": "Groody LC Team 12 (anti-swipe)",
-     "consensus": "common",
-     "why": "Team 12 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: anti-swipe. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
      "heroes": [
       {
-       "id": "maetria",
+       "id": "saitama",
        "pos": "F1"
       },
       {
-       "id": "icariel",
+       "id": "cha-hae-in",
        "pos": "F2"
       },
       {
-       "id": "serenmira",
+       "id": "awakened-safiya",
        "pos": "B1"
       },
       {
-       "id": "mira",
+       "id": "shuna",
        "pos": "B2"
       },
       {
-       "id": "zohra",
+       "id": "awakened-fawkes",
        "pos": "B3"
       }
      ],
+     "beast": "blazefang",
+     "role": "carry"
+    },
+    {
+     "name": "Groody LC Team 6 (MVP team)",
+     "consensus": "strong",
+     "why": "Team 6 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: MVP team. Groody calls this MVP slightly weaker than the last one, built to enable a much stronger Hybris team with a well-balanced order of actions. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
      "partial": false,
      "positionsInferred": true,
      "subs": {},
      "options": [],
-     "beast": "count-snickerfang",
-     "role": "anti-swipe"
-    },
-    {
-     "name": "Groody LC Team 13 (MVP team)",
-     "consensus": "common",
-     "why": "Team 13 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: MVP team. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
-     ],
-     "date": "2026-10-24",
-     "dated": false,
      "heroes": [
       {
        "id": "awakened-estrilda",
@@ -3052,58 +2793,320 @@
        "pos": "B1"
       },
       {
-       "id": "thalassa",
+       "id": "elthara",
        "pos": "B2"
       },
       {
-       "id": "lan",
+       "id": "thalassa",
        "pos": "B3"
       }
      ],
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "beast": "treatspector",
+     "beast": "rock-crown-lizard",
      "role": "MVP team"
     },
     {
-     "name": "Groody LC Team 14 (carry)",
+     "name": "Groody LC Team 7 (anti-swipe)",
      "consensus": "common",
-     "why": "Team 14 of 14 in Groody's Legends Championship guide (Oct 24, 2026, '2nd update'), role: carry. The author calls the guide experimental after Awakened Theowyn's release. Heroes read from the guide's portraits.",
+     "why": "Team 7 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: anti-swipe. Heroes and beast read from the guide's portraits.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xe45yp/legends_championship_kraken_meta_teams_14_teams/"
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
      ],
-     "date": "2026-10-24",
+     "date": "2026-11-07",
      "dated": false,
-     "heroes": [
-      {
-       "id": "saitama",
-       "pos": "F1"
-      },
-      {
-       "id": "elthara",
-       "pos": "F2"
-      },
-      {
-       "id": "skylan",
-       "pos": "B1"
-      },
-      {
-       "id": "awakened-fawkes",
-       "pos": "B2"
-      },
-      {
-       "id": "gorren",
-       "pos": "B3"
-      }
-     ],
      "partial": false,
      "positionsInferred": true,
      "subs": {},
      "options": [],
+     "heroes": [
+      {
+       "id": "maetria",
+       "pos": "F1"
+      },
+      {
+       "id": "icariel",
+       "pos": "F2"
+      },
+      {
+       "id": "mira",
+       "pos": "B1"
+      },
+      {
+       "id": "liberta",
+       "pos": "B2"
+      },
+      {
+       "id": "zohra",
+       "pos": "B3"
+      }
+     ],
+     "beast": "count-snickerfang",
+     "role": "anti-swipe"
+    },
+    {
+     "name": "Groody LC Team 8 (hard-carry)",
+     "consensus": "strong",
+     "why": "Team 8 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: hard-carry. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "awakened-thoran",
+       "pos": "F1"
+      },
+      {
+       "id": "kafka-hibino",
+       "pos": "F2"
+      },
+      {
+       "id": "awakened-athalia",
+       "pos": "B1"
+      },
+      {
+       "id": "talene",
+       "pos": "B2"
+      },
+      {
+       "id": "flora",
+       "pos": "B3"
+      }
+     ],
+     "beast": "slumber-seal",
+     "role": "hard-carry"
+    },
+    {
+     "name": "Groody LC Team 9 (filler)",
+     "consensus": "common",
+     "why": "Team 9 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: filler. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "jerome",
+       "pos": "F1"
+      },
+      {
+       "id": "gorok",
+       "pos": "F2"
+      },
+      {
+       "id": "zolrath",
+       "pos": "B1"
+      },
+      {
+       "id": "envydiel",
+       "pos": "B2"
+      },
+      {
+       "id": "daemia",
+       "pos": "B3"
+      }
+     ],
+     "beast": "flutterplume-owl",
+     "role": "filler"
+    },
+    {
+     "name": "Groody LC Team 10 (filler)",
+     "consensus": "common",
+     "why": "Team 10 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: filler. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "selene",
+       "pos": "F1"
+      },
+      {
+       "id": "severin",
+       "pos": "F2"
+      },
+      {
+       "id": "awakened-pippa",
+       "pos": "B1"
+      },
+      {
+       "id": "gorren",
+       "pos": "B2"
+      },
+      {
+       "id": "kaelon",
+       "pos": "B3"
+      }
+     ],
      "beast": "pandy-dumpty",
-     "role": "carry"
+     "role": "filler"
+    },
+    {
+     "name": "Groody LC Team 11 (filler)",
+     "consensus": "common",
+     "why": "Team 11 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: filler. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "awakened-lucius",
+       "pos": "F1"
+      },
+      {
+       "id": "kregor",
+       "pos": "F2"
+      },
+      {
+       "id": "rem",
+       "pos": "B1"
+      },
+      {
+       "id": "lavatune",
+       "pos": "B2"
+      },
+      {
+       "id": "eugene",
+       "pos": "B3"
+      }
+     ],
+     "beast": "shroom-spooder",
+     "role": "filler"
+    },
+    {
+     "name": "Groody LC Team 12 (hard-carry)",
+     "consensus": "strong",
+     "why": "Team 12 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: hard-carry. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "valeri",
+       "pos": "F1"
+      },
+      {
+       "id": "hildwin",
+       "pos": "F2"
+      },
+      {
+       "id": "awakened-theowyn",
+       "pos": "B1"
+      },
+      {
+       "id": "trix",
+       "pos": "B2"
+      },
+      {
+       "id": "gavus",
+       "pos": "B3"
+      }
+     ],
+     "beast": "twinlum-spirit",
+     "role": "hard-carry"
+    },
+    {
+     "name": "Groody LC Team 13 (filler)",
+     "consensus": "common",
+     "why": "Team 13 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: filler. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "begris",
+       "pos": "F1"
+      },
+      {
+       "id": "awakened-eironn",
+       "pos": "F2"
+      },
+      {
+       "id": "misha",
+       "pos": "B1"
+      },
+      {
+       "id": "rimuru",
+       "pos": "B2"
+      },
+      {
+       "id": "tavriel",
+       "pos": "B3"
+      }
+     ],
+     "beast": "fox-fatale",
+     "role": "filler"
+    },
+    {
+     "name": "Groody LC Team 14 (filler)",
+     "consensus": "common",
+     "why": "Team 14 of 14 in Groody's Legends Championship guide (Nov 7, 2026, for the next season), role: filler. Heroes and beast read from the guide's portraits.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xqab05/legends_championship_kraken_meta_teams_14_teams/"
+     ],
+     "date": "2026-11-07",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "knox",
+       "pos": "F1"
+      },
+      {
+       "id": "judy-punch",
+       "pos": "F2"
+      },
+      {
+       "id": "sung-jinwoo",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-lyca",
+       "pos": "B2"
+      },
+      {
+       "id": "ivan",
+       "pos": "B3"
+      }
+     ],
+     "beast": "aureus",
+     "role": "filler"
     }
    ],
    "ai": [
@@ -3111,11 +3114,47 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "jerome",
+       "id": "athena",
        "pos": "F1"
       },
       {
+       "id": "jerome",
+       "pos": "F2"
+      },
+      {
        "id": "awakened-athalia",
+       "pos": "B1"
+      },
+      {
+       "id": "velufira",
+       "pos": "B2"
+      },
+      {
+       "id": "medusa",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "athena": "duras-call",
+      "jerome": "duras-eye",
+      "awakened-athalia": "duras-eye",
+      "velufira": "duras-call",
+      "medusa": "duras-eye"
+     },
+     "score": 68.7,
+     "why": "Built around Velufira (S+ PVP) and Awakened Athalia (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
+     "differs": "Agrees on Athena, Jerome, Awakened Athalia, Velufira, Medusa.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 2",
+     "heroes": [
+      {
+       "id": "awakened-thoran",
+       "pos": "F1"
+      },
+      {
+       "id": "hybris",
        "pos": "F2"
       },
       {
@@ -3123,60 +3162,24 @@
        "pos": "B1"
       },
       {
-       "id": "awakened-belinda",
-       "pos": "B2"
-      },
-      {
        "id": "lavatune",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "jerome": "duras-eye",
-      "awakened-athalia": "duras-eye",
-      "liberta": "duras-call",
-      "awakened-belinda": "duras-eye",
-      "lavatune": "duras-call"
-     },
-     "score": 68.7,
-     "why": "Built around Liberta (S+ PVP) and Jerome (S+ PVP). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Jerome, Awakened Athalia, Liberta, Lavatune. Adds Awakened Belinda, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 2",
-     "heroes": [
-      {
-       "id": "athena",
-       "pos": "F1"
-      },
-      {
-       "id": "cha-hae-in",
-       "pos": "F2"
-      },
-      {
-       "id": "medusa",
-       "pos": "B1"
-      },
-      {
-       "id": "sung-jinwoo",
        "pos": "B2"
       },
       {
-       "id": "aurelia",
+       "id": "awakened-belinda",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "athena": "duras-call",
-      "cha-hae-in": "duras-eye",
-      "medusa": "duras-eye",
-      "sung-jinwoo": "duras-eye",
-      "aurelia": "duras-eye"
+      "awakened-thoran": "duras-call",
+      "hybris": "duras-eye",
+      "liberta": "duras-call",
+      "lavatune": "duras-call",
+      "awakened-belinda": "duras-eye"
      },
-     "score": 68.1,
-     "why": "Built around Cha Hae-in (S+ PVP) and Sung Jinwoo (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa, Cha Hae-in + Sung Jinwoo.",
-     "differs": "Agrees on Athena, Cha Hae-in, Medusa, Sung Jinwoo, Aurelia.",
+     "score": 68.4,
+     "why": "Built around Hybris (S+ PVP) and Liberta (S+ PVP). Covers frontline, sustain, damage, control.",
+     "differs": "Agrees on Awakened Thoran, Hybris, Liberta, Lavatune. Adds Awakened Belinda, which the community teams don't name.",
      "confidence": "medium"
     },
     {
@@ -3187,11 +3190,11 @@
        "pos": "F1"
       },
       {
-       "id": "hybris",
+       "id": "cha-hae-in",
        "pos": "F2"
       },
       {
-       "id": "awakened-lyca",
+       "id": "sung-jinwoo",
        "pos": "B1"
       },
       {
@@ -3199,20 +3202,20 @@
        "pos": "B2"
       },
       {
-       "id": "envydiel",
+       "id": "awakened-lyca",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "kyno": "duras-call",
-      "hybris": "duras-eye",
-      "awakened-lyca": "duras-eye",
+      "cha-hae-in": "duras-eye",
+      "sung-jinwoo": "duras-eye",
       "daemia": "duras-eye",
-      "envydiel": "duras-eye"
+      "awakened-lyca": "duras-eye"
      },
-     "score": 66,
-     "why": "Built around Hybris (S+ PVP) and Awakened Lyca (S+ PVP). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Kyno, Hybris, Awakened Lyca, Daemia, Envydiel.",
+     "score": 68.4,
+     "why": "Built around Cha Hae-in (S+ PVP) and Sung Jinwoo (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Cha Hae-in + Sung Jinwoo.",
+     "differs": "Agrees on Kyno, Cha Hae-in, Sung Jinwoo, Daemia, Awakened Lyca.",
      "confidence": "medium"
     }
    ],
@@ -3230,13 +3233,13 @@
    "bossesUnknown": [],
    "community": [
     {
-     "name": "Pure Realm team 1",
-     "consensus": "common",
-     "why": "Team 1 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Pure Realm debuff (Oct 30, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 65 times. Pure Realm gives 400% max HP and 50 Vitality and scales ATK, DEF, Haste and Energy with current HP, so tanks and HP-scaling heroes shine. Ice Crown is shown as the other beast.",
+     "name": "Fog team 1",
+     "consensus": "strong",
+     "why": "Team 1 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Fog debuff (Nov 13, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 100 times. Under Fog every hero is factionless, so faction skills and faction buffs do nothing. Treatspector is shown as the other beast.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xjc2g9/treasure_scramble_pure_realm_7_teams_guide_with/"
+      "https://www.reddit.com/r/afkarena/comments/1xv1ki2/treasure_scramble_fog_7_teams_guide_with/"
      ],
-     "date": "2026-10-30",
+     "date": "2026-11-13",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -3248,32 +3251,69 @@
        "pos": "F1"
       },
       {
-       "id": "envydiel",
+       "id": "misfortis",
        "pos": "F2"
       },
       {
-       "id": "aurelia",
+       "id": "hybris",
        "pos": "B1"
       },
       {
-       "id": "gorren",
+       "id": "dracula",
        "pos": "B2"
       },
       {
-       "id": "gavus",
+       "id": "velufira",
        "pos": "B3"
       }
      ],
      "beast": "trickery-chest"
     },
     {
-     "name": "Pure Realm team 2",
+     "name": "Fog team 2",
      "consensus": "strong",
-     "why": "Team 2 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Pure Realm debuff (Oct 30, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 100 times. Pure Realm gives 400% max HP and 50 Vitality and scales ATK, DEF, Haste and Energy with current HP, so tanks and HP-scaling heroes shine. Count Snickerfang is shown as the other beast.",
+     "why": "Team 2 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Fog debuff (Nov 13, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 96 times. Under Fog every hero is factionless, so faction skills and faction buffs do nothing. The guide says Kikoru needs more data but looks like a solid unit for the seal team.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xjc2g9/treasure_scramble_pure_realm_7_teams_guide_with/"
+      "https://www.reddit.com/r/afkarena/comments/1xv1ki2/treasure_scramble_fog_7_teams_guide_with/"
      ],
-     "date": "2026-10-30",
+     "date": "2026-11-13",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "kafka-hibino",
+       "pos": "F1"
+      },
+      {
+       "id": "kikoru-shinomiya",
+       "pos": "F2"
+      },
+      {
+       "id": "shalltear-bloodfallen",
+       "pos": "B1"
+      },
+      {
+       "id": "maetria",
+       "pos": "B2"
+      },
+      {
+       "id": "flora",
+       "pos": "B3"
+      }
+     ],
+     "beast": "slumber-seal"
+    },
+    {
+     "name": "Fog team 3",
+     "consensus": "strong",
+     "why": "Team 3 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Fog debuff (Nov 13, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 100 times. Under Fog every hero is factionless, so faction skills and faction buffs do nothing. Count Snickerfang is shown as the other beast.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xv1ki2/treasure_scramble_fog_7_teams_guide_with/"
+     ],
+     "date": "2026-11-13",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -3285,32 +3325,32 @@
        "pos": "F1"
       },
       {
-       "id": "awakened-estrilda",
+       "id": "harvey",
        "pos": "F2"
       },
       {
-       "id": "gorok",
+       "id": "sung-jinwoo",
        "pos": "B1"
       },
       {
-       "id": "sung-jinwoo",
+       "id": "envydiel",
        "pos": "B2"
       },
       {
-       "id": "awakened-eluard",
+       "id": "gavus",
        "pos": "B3"
       }
      ],
      "beast": "flutterplume-owl"
     },
     {
-     "name": "Pure Realm team 3",
+     "name": "Fog team 4",
      "consensus": "common",
-     "why": "Team 3 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Pure Realm debuff (Oct 30, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 42 times. Pure Realm gives 400% max HP and 50 Vitality and scales ATK, DEF, Haste and Energy with current HP, so tanks and HP-scaling heroes shine.",
+     "why": "Team 4 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Fog debuff (Nov 13, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 52 times. Under Fog every hero is factionless, so faction skills and faction buffs do nothing. Treatspector is shown as the other beast. The guide says Greisman was tested here with mixed results.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xjc2g9/treasure_scramble_pure_realm_7_teams_guide_with/"
+      "https://www.reddit.com/r/afkarena/comments/1xv1ki2/treasure_scramble_fog_7_teams_guide_with/"
      ],
-     "date": "2026-10-30",
+     "date": "2026-11-13",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -3322,11 +3362,11 @@
        "pos": "F1"
       },
       {
-       "id": "valeri",
+       "id": "gorok",
        "pos": "F2"
       },
       {
-       "id": "elthara",
+       "id": "valeri",
        "pos": "B1"
       },
       {
@@ -3338,90 +3378,16 @@
        "pos": "B3"
       }
      ],
-     "beast": "blazefang"
+     "beast": "pandy-dumpty"
     },
     {
-     "name": "Pure Realm team 4",
-     "consensus": "strong",
-     "why": "Team 4 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Pure Realm debuff (Oct 30, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 100 times. Pure Realm gives 400% max HP and 50 Vitality and scales ATK, DEF, Haste and Energy with current HP, so tanks and HP-scaling heroes shine. With Pandy Dumpty, the guide says to put Hybris at the bottom for its protection.",
+     "name": "Fog team 5",
+     "consensus": "niche",
+     "why": "Team 5 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Fog debuff (Nov 13, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 24 times. Under Fog every hero is factionless, so faction skills and faction buffs do nothing.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xjc2g9/treasure_scramble_pure_realm_7_teams_guide_with/"
+      "https://www.reddit.com/r/afkarena/comments/1xv1ki2/treasure_scramble_fog_7_teams_guide_with/"
      ],
-     "date": "2026-10-30",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "misfortis",
-       "pos": "F1"
-      },
-      {
-       "id": "hybris",
-       "pos": "F2"
-      },
-      {
-       "id": "zolrath",
-       "pos": "B1"
-      },
-      {
-       "id": "dracula",
-       "pos": "B2"
-      },
-      {
-       "id": "shuna",
-       "pos": "B3"
-      }
-     ],
-     "beast": "treatspector"
-    },
-    {
-     "name": "Pure Realm team 5",
-     "consensus": "strong",
-     "why": "Team 5 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Pure Realm debuff (Oct 30, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 100 times. Pure Realm gives 400% max HP and 50 Vitality and scales ATK, DEF, Haste and Energy with current HP, so tanks and HP-scaling heroes shine.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xjc2g9/treasure_scramble_pure_realm_7_teams_guide_with/"
-     ],
-     "date": "2026-10-30",
-     "dated": false,
-     "partial": false,
-     "positionsInferred": true,
-     "subs": {},
-     "options": [],
-     "heroes": [
-      {
-       "id": "kyno",
-       "pos": "F1"
-      },
-      {
-       "id": "odysseus",
-       "pos": "F2"
-      },
-      {
-       "id": "thalassa",
-       "pos": "B1"
-      },
-      {
-       "id": "velufira",
-       "pos": "B2"
-      },
-      {
-       "id": "lan",
-       "pos": "B3"
-      }
-     ],
-     "beast": "twinlum-spirit"
-    },
-    {
-     "name": "Pure Realm team 6",
-     "consensus": "common",
-     "why": "Team 6 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Pure Realm debuff (Oct 30, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 46 times. Pure Realm gives 400% max HP and 50 Vitality and scales ATK, DEF, Haste and Energy with current HP, so tanks and HP-scaling heroes shine. The guide says Alvida really wants SI +40.",
-     "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xjc2g9/treasure_scramble_pure_realm_7_teams_guide_with/"
-     ],
-     "date": "2026-10-30",
+     "date": "2026-11-13",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -3452,13 +3418,50 @@
      "beast": "nightfall-pegasus"
     },
     {
-     "name": "Pure Realm team 7",
+     "name": "Fog team 6",
      "consensus": "strong",
-     "why": "Team 7 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Pure Realm debuff (Oct 30, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 84 times. Pure Realm gives 400% max HP and 50 Vitality and scales ATK, DEF, Haste and Energy with current HP, so tanks and HP-scaling heroes shine. Some players use Awakened Theowyn in place of Maetria, but the guide calls Maetria the core.",
+     "why": "Team 6 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Fog debuff (Nov 13, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 100 times. Under Fog every hero is factionless, so faction skills and faction buffs do nothing.",
      "sources": [
-      "https://www.reddit.com/r/afkarena/comments/1xjc2g9/treasure_scramble_pure_realm_7_teams_guide_with/"
+      "https://www.reddit.com/r/afkarena/comments/1xv1ki2/treasure_scramble_fog_7_teams_guide_with/"
      ],
-     "date": "2026-10-30",
+     "date": "2026-11-13",
+     "dated": false,
+     "partial": false,
+     "positionsInferred": true,
+     "subs": {},
+     "options": [],
+     "heroes": [
+      {
+       "id": "awakened-estrilda",
+       "pos": "F1"
+      },
+      {
+       "id": "odysseus",
+       "pos": "F2"
+      },
+      {
+       "id": "kyno",
+       "pos": "B1"
+      },
+      {
+       "id": "thalassa",
+       "pos": "B2"
+      },
+      {
+       "id": "lan",
+       "pos": "B3"
+      }
+     ],
+     "beast": "twinlum-spirit"
+    },
+    {
+     "name": "Fog team 7",
+     "consensus": "niche",
+     "why": "Team 7 of 7 in Manuel Alcayaga's Treasure Scramble guide for the Fog debuff (Nov 13, 2026), from the top teams at ranks 10-20 in regions 10 to 40: seen 22 times. Under Fog every hero is factionless, so faction skills and faction buffs do nothing.",
+     "sources": [
+      "https://www.reddit.com/r/afkarena/comments/1xv1ki2/treasure_scramble_fog_7_teams_guide_with/"
+     ],
+     "date": "2026-11-13",
      "dated": false,
      "partial": false,
      "positionsInferred": true,
@@ -3470,23 +3473,23 @@
        "pos": "F1"
       },
       {
-       "id": "kafka-hibino",
+       "id": "alna",
        "pos": "F2"
       },
       {
-       "id": "maetria",
+       "id": "elthara",
        "pos": "B1"
       },
       {
-       "id": "medusa",
+       "id": "awakened-eluard",
        "pos": "B2"
       },
       {
-       "id": "flora",
+       "id": "medusa",
        "pos": "B3"
       }
      ],
-     "beast": "slumber-seal"
+     "beast": "blazefang"
     }
    ],
    "ai": [
@@ -3494,7 +3497,7 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "athena",
+       "id": "kyno",
        "pos": "F1"
       },
       {
@@ -3502,43 +3505,43 @@
        "pos": "F2"
       },
       {
-       "id": "medusa",
+       "id": "aurelia",
        "pos": "B1"
       },
       {
-       "id": "envydiel",
+       "id": "sung-jinwoo",
        "pos": "B2"
       },
       {
-       "id": "sung-jinwoo",
+       "id": "awakened-lyca",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "athena": "duras-call",
+      "kyno": "duras-call",
       "cha-hae-in": "duras-eye",
-      "medusa": "duras-eye",
-      "envydiel": "duras-eye",
-      "sung-jinwoo": "duras-eye"
+      "aurelia": "duras-eye",
+      "sung-jinwoo": "duras-eye",
+      "awakened-lyca": "duras-eye"
      },
-     "score": 68.9,
-     "why": "Built around Sung Jinwoo (S+ PVP) and Envydiel (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa, Sung Jinwoo + Cha Hae-in.",
-     "differs": "Agrees on Athena, Medusa, Envydiel, Sung Jinwoo. Adds Cha Hae-in, which the community teams don't name.",
+     "score": 66.5,
+     "why": "Built around Sung Jinwoo (S+ PVP) and Awakened Lyca (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Sung Jinwoo + Cha Hae-in.",
+     "differs": "Agrees on Kyno, Sung Jinwoo, Awakened Lyca. Adds Cha Hae-in, Aurelia, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 2",
      "heroes": [
       {
-       "id": "kyno",
+       "id": "athena",
        "pos": "F1"
       },
       {
-       "id": "awakened-athalia",
+       "id": "hybris",
        "pos": "F2"
       },
       {
-       "id": "velufira",
+       "id": "medusa",
        "pos": "B1"
       },
       {
@@ -3551,26 +3554,26 @@
       }
      ],
      "artifacts": {
-      "kyno": "duras-call",
-      "awakened-athalia": "duras-eye",
-      "velufira": "duras-call",
+      "athena": "duras-call",
+      "hybris": "duras-eye",
+      "medusa": "duras-eye",
       "awakened-belinda": "duras-eye",
       "lavatune": "duras-call"
      },
-     "score": 66.4,
-     "why": "Built around Velufira (S+ PVP) and Kyno (S PVP). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Kyno, Velufira. Adds Awakened Athalia, Awakened Belinda, Lavatune, which the community teams don't name.",
+     "score": 66.1,
+     "why": "Built around Hybris (S+ PVP) and Awakened Belinda (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Medusa + Athena.",
+     "differs": "Agrees on Athena, Hybris, Medusa. Adds Awakened Belinda, Lavatune, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 3",
      "heroes": [
       {
-       "id": "jerome",
+       "id": "leviathan",
        "pos": "F1"
       },
       {
-       "id": "hybris",
+       "id": "awakened-athalia",
        "pos": "F2"
       },
       {
@@ -3578,30 +3581,30 @@
        "pos": "B1"
       },
       {
-       "id": "aurelia",
+       "id": "envydiel",
        "pos": "B2"
       },
       {
-       "id": "awakened-lyca",
+       "id": "velufira",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "jerome": "duras-eye",
-      "hybris": "duras-eye",
+      "leviathan": "duras-call",
+      "awakened-athalia": "duras-eye",
       "thalassa": "duras-call",
-      "aurelia": "duras-eye",
-      "awakened-lyca": "duras-eye"
+      "envydiel": "duras-eye",
+      "velufira": "duras-call"
      },
-     "score": 66.2,
-     "why": "Built around Hybris (S+ PVP) and Aurelia (S+ PVP). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Hybris, Thalassa, Aurelia, Awakened Lyca. Adds Jerome, which the community teams don't name.",
+     "score": 65.9,
+     "why": "Built around Envydiel (S+ PVP) and Velufira (S+ PVP). Covers frontline, sustain, damage, control.",
+     "differs": "Agrees on Leviathan, Thalassa, Envydiel, Velufira. Adds Awakened Athalia, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
    "group": "pvp",
    "teamsNote": "The exact number of teams was not confirmed this week. 3 is a starting point; change it in the builder.",
-   "aiNotes": "Balanced the same way as Legends Championship. The weekly debuff changes what works: under Pure Realm (Oct 2026) tanks and HP-scaling heroes shine, which the calculation doesn't model, so lean on the community's Pure Realm teams above."
+   "aiNotes": "Balanced the same way as Legends Championship. The weekly debuff changes what works: under Fog (Nov 2026) every hero is factionless, so faction skills and buffs do nothing, which the calculation doesn't model; lean on the community's Fog teams above."
   },
   {
    "id": "guild-trials",
@@ -4140,11 +4143,12 @@
      "awakened-athalia"
     ],
     "name": "Athena + Awakened Athalia",
-    "why": "Paired in 4 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Guild Trials). Athena brings tank, Awakened Athalia brings burst.",
+    "why": "Paired in 5 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Athena brings tank, Awakened Athalia brings burst.",
     "modes": [
      "King's Tower",
      "Arcane Labyrinth",
      "Abyssal Expedition",
+     "Legends Championship",
      "Guild Trials"
     ]
    },
@@ -4154,53 +4158,43 @@
      "medusa"
     ],
     "name": "Awakened Athalia + Medusa",
-    "why": "Paired in 4 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Guild Trials). Awakened Athalia brings burst, Medusa brings debuffer.",
+    "why": "Paired in 5 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Awakened Athalia brings burst, Medusa brings debuffer.",
     "modes": [
      "King's Tower",
      "Arcane Labyrinth",
      "Abyssal Expedition",
+     "Legends Championship",
      "Guild Trials"
     ]
    },
    {
     "heroes": [
-     "rosaline",
-     "scarlet"
+     "awakened-athalia",
+     "awakened-baden"
     ],
-    "name": "Rosaline + Scarlet",
-    "why": "Paired in 4 calculated lineups (Faction Towers, Twisted Realm, Cursed Realm, Guild Hunts (Wrizz / Soren)). Rosaline brings buffer, Scarlet brings burst.",
+    "name": "Awakened Athalia + Awakened Baden",
+    "why": "Paired in 6 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Awakened Athalia brings burst, Awakened Baden brings sustained-dps.",
     "modes": [
-     "Faction Towers",
-     "Twisted Realm",
-     "Cursed Realm",
-     "Guild Hunts (Wrizz / Soren)"
-    ]
+     "King's Tower",
+     "Arcane Labyrinth",
+     "Abyssal Expedition",
+     "Legends Championship",
+     "Treasure Scramble",
+     "Guild Trials"
+    ],
+    "reviewed": true
    },
    {
     "heroes": [
-     "envydiel",
-     "hybris"
+     "awakened-athalia",
+     "awakened-lyca"
     ],
-    "name": "Envydiel + Hybris",
-    "why": "Paired in 4 calculated lineups (Faction Towers, Cursed Realm, Nightmare Corridor, Legends Championship). Envydiel brings sustained-dps, Hybris brings burst.",
+    "name": "Awakened Athalia + Awakened Lyca",
+    "why": "Paired in 4 calculated lineups (King's Tower, Abyssal Expedition, Cursed Realm, Guild Trials). Awakened Athalia brings burst, Awakened Lyca brings sustained-dps.",
     "modes": [
-     "Faction Towers",
-     "Cursed Realm",
-     "Nightmare Corridor",
-     "Legends Championship"
-    ]
-   },
-   {
-    "heroes": [
-     "hybris",
-     "jerome"
-    ],
-    "name": "Hybris + Jerome",
-    "why": "Paired in 4 calculated lineups (Abyssal Expedition, Cursed Realm, Treasure Scramble, Guild Trials). Hybris brings burst, Jerome brings buffer.",
-    "modes": [
+     "King's Tower",
      "Abyssal Expedition",
      "Cursed Realm",
-     "Treasure Scramble",
      "Guild Trials"
     ]
    },
@@ -4232,20 +4226,29 @@
    },
    {
     "heroes": [
-     "awakened-athalia",
-     "awakened-baden"
+     "awakened-baden",
+     "awakened-lyca"
     ],
-    "name": "Awakened Athalia + Awakened Baden",
-    "why": "Paired in 6 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Awakened Athalia brings burst, Awakened Baden brings sustained-dps.",
+    "name": "Awakened Baden + Awakened Lyca",
+    "why": "Paired in 3 calculated lineups (King's Tower, Cursed Realm, Guild Trials). Awakened Baden brings sustained-dps, Awakened Lyca brings sustained-dps.",
+    "modes": [
+     "King's Tower",
+     "Cursed Realm",
+     "Guild Trials"
+    ]
+   },
+   {
+    "heroes": [
+     "awakened-baden",
+     "medusa"
+    ],
+    "name": "Awakened Baden + Medusa",
+    "why": "Paired in 3 calculated lineups (King's Tower, Arcane Labyrinth, Guild Trials). Awakened Baden brings sustained-dps, Medusa brings debuffer.",
     "modes": [
      "King's Tower",
      "Arcane Labyrinth",
-     "Abyssal Expedition",
-     "Legends Championship",
-     "Treasure Scramble",
      "Guild Trials"
-    ],
-    "reviewed": true
+    ]
    }
   ]
  },

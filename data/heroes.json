@@ -1,6 +1,6 @@
 {
- "asOf": "2026-10-31",
- "count": 230,
+ "asOf": "2026-11-14",
+ "count": 231,
  "heroes": [
   {
    "id": "adrian-elyse",
@@ -182,7 +182,8 @@
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (live list, Oct 2026)",
+    "redditusage": "E usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1457,6 +1458,36 @@
    "trend": null,
    "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
    "gameId": 20
+  },
+  {
+   "id": "brenna",
+   "name": "Brenna",
+   "title": "Blighted Vanguard",
+   "faction": "Draconis",
+   "class": "Warrior",
+   "type": "Strength",
+   "release": "2026-11",
+   "awakened": false,
+   "isNew": true,
+   "img": null,
+   "roles": [
+    "debuffer",
+    "buffer"
+   ],
+   "position": "front",
+   "kit": "From the Nov 12, 2026 in-game patch notes: a Strength-based Warrior (Highborn Dragon) who creates fissures on the battlefield and enters Blightform, suppressing enemies while protecting allies. Skill details not read yet.",
+   "kitConfidence": "medium",
+   "synergies": [],
+   "counters": [],
+   "counteredBy": [],
+   "investment": null,
+   "modes": [],
+   "tiers": {},
+   "raw": {},
+   "consensus": null,
+   "trend": null,
+   "tierNote": "New Draconis (Highborn Dragon) Warrior from the Nov 12, 2026 patch. Not rated by any list yet; counts as B in team building. Added by hand from the patch notes: the game data the roster sync reads doesn't have her yet, so there is no portrait. Front line is inferred from 'Vanguard' and her class.",
+   "gameId": null
   },
   {
    "id": "bronn",
