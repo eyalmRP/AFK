@@ -1416,7 +1416,7 @@
     }
    ],
    "group": "boss",
-   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's guides also use 30 different heroes across six rounds. This week's boss, Burning Brute, stops attributes rising once a fight starts, so mid-fight buffers fall off (F.ATK is their best stat); the calculated lineups don't model that, so the community's Burning Brute teams above are the better guide."
+   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's guides also use 30 different heroes across six rounds. The community teams above are for Burning Brute, the boss of Nov 8-14; the boss rotates weekly and this week's guides couldn't be read, so check the boss in game. The calculated lineups don't model boss mechanics."
   },
   {
    "id": "nightmare-corridor",
