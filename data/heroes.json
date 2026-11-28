@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-21",
- "count": 231,
+ "asOf": "2026-11-28",
+ "count": 232,
  "heroes": [
   {
    "id": "adrian-elyse",
@@ -1471,11 +1471,11 @@
    "isNew": true,
    "img": "img/heroes/brenna.webp",
    "roles": [
-    "debuffer",
-    "buffer"
+    "tank",
+    "cc"
    ],
    "position": "front",
-   "kit": "From the Nov 12, 2026 in-game patch notes: a Strength-based Warrior (Highborn Dragon) who creates fissures on the battlefield and enters Blightform, suppressing enemies while protecting allies. Skill details not read yet.",
+   "kit": "From the Nov 12, 2026 in-game patch notes: a Strength-based Warrior (Highborn Dragon) who creates fissures on the battlefield and enters Blightform, suppressing enemies while protecting allies. Role tags from the game data: tank and control. Skill details not read yet.",
    "kitConfidence": "medium",
    "synergies": [],
    "counters": [],
@@ -2463,6 +2463,36 @@
    "trend": null,
    "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
    "gameId": 41
+  },
+  {
+   "id": "fidella",
+   "name": "Fidella",
+   "title": "Witness of Oaths",
+   "faction": "Celestial",
+   "class": "Warrior",
+   "type": "Strength",
+   "release": "2026-11",
+   "awakened": false,
+   "isNew": true,
+   "img": "img/heroes/fidella.webp",
+   "roles": [
+    "sustained-dps",
+    "buffer"
+   ],
+   "position": "flex",
+   "kit": "From the official AFK Arena announcement (X, about Nov 26, 2026): a Strength-based Warrior who binds an oath with her strongest ally, sharing their power. Role tags from the game data: continuous damage and buff. Skill details not read yet.",
+   "kitConfidence": "medium",
+   "synergies": [],
+   "counters": [],
+   "counteredBy": [],
+   "investment": null,
+   "modes": [],
+   "tiers": {},
+   "raw": {},
+   "consensus": null,
+   "trend": null,
+   "tierNote": "New Celestial Warrior, announced about Nov 26, 2026; release date not confirmed. Not rated by any list yet; counts as B in team building.",
+   "gameId": 261
   },
   {
    "id": "flora",

@@ -1,8 +1,8 @@
 {
- "asOf": "2026-11-21",
- "nextUpdate": "2026-11-28",
+ "asOf": "2026-11-28",
+ "nextUpdate": "2026-12-05",
  "gameVersion": "Nov 12, 2026 patch (Brenna)",
- "summary": "Late November 2026. No new patch was found since Nov 12 (Brenna), and Brenna now has her game data and portrait; no list rates her or Greisman yet. Envydiel, Liberta and Palmer are still S+ on every recent list. r/afkarena, the main source for weekly team guides, now blocks automated reading, so this week's Cursed Realm, Nightmare Corridor and Treasure Scramble teams are last week's.",
+ "summary": "End of November 2026. A new Celestial hero, Fidella - Witness of Oaths, is announced and already in the game data: a Strength Warrior who binds an oath with her strongest ally and shares their power. No list rates her, Brenna or Greisman yet. Envydiel, Liberta and Palmer are still S+ on every recent list. r/afkarena still blocks automated reading, so the weekly community teams (Cursed Realm, Nightmare Corridor, Treasure Scramble) are from mid-November.",
  "mustBuild": [
   "envydiel",
   "liberta",
@@ -16,6 +16,10 @@
   "sung-jinwoo"
  ],
  "metaShifts": [
+  {
+   "date": "2026-11",
+   "text": "Fidella - Witness of Oaths (Celestial Strength Warrior) announced about Nov 26 and added to the game data; release date not confirmed. Brenna's game data tags her as tank and control."
+  },
   {
    "date": "2026-11",
    "text": "Nov 12 patch: Brenna - Blighted Vanguard (Draconis Strength Warrior). Cursed Realm boss Burning Brute (Shattering Incursion: attributes can't rise once a fight starts). Treasure Scramble debuff Fog (every hero factionless). Groody's November Legends Championship guide has a new MVP team built to enable a stronger Hybris team."
@@ -71,7 +75,7 @@
  ],
  "method": "Every week Claude reads the newest community tier lists and guides, maps each source's grades onto one S+ to D scale (SS counts as S+), and keeps each source's raw grade so you can check the merge. A rating with fewer than two agreeing sources is marked as mixed or single-source. The AI analysis column is calculated, not crowd-sourced: the rules engine scores every hero from this week's ratings, game-data roles, synergies and each mode's needs, builds the best lineups from the full roster, and Claude reviews them and explains where they differ from the community.",
  "gaps": [
-  "Since Nov 21, r/afkarena sends automated readers to a login page, so its weekly guides (Manuel Alcayaga's Cursed Realm, Nightmare Corridor and Treasure Scramble teams, Groody's guides, usage tier lists, patch-note screenshots) can't be read by the update. The Cursed Realm teams are for Burning Brute (Nov 8-14) and may not match this week's boss. Screenshots or links the user shares can still be read.",
+  "Since Nov 21 (still on Nov 28), r/afkarena sends automated readers to a login page, so its weekly guides (Manuel Alcayaga's Cursed Realm, Nightmare Corridor and Treasure Scramble teams, Groody's guides, usage tier lists, patch-note screenshots) can't be read by the update. The Cursed Realm teams are for Burning Brute (Nov 8-14) and may not match this week's boss. Screenshots or links the user shares can still be read.",
   "Most community teams this week are cores of 1-3 named heroes, not full 5-hero lineups. Guide sites show lineups as images that could not be read. Partial lineups are labelled.",
   "Formation positions were published only for the Twisted Realm teams. All other positions are inferred from hero class and role, and are labelled.",
   "Kits were verified for 23 heroes. The rest use the game's own role tags (main and secondary role).",
@@ -84,7 +88,7 @@
   "Counter data (which heroes beat which) exists for almost no hero this week, so the counter builds your strongest team for the mode, adjusted for faction advantage, and says so on the result. AllClash's C+ and C tiers both count as C.",
   "afk.guide's 2026 PvP and Legends Championship pages list teams but say nothing about which team beats which; its counter guides date from 2020 and 2023 and are not used. Its January 2026 Legends Championship guide (22 teams) is left out in favour of Groody's October 2026 one. Arena of Heroes now has afk.guide's eight full PvP lineups (June 2026) in place of the partial cores; positions are inferred.",
   "Team-vs-team results come from Groody's Legends Championship guides on r/afkarena (May to October 2026; for most older guides only the first gallery image could be read) and the 'Counter a team' thread (Sep 30 2026). Results the author or a player tested count fully, commenters' suggestions half. Opinions and 'beats every team' claims are not used.",
-  "Greisman (v1.206) and Brenna (Nov 12) are not rated by any list yet and have only their patch notes' one-line kits.",
+  "Fidella (announced Nov 26), Brenna (Nov 12) and Greisman (Oct 29) are not rated by any list yet and have only one-line kits from official announcements; Fidella's release date is not confirmed.",
   "Pages on afk.global, MrGuider, LOLVVV and BoostBot can't be opened from the update environment (their hosts don't resolve), so patch and code checks rely on search summaries and r/afkarena. Groody's Nightmare Corridor profiles and Cursed Realm guide, and TheAFKGuys' Treasure Scramble guides, were found but not read. Treasure Scramble teams cover the Fog debuff only; Legends Championship team-vs-team results still come from the October guides."
  ],
  "limits": {
@@ -879,9 +883,25 @@
    "url": "https://www.reddit.com/r/afkarena/comments/1xtd4be/november_12_patch_notes/",
    "date": "2026-11-11",
    "kind": "patch"
+  },
+  {
+   "id": "x-fidella",
+   "name": "AFK Arena on X - Fidella announcement",
+   "url": "https://x.com/AFK_Arena/status/2125529127872872744",
+   "date": "2026-11-26 (about)",
+   "kind": "patch"
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-28",
+   "changes": [
+    "New hero Fidella - Witness of Oaths (Celestial Strength Warrior), from the game data and the official announcement, with her portrait. No rating yet.",
+    "Brenna's roles updated to the game data's tags (tank, control) in place of the guess from her patch notes.",
+    "AI lineups recalculated. Codes: none new; the Halloween pair and four other codes expire on Nov 30.",
+    "r/afkarena still can't be read, so no new community teams this week."
+   ]
+  },
   {
    "date": "2026-11-21",
    "changes": [
