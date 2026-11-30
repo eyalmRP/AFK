@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-28",
- "lastChecked": "2026-11-28",
+ "asOf": "2026-11-30",
+ "lastChecked": "2026-11-30",
  "howToRedeem": [
   "There is no code box inside the game (removed in Dec 2020). Codes are redeemed on Lilith's web portal.",
   "In AFK Arena, tap your avatar (top-left) and copy your UID, the number shown under your player name. Classic and Companions accounts have different UIDs.",
@@ -16,6 +16,32 @@
  },
  "cadence": "Lilith posts AFK Arena codes in pairs, one for Classic and one for Companions, on the official X, Facebook and Discord channels. Releases follow events, holidays and collabs: AFK anniversary (April), Labor Day (May 1), Lilith 13th anniversary (May 9), Kaiju No. 8 collab (Sep 23), Mid-Autumn (Sep 25), early October (Oct 1). In 2026 that worked out to about 1-3 new pairs a month: June 3, 19, 24 and 30; July 2 and 30; Aug 19; Sep 3, 23 and 25; Oct 1. Codes usually last 4-10 weeks and tend to expire at month-end (00:00 UTC+8), so checking every couple of weeks catches them all.",
  "codes": [
+  {
+   "code": "A7F3HZIR3Q",
+   "server": "classic",
+   "rewards": null,
+   "firstSeen": "2026-11-30",
+   "expires": "2026-12-31",
+   "status": "unverified",
+   "sources": [
+    "https://www.dexerto.com/gaming/afk-arena-codes-may-2021-how-to-redeem-rewards-more-1569624/",
+    "https://x.com/AFK_Arena/status/2125907420732064236"
+   ],
+   "note": "Thanksgiving 2026 code (Classic), most likely: the official @AFK_Arena post announces a Thanksgiving pair valid 2026-11-20 00:00 to 2026-12-31 (UTC+8), one redemption per UID, and Dexerto lists this Classic code with the same Dec 31 expiry. The string comes from a search summary of Dexerto's page (the page and the X post couldn't be opened), so check it on the redemption site. Paired with Companions code A7NP3SGEAV."
+  },
+  {
+   "code": "A7NP3SGEAV",
+   "server": "companions",
+   "rewards": null,
+   "firstSeen": "2026-11-30",
+   "expires": "2026-12-31",
+   "status": "unverified",
+   "sources": [
+    "https://www.dexerto.com/gaming/afk-arena-codes-may-2021-how-to-redeem-rewards-more-1569624/",
+    "https://x.com/AFK_Arena/status/2125907420732064236"
+   ],
+   "note": "Thanksgiving 2026 code (Companions), most likely: the official @AFK_Arena post announces a Thanksgiving pair valid 2026-11-20 00:00 to 2026-12-31 (UTC+8), one redemption per UID, and Dexerto lists this Companions code with the same Dec 31 expiry. The string comes from a search summary of Dexerto's page (the page and the X post couldn't be opened), so check it on the redemption site. Paired with Classic code A7F3HZIR3Q."
+  },
   {
    "code": "a7g7e7hyj3",
    "server": "classic",
