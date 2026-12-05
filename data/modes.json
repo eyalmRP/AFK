@@ -259,15 +259,15 @@
      "name": "Best lineup",
      "heroes": [
       {
-       "id": "mehira",
+       "id": "thoran",
        "pos": "F1"
       },
       {
-       "id": "awakened-athalia",
+       "id": "mehira",
        "pos": "F2"
       },
       {
-       "id": "elijah-lailah",
+       "id": "awakened-belinda",
        "pos": "B1"
       },
       {
@@ -275,20 +275,20 @@
        "pos": "B2"
       },
       {
-       "id": "sion",
+       "id": "lavatune",
        "pos": "B3"
       }
      ],
      "artifacts": {
+      "thoran": "duras-call",
       "mehira": "duras-eye",
-      "awakened-athalia": "duras-eye",
-      "elijah-lailah": "duras-call",
+      "awakened-belinda": "duras-eye",
       "liberta": "duras-call",
-      "sion": "duras-eye"
+      "lavatune": "duras-call"
      },
-     "score": 65.2,
-     "why": "Built around Elijah & Lailah (S+ PVE) and Sion (S+ PVE). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Mehira, Elijah & Lailah, Liberta. Adds Awakened Athalia, Sion, which the community teams don't name.",
+     "score": 71,
+     "why": "Built around Thoran (S+ in Campaign) and Mehira (S+ in Campaign). Covers frontline, sustain, damage, control.",
+     "differs": "Agrees on Thoran, Mehira, Awakened Belinda, Liberta, Lavatune.",
      "confidence": "medium"
     }
    ],
@@ -314,37 +314,37 @@
        "pos": "F1"
       },
       {
-       "id": "awakened-athalia",
+       "id": "atheus",
        "pos": "F2"
       },
       {
-       "id": "medusa",
+       "id": "anasta",
        "pos": "B1"
       },
       {
-       "id": "awakened-baden",
+       "id": "medusa",
        "pos": "B2"
       },
       {
-       "id": "awakened-lyca",
+       "id": "aurelia",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "athena": "duras-call",
-      "awakened-athalia": "duras-eye",
+      "atheus": "duras-call",
+      "anasta": "duras-eye",
       "medusa": "duras-eye",
-      "awakened-baden": "duras-eye",
-      "awakened-lyca": "duras-eye"
+      "aurelia": "duras-eye"
      },
-     "score": 61.3,
-     "why": "Built around Awakened Athalia (S+ PVE) and Awakened Baden (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
+     "score": 64.3,
+     "why": "Built around Athena (S+ in King's Tower) and Medusa (S+ in King's Tower). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     }
    ],
    "group": "pve",
-   "aiNotes": "No current community tower lineup was found, so this is the calculation alone: the top-rated PvE heroes behind Kyno's front line. AllClash rates Sung Jinwoo S+ for towers, which makes him the first swap-in."
+   "aiNotes": "No current community tower lineup was found, so this is the calculation alone. It now uses AllClash's Tower grades (Dec 3): Athena, Atheus, Anasta, Medusa and Aurelia are all S+ there. Sung Jinwoo, Cha Hae-in and Envydiel are also S+ for towers and make good swaps."
   },
   {
    "id": "faction-towers",
@@ -361,7 +361,7 @@
      "name": "Tower of Light",
      "heroes": [
       {
-       "id": "jerome",
+       "id": "alvida",
        "pos": "F1"
       },
       {
@@ -369,7 +369,7 @@
        "pos": "F2"
       },
       {
-       "id": "rosaline",
+       "id": "awakened-eluard",
        "pos": "B1"
       },
       {
@@ -377,19 +377,19 @@
        "pos": "B2"
       },
       {
-       "id": "scarlet",
+       "id": "awakened-belinda",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "jerome": "duras-eye",
+      "alvida": "duras-call",
       "adrian-elyse": "duras-eye",
-      "rosaline": "duras-call",
+      "awakened-eluard": "duras-eye",
       "palmer": "duras-call",
-      "scarlet": "duras-eye"
+      "awakened-belinda": "duras-eye"
      },
-     "score": 56.5,
-     "why": "Built around Jerome (S+ PVE) and Rosaline (S+ PVE). Covers frontline, sustain, damage, control.",
+     "score": 59.5,
+     "why": "Built around Awakened Eluard (S+ PVE) and Palmer (S+ PVE). Covers frontline, sustain, damage, control.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     },
@@ -401,31 +401,31 @@
        "pos": "F1"
       },
       {
-       "id": "anasta",
+       "id": "awakened-antandra",
        "pos": "F2"
       },
       {
-       "id": "awakened-antandra",
+       "id": "skriath",
        "pos": "B1"
       },
       {
-       "id": "antandra",
+       "id": "awakened-safiya",
        "pos": "B2"
       },
       {
-       "id": "talimar",
+       "id": "awakened-skriath",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "valeri": "duras-call",
-      "anasta": "duras-eye",
       "awakened-antandra": "duras-eye",
-      "antandra": "duras-eye",
-      "talimar": "duras-call"
+      "skriath": "duras-eye",
+      "awakened-safiya": "duras-call",
+      "awakened-skriath": "duras-eye"
      },
-     "score": 53.5,
-     "why": "Built around Talimar (S+ PVE) and Valeri (S PVE). Covers frontline, sustain, damage, control.",
+     "score": 58,
+     "why": "Built around Awakened Safiya (S+ PVE) and Awakened Skriath (S+ PVE). Covers frontline, sustain, damage, control.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     },
@@ -437,7 +437,7 @@
        "pos": "F1"
       },
       {
-       "id": "gorok",
+       "id": "awakened-eironn",
        "pos": "F2"
       },
       {
@@ -445,23 +445,23 @@
        "pos": "B1"
       },
       {
-       "id": "awakened-lyca",
+       "id": "awakened-solise",
        "pos": "B2"
       },
       {
-       "id": "awakened-solise",
+       "id": "eironn",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "atheus": "duras-call",
-      "gorok": "duras-eye",
+      "awakened-eironn": "duras-eye",
       "awakened-pippa": "duras-eye",
-      "awakened-lyca": "duras-eye",
-      "awakened-solise": "duras-call"
+      "awakened-solise": "duras-call",
+      "eironn": "duras-eye"
      },
-     "score": 56.5,
-     "why": "Built around Awakened Pippa (S+ PVE) and Awakened Lyca (S+ PVE). Covers frontline, sustain, damage, control.",
+     "score": 58,
+     "why": "Built around Awakened Eironn (S+ PVE) and Awakened Pippa (S+ PVE). Covers frontline, sustain, damage, control.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     },
@@ -469,35 +469,35 @@
      "name": "Forsaken Necropolis",
      "heroes": [
       {
-       "id": "awakened-thoran",
+       "id": "thoran",
        "pos": "F1"
       },
       {
-       "id": "grezhul",
+       "id": "awakened-shemira",
        "pos": "F2"
       },
       {
-       "id": "awakened-baden",
+       "id": "grezhul",
        "pos": "B1"
       },
       {
-       "id": "ivan",
+       "id": "nara",
        "pos": "B2"
       },
       {
-       "id": "silas",
+       "id": "awakened-baden",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "awakened-thoran": "duras-call",
+      "thoran": "duras-call",
+      "awakened-shemira": "duras-call",
       "grezhul": "duras-call",
-      "awakened-baden": "duras-eye",
-      "ivan": "duras-call",
-      "silas": "duras-call"
+      "nara": "duras-eye",
+      "awakened-baden": "duras-eye"
      },
-     "score": 56.5,
-     "why": "Built around Awakened Baden (S+ PVE) and Ivan (S+ PVE). Covers frontline, sustain, damage, control.",
+     "score": 60.6,
+     "why": "Built around Thoran (S+ PVE) and Awakened Baden (S+ PVE). Covers frontline, sustain, damage, control.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     },
@@ -505,19 +505,19 @@
      "name": "Celestial Sanctum",
      "heroes": [
       {
-       "id": "misfortis",
+       "id": "veithael",
        "pos": "F1"
       },
       {
-       "id": "awakened-athalia",
+       "id": "alna",
        "pos": "F2"
       },
       {
-       "id": "zohra",
+       "id": "liberta",
        "pos": "B1"
       },
       {
-       "id": "elijah-lailah",
+       "id": "zohra",
        "pos": "B2"
       },
       {
@@ -526,14 +526,14 @@
       }
      ],
      "artifacts": {
-      "misfortis": "duras-call",
-      "awakened-athalia": "duras-eye",
+      "veithael": "duras-call",
+      "alna": "duras-eye",
+      "liberta": "duras-call",
       "zohra": "duras-eye",
-      "elijah-lailah": "duras-call",
       "daemia": "duras-eye"
      },
-     "score": 58,
-     "why": "Built around Zohra (S+ PVE) and Awakened Athalia (S+ PVE). Covers frontline, sustain, damage, control.",
+     "score": 61,
+     "why": "Built around Liberta (S+ PVE) and Zohra (S+ PVE). Covers frontline, sustain, damage, control.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     },
@@ -557,7 +557,7 @@
        "pos": "B2"
       },
       {
-       "id": "eugene",
+       "id": "lavatune",
        "pos": "B3"
       }
      ],
@@ -566,10 +566,10 @@
       "hybris": "duras-eye",
       "envydiel": "duras-eye",
       "mortas": "duras-call",
-      "eugene": "duras-eye"
+      "lavatune": "duras-call"
      },
-     "score": 53.5,
-     "why": "Built around Hybris (S+ PVE) and Mehira (S PVE). Covers frontline, sustain, damage, control.",
+     "score": 61,
+     "why": "Built around Mehira (S+ PVE) and Hybris (S+ PVE). Covers frontline, sustain, damage, control.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     }
@@ -596,15 +596,15 @@
        "pos": "F1"
       },
       {
-       "id": "awakened-athalia",
+       "id": "kyno",
        "pos": "F2"
       },
       {
-       "id": "medusa",
+       "id": "alna",
        "pos": "B1"
       },
       {
-       "id": "awakened-solise",
+       "id": "medusa",
        "pos": "B2"
       },
       {
@@ -614,13 +614,13 @@
      ],
      "artifacts": {
       "athena": "duras-call",
-      "awakened-athalia": "duras-eye",
+      "kyno": "duras-call",
+      "alna": "duras-eye",
       "medusa": "duras-eye",
-      "awakened-solise": "duras-call",
       "awakened-baden": "duras-eye"
      },
-     "score": 63.8,
-     "why": "Built around Awakened Solise (S+ PVE) and Awakened Athalia (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
+     "score": 66.8,
+     "why": "Built around Athena (S+ PVE) and Medusa (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     }
@@ -636,7 +636,7 @@
    "name": "Abyssal Expedition",
    "category": "pve",
    "teams": 2,
-   "restrictions": "Timed event on a shared map with about 70 players, unlocked after campaign 15-40. You register a pool of 10 heroes, and each fight costs stamina.",
+   "restrictions": "Timed event on a shared map with about 70 players, unlocked after campaign 15-40. You register a pool of 10 heroes, and each fight costs stamina. December 2026: a beta season runs on a new desert map, Behemoth's Husk, with enrollment from Dec 2 and battles from Dec 6 (patch 1.207/1.208, per AFK Global's news page and the 1.208.01 store notes; the rules of the beta season are not published yet).",
    "whatMatters": "Stamina rotation: start with your 4-5 strongest heroes and swap in the others as stamina runs out. Guides advise one main class (usually Ranger) with Sustenance heroes and the Celerity tree.",
    "bosses": [],
    "bossesUnknown": [],
@@ -646,47 +646,11 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "jerome",
-       "pos": "F1"
-      },
-      {
-       "id": "hybris",
-       "pos": "F2"
-      },
-      {
-       "id": "sion",
-       "pos": "B1"
-      },
-      {
-       "id": "awakened-baden",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-solise",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "jerome": "duras-eye",
-      "hybris": "duras-eye",
-      "sion": "duras-eye",
-      "awakened-baden": "duras-eye",
-      "awakened-solise": "duras-call"
-     },
-     "score": 64.5,
-     "why": "Built around Sion (S+ PVE) and Awakened Baden (S+ PVE). Covers frontline, sustain, damage, control.",
-     "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 2",
-     "heroes": [
-      {
        "id": "athena",
        "pos": "F1"
       },
       {
-       "id": "awakened-athalia",
+       "id": "alna",
        "pos": "F2"
       },
       {
@@ -694,23 +658,59 @@
        "pos": "B1"
       },
       {
-       "id": "awakened-lyca",
+       "id": "awakened-baden",
        "pos": "B2"
       },
       {
-       "id": "awakened-pippa",
+       "id": "awakened-eironn",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "athena": "duras-call",
-      "awakened-athalia": "duras-eye",
+      "alna": "duras-eye",
       "medusa": "duras-eye",
-      "awakened-lyca": "duras-eye",
-      "awakened-pippa": "duras-eye"
+      "awakened-baden": "duras-eye",
+      "awakened-eironn": "duras-eye"
      },
-     "score": 63.3,
-     "why": "Built around Awakened Lyca (S+ PVE) and Awakened Athalia (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
+     "score": 67.3,
+     "why": "Built around Medusa (S+ PVE) and Awakened Baden (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
+     "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 2",
+     "heroes": [
+      {
+       "id": "kyno",
+       "pos": "F1"
+      },
+      {
+       "id": "awakened-shemira",
+       "pos": "F2"
+      },
+      {
+       "id": "cha-hae-in",
+       "pos": "B1"
+      },
+      {
+       "id": "sung-jinwoo",
+       "pos": "B2"
+      },
+      {
+       "id": "eironn",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "kyno": "duras-call",
+      "awakened-shemira": "duras-call",
+      "cha-hae-in": "duras-eye",
+      "sung-jinwoo": "duras-eye",
+      "eironn": "duras-eye"
+     },
+     "score": 68.5,
+     "why": "Built around Sung Jinwoo (S+ PVE) and Eironn (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Cha Hae-in + Sung Jinwoo.",
      "differs": "No community lineup was found for this mode this week, so there is nothing to compare against.",
      "confidence": "medium"
     }
@@ -900,36 +900,36 @@
      "name": "Best lineup",
      "heroes": [
       {
-       "id": "grezhul",
+       "id": "jerome",
        "pos": "F1"
       },
       {
-       "id": "saurus",
+       "id": "awakened-athalia",
        "pos": "F2"
       },
       {
-       "id": "awakened-solise",
+       "id": "awakened-lyca",
        "pos": "B1"
       },
       {
-       "id": "rosaline",
+       "id": "daemia",
        "pos": "B2"
       },
       {
-       "id": "scarlet",
+       "id": "elijah-lailah",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "grezhul": "duras-call",
-      "saurus": "duras-eye",
-      "awakened-solise": "duras-call",
-      "rosaline": "duras-call",
-      "scarlet": "duras-eye"
+      "jerome": "duras-eye",
+      "awakened-athalia": "duras-eye",
+      "awakened-lyca": "duras-eye",
+      "daemia": "duras-eye",
+      "elijah-lailah": "duras-call"
      },
-     "score": 65.9,
-     "why": "Built around Rosaline (S+ BOSS) and Grezhul (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Grezhul, Saurus, Rosaline. Adds Awakened Solise, Scarlet, which the community teams don't name.",
+     "score": 62.5,
+     "why": "Built around Awakened Lyca (S+ in Twisted Realm) and Daemia (S+ in Twisted Realm). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Adds Jerome, Awakened Athalia, Awakened Lyca, Daemia, Elijah & Lailah, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
@@ -938,7 +938,7 @@
     "support": 2,
     "sustain": 1
    },
-   "aiNotes": "This is a general boss-damage team. Bosses rotate and each has a gimmick. Against Grotesque Mage the fight ends after 5 ultimates, so use the community Saurus + Grezhul lineup there, with Saurus as your only ultimate user."
+   "aiNotes": "This is a general boss-damage team built from AllClash's Twisted Realm grades (Dec 3), which differ from its other boss modes: Athena, Cha Hae-in, Sung Jinwoo and most Draconis heroes are only B here, so they are left out. Bosses rotate and each has a gimmick. Against Grotesque Mage the fight ends after 5 ultimates, so use the community Saurus + Grezhul lineup there, with Saurus as your only ultimate user."
   },
   {
    "id": "cursed-realm",
@@ -1202,11 +1202,47 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "cha-hae-in",
+       "id": "athena",
        "pos": "F1"
       },
       {
        "id": "hybris",
+       "pos": "F2"
+      },
+      {
+       "id": "knox",
+       "pos": "B1"
+      },
+      {
+       "id": "thalassa",
+       "pos": "B2"
+      },
+      {
+       "id": "aurelia",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "athena": "duras-call",
+      "hybris": "duras-eye",
+      "knox": "duras-call",
+      "thalassa": "duras-call",
+      "aurelia": "duras-eye"
+     },
+     "score": 69,
+     "why": "Built around Hybris (S+ in Cursed Realm) and Athena (S+ in Cursed Realm). Covers sustain, damage, buffs/debuffs. Overlaps the community \"Burning Brute: Shadow Guard round 2\" team (4/5).",
+     "differs": "Agrees on Athena, Hybris, Knox, Thalassa, Aurelia.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 2",
+     "heroes": [
+      {
+       "id": "awakened-shemira",
+       "pos": "F1"
+      },
+      {
+       "id": "cha-hae-in",
        "pos": "F2"
       },
       {
@@ -1218,35 +1254,35 @@
        "pos": "B2"
       },
       {
-       "id": "lucilla",
+       "id": "daemia",
        "pos": "B3"
       }
      ],
      "artifacts": {
+      "awakened-shemira": "duras-call",
       "cha-hae-in": "duras-eye",
-      "hybris": "duras-eye",
       "sung-jinwoo": "duras-eye",
       "liberta": "duras-call",
-      "lucilla": "duras-call"
+      "daemia": "duras-eye"
      },
      "score": 68.5,
-     "why": "Built around Hybris (S+ BOSS) and Liberta (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
-     "differs": "Agrees on Hybris, Liberta. Adds Cha Hae-in, Sung Jinwoo, Lucilla, which the community teams don't name.",
+     "why": "Built around Liberta (S+ in Cursed Realm) and Daemia (S+ in Cursed Realm). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
+     "differs": "Agrees on Liberta, Daemia. Adds Awakened Shemira, Cha Hae-in, Sung Jinwoo, which the community teams don't name.",
      "confidence": "medium"
     },
     {
-     "name": "Team 2",
+     "name": "Team 3",
      "heroes": [
       {
-       "id": "athena",
+       "id": "kafka-hibino",
        "pos": "F1"
       },
       {
-       "id": "jerome",
+       "id": "awakened-antandra",
        "pos": "F2"
       },
       {
-       "id": "medusa",
+       "id": "awakened-belinda",
        "pos": "B1"
       },
       {
@@ -1254,67 +1290,31 @@
        "pos": "B2"
       },
       {
-       "id": "sion",
+       "id": "gavus",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "athena": "duras-call",
-      "jerome": "duras-eye",
-      "medusa": "duras-eye",
+      "kafka-hibino": "duras-call",
+      "awakened-antandra": "duras-eye",
+      "awakened-belinda": "duras-eye",
       "lavatune": "duras-call",
-      "sion": "duras-eye"
+      "gavus": "duras-eye"
      },
-     "score": 65.8,
-     "why": "Built around Lavatune (S+ BOSS) and Sion (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Athena + Medusa.",
-     "differs": "Agrees on Athena, Medusa, Lavatune, Sion. Adds Jerome, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 3",
-     "heroes": [
-      {
-       "id": "grezhul",
-       "pos": "F1"
-      },
-      {
-       "id": "saurus",
-       "pos": "F2"
-      },
-      {
-       "id": "velufira",
-       "pos": "B1"
-      },
-      {
-       "id": "awakened-solise",
-       "pos": "B2"
-      },
-      {
-       "id": "scarlet",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "grezhul": "duras-call",
-      "saurus": "duras-eye",
-      "velufira": "duras-call",
-      "awakened-solise": "duras-call",
-      "scarlet": "duras-eye"
-     },
-     "score": 64.9,
-     "why": "Built around Velufira (S+ BOSS) and Grezhul (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Velufira. Adds Grezhul, Saurus, Awakened Solise, Scarlet, which the community teams don't name.",
+     "score": 66.2,
+     "why": "Built around Kafka Hibino (S+ in Cursed Realm) and Gavus (S+ in Cursed Realm). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Kafka Hibino, Lavatune, Gavus. Adds Awakened Antandra, Awakened Belinda, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 4",
      "heroes": [
       {
-       "id": "laios",
+       "id": "kyno",
        "pos": "F1"
       },
       {
-       "id": "awakened-athalia",
+       "id": "haelia",
        "pos": "F2"
       },
       {
@@ -1322,101 +1322,101 @@
        "pos": "B1"
       },
       {
-       "id": "awakened-lyca",
+       "id": "velufira",
        "pos": "B2"
       },
       {
-       "id": "marcille",
+       "id": "awakened-eironn",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "laios": "duras-eye",
-      "awakened-athalia": "duras-eye",
+      "kyno": "duras-call",
+      "haelia": "duras-eye",
       "awakened-baden": "duras-eye",
-      "awakened-lyca": "duras-eye",
-      "marcille": "duras-eye"
+      "velufira": "duras-call",
+      "awakened-eironn": "duras-eye"
      },
-     "score": 63.3,
-     "why": "Built around Awakened Baden (S+ BOSS) and Awakened Lyca (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Laios + Marcille.",
-     "differs": "Agrees on Laios, Marcille. Adds Awakened Athalia, Awakened Baden, Awakened Lyca, which the community teams don't name.",
+     "score": 63.5,
+     "why": "Built around Velufira (S+ in Cursed Realm) and Haelia (S+ in Cursed Realm). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Velufira. Adds Kyno, Haelia, Awakened Baden, Awakened Eironn, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 5",
      "heroes": [
       {
-       "id": "awakened-antandra",
+       "id": "naroko",
        "pos": "F1"
       },
       {
-       "id": "envydiel",
+       "id": "brenna",
        "pos": "F2"
       },
       {
-       "id": "ivan",
+       "id": "envydiel",
        "pos": "B1"
       },
       {
-       "id": "palmer",
+       "id": "highborn-gwyneth",
        "pos": "B2"
       },
       {
-       "id": "rosaline",
+       "id": "elijah-lailah",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "awakened-antandra": "duras-eye",
+      "naroko": "duras-call",
+      "brenna": "duras-eye",
       "envydiel": "duras-eye",
-      "ivan": "duras-call",
-      "palmer": "duras-call",
-      "rosaline": "duras-call"
+      "highborn-gwyneth": "duras-eye",
+      "elijah-lailah": "duras-call"
      },
-     "score": 59.5,
-     "why": "Built around Envydiel (S+ BOSS) and Ivan (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Adds Awakened Antandra, Envydiel, Ivan, Palmer, Rosaline, which the community teams don't name.",
+     "score": 62.5,
+     "why": "Built around Naroko (S+ in Cursed Realm) and Envydiel (S+ in Cursed Realm). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Adds Naroko, Brenna, Envydiel, Gwyneth (Draconis), Elijah & Lailah, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 6",
      "heroes": [
       {
-       "id": "awakened-thoran",
+       "id": "leviathan",
        "pos": "F1"
       },
       {
-       "id": "umbriel",
+       "id": "atheus",
        "pos": "F2"
       },
       {
-       "id": "thalassa",
+       "id": "palmer",
        "pos": "B1"
       },
       {
-       "id": "daemia",
+       "id": "randle",
        "pos": "B2"
       },
       {
-       "id": "awakened-pippa",
+       "id": "selene",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "awakened-thoran": "duras-call",
-      "umbriel": "duras-eye",
-      "thalassa": "duras-call",
-      "daemia": "duras-eye",
-      "awakened-pippa": "duras-eye"
+      "leviathan": "duras-call",
+      "atheus": "duras-call",
+      "palmer": "duras-call",
+      "randle": "duras-call",
+      "selene": "duras-eye"
      },
-     "score": 57,
-     "why": "Built around Thalassa (S BOSS) and Daemia (S BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Thalassa, Daemia. Adds Awakened Thoran, Umbriel, Awakened Pippa, which the community teams don't name.",
+     "score": 62,
+     "why": "Built around Palmer (S+ in Cursed Realm) and Randle (S+ in Cursed Realm). Covers sustain, damage, buffs/debuffs.",
+     "differs": "Agrees on Atheus. Adds Leviathan, Palmer, Randle, Selene, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
    "group": "boss",
-   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's guides also use 30 different heroes across six rounds. The community teams above are for Burning Brute, the boss of Nov 8-14; the boss rotates weekly and this week's guides couldn't be read, so check the boss in game. The calculated lineups don't model boss mechanics."
+   "aiNotes": "Six teams that never share a hero; Manuel Alcayaga's guides also use 30 different heroes across six rounds. The community teams above are for Burning Brute, the boss of Nov 8-14; the boss rotates weekly and this week's guides couldn't be read, so check the boss in game. The calculated lineups don't model boss mechanics. Hero grades for this mode come from AllClash's Cursed Realm column (Dec 3)."
   },
   {
    "id": "nightmare-corridor",
@@ -1696,15 +1696,15 @@
      "name": "Best lineup",
      "heroes": [
       {
-       "id": "cha-hae-in",
+       "id": "athena",
        "pos": "F1"
       },
       {
-       "id": "hybris",
+       "id": "awakened-estrilda",
        "pos": "F2"
       },
       {
-       "id": "awakened-solise",
+       "id": "cha-hae-in",
        "pos": "B1"
       },
       {
@@ -1712,26 +1712,26 @@
        "pos": "B2"
       },
       {
-       "id": "envydiel",
+       "id": "awakened-eluard",
        "pos": "B3"
       }
      ],
      "artifacts": {
+      "athena": "duras-call",
+      "awakened-estrilda": "duras-call",
       "cha-hae-in": "duras-eye",
-      "hybris": "duras-eye",
-      "awakened-solise": "duras-call",
       "sung-jinwoo": "duras-eye",
-      "envydiel": "duras-eye"
+      "awakened-eluard": "duras-eye"
      },
-     "score": 67.3,
-     "why": "Built around Cha Hae-in (S+ BOSS) and Envydiel (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
-     "differs": "Agrees on Cha Hae-in, Hybris, Envydiel. Adds Awakened Solise, Sung Jinwoo, which the community teams don't name.",
+     "score": 68.3,
+     "why": "Built around Athena (S+ in Nightmare Corridor) and Cha Hae-in (S+ in Nightmare Corridor). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
+     "differs": "Agrees on Athena, Awakened Estrilda, Cha Hae-in, Awakened Eluard. Adds Sung Jinwoo, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
    "group": "boss",
    "teamsNote": "Six bosses, each beaten with its own comp. Whether heroes can repeat across bosses was not confirmed this week.",
-   "aiNotes": "A single calculated kill team. The community builds a different comp for each of the six bosses with its own beast (Manuel Alcayaga's Oct 2026 rotation teams are listed above), and this lineup does not model the bosses or beasts."
+   "aiNotes": "A single calculated kill team. The community builds a different comp for each of the six bosses with its own beast (Manuel Alcayaga's Oct 2026 rotation teams are listed above), and this lineup does not model the bosses or beasts. Hero grades for this mode come from AllClash's Nightmare Corridor column (Dec 3)."
   },
   {
    "id": "guild-hunts",
@@ -1809,19 +1809,19 @@
      "name": "Best lineup",
      "heroes": [
       {
-       "id": "grezhul",
+       "id": "athena",
        "pos": "F1"
       },
       {
-       "id": "saurus",
+       "id": "cha-hae-in",
        "pos": "F2"
       },
       {
-       "id": "awakened-solise",
+       "id": "sung-jinwoo",
        "pos": "B1"
       },
       {
-       "id": "scarlet",
+       "id": "elijah-lailah",
        "pos": "B2"
       },
       {
@@ -1830,17 +1830,16 @@
       }
      ],
      "artifacts": {
-      "grezhul": "duras-call",
-      "saurus": "duras-eye",
-      "awakened-solise": "duras-call",
-      "scarlet": "duras-eye",
+      "athena": "duras-call",
+      "cha-hae-in": "duras-eye",
+      "sung-jinwoo": "duras-eye",
+      "elijah-lailah": "duras-call",
       "rosaline": "duras-call"
      },
-     "score": 68.4,
-     "why": "Built around Saurus (S+ BOSS) and Scarlet (S+ BOSS). Covers sustain, damage, buffs/debuffs.",
-     "differs": "Agrees on Saurus, Scarlet, Rosaline. Adds Grezhul, Awakened Solise, which the community teams don't name.",
-     "confidence": "medium",
-     "reviewed": true
+     "score": 65.3,
+     "why": "Built around Elijah & Lailah (S+ BOSS) and Rosaline (S+ BOSS). Covers sustain, damage, buffs/debuffs. Synergy: Cha Hae-in + Sung Jinwoo.",
+     "differs": "Agrees on Elijah & Lailah, Rosaline. Adds Athena, Cha Hae-in, Sung Jinwoo, which the community teams don't name.",
+     "confidence": "medium"
     }
    ],
    "group": "boss",
@@ -2564,7 +2563,7 @@
     }
    ],
    "group": "pvp",
-   "aiNotes": "The engine scores Awakened Shemira low only because no source gave her a letter grade this week. afk.guide still ranks the Awakened Shemira + Sung Jinwoo core first in PvP (v1.195). If you own her, play that core. Without her, the calculated Sung Jinwoo + Cha Hae-in team is the strongest rated option."
+   "aiNotes": "Built on afk.guide's top PvP core, Awakened Shemira + Sung Jinwoo (v1.195), with Cha Hae-in, Liberta and Awakened Lyca. AllClash has no PvP grades, so PvP ratings rest on Pocket Gamer's list and the overall grades; treat them as a rough guide."
   },
   {
    "id": "legends-championship",
@@ -3118,15 +3117,15 @@
        "pos": "F1"
       },
       {
-       "id": "jerome",
+       "id": "awakened-athalia",
        "pos": "F2"
       },
       {
-       "id": "awakened-athalia",
+       "id": "envydiel",
        "pos": "B1"
       },
       {
-       "id": "velufira",
+       "id": "daemia",
        "pos": "B2"
       },
       {
@@ -3136,21 +3135,21 @@
      ],
      "artifacts": {
       "athena": "duras-call",
-      "jerome": "duras-eye",
       "awakened-athalia": "duras-eye",
-      "velufira": "duras-call",
+      "envydiel": "duras-eye",
+      "daemia": "duras-eye",
       "medusa": "duras-eye"
      },
-     "score": 68.7,
-     "why": "Built around Velufira (S+ PVP) and Awakened Athalia (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
-     "differs": "Agrees on Athena, Jerome, Awakened Athalia, Velufira, Medusa.",
+     "score": 68.1,
+     "why": "Built around Awakened Athalia (S+ PVP) and Envydiel (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
+     "differs": "Agrees on Athena, Awakened Athalia, Envydiel, Daemia, Medusa.",
      "confidence": "medium"
     },
     {
      "name": "Team 2",
      "heroes": [
       {
-       "id": "awakened-thoran",
+       "id": "kafka-hibino",
        "pos": "F1"
       },
       {
@@ -3158,28 +3157,28 @@
        "pos": "F2"
       },
       {
-       "id": "liberta",
+       "id": "ivan",
        "pos": "B1"
       },
       {
-       "id": "lavatune",
+       "id": "velufira",
        "pos": "B2"
       },
       {
-       "id": "awakened-belinda",
+       "id": "awakened-lyca",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "awakened-thoran": "duras-call",
+      "kafka-hibino": "duras-call",
       "hybris": "duras-eye",
-      "liberta": "duras-call",
-      "lavatune": "duras-call",
-      "awakened-belinda": "duras-eye"
+      "ivan": "duras-call",
+      "velufira": "duras-call",
+      "awakened-lyca": "duras-eye"
      },
-     "score": 68.4,
-     "why": "Built around Hybris (S+ PVP) and Liberta (S+ PVP). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Awakened Thoran, Hybris, Liberta, Lavatune. Adds Awakened Belinda, which the community teams don't name.",
+     "score": 67.8,
+     "why": "Built around Hybris (S+ PVP) and Velufira (S+ PVP). Covers frontline, sustain, damage, control.",
+     "differs": "Agrees on Kafka Hibino, Hybris, Ivan, Velufira, Awakened Lyca.",
      "confidence": "medium"
     },
     {
@@ -3190,32 +3189,32 @@
        "pos": "F1"
       },
       {
-       "id": "cha-hae-in",
+       "id": "leviathan",
        "pos": "F2"
       },
       {
-       "id": "sung-jinwoo",
+       "id": "cha-hae-in",
        "pos": "B1"
       },
       {
-       "id": "daemia",
+       "id": "sung-jinwoo",
        "pos": "B2"
       },
       {
-       "id": "awakened-lyca",
+       "id": "lavatune",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "kyno": "duras-call",
+      "leviathan": "duras-call",
       "cha-hae-in": "duras-eye",
       "sung-jinwoo": "duras-eye",
-      "daemia": "duras-eye",
-      "awakened-lyca": "duras-eye"
+      "lavatune": "duras-call"
      },
-     "score": 68.4,
-     "why": "Built around Cha Hae-in (S+ PVP) and Sung Jinwoo (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Cha Hae-in + Sung Jinwoo.",
-     "differs": "Agrees on Kyno, Cha Hae-in, Sung Jinwoo, Daemia, Awakened Lyca.",
+     "score": 67.5,
+     "why": "Built around Sung Jinwoo (S+ PVP) and Cha Hae-in (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Sung Jinwoo + Cha Hae-in.",
+     "differs": "Agrees on Kyno, Leviathan, Cha Hae-in, Sung Jinwoo, Lavatune.",
      "confidence": "medium"
     }
    ],
@@ -3497,79 +3496,7 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "kyno",
-       "pos": "F1"
-      },
-      {
-       "id": "cha-hae-in",
-       "pos": "F2"
-      },
-      {
-       "id": "aurelia",
-       "pos": "B1"
-      },
-      {
-       "id": "sung-jinwoo",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-lyca",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "kyno": "duras-call",
-      "cha-hae-in": "duras-eye",
-      "aurelia": "duras-eye",
-      "sung-jinwoo": "duras-eye",
-      "awakened-lyca": "duras-eye"
-     },
-     "score": 66.5,
-     "why": "Built around Sung Jinwoo (S+ PVP) and Awakened Lyca (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Sung Jinwoo + Cha Hae-in.",
-     "differs": "Agrees on Kyno, Sung Jinwoo, Awakened Lyca. Adds Cha Hae-in, Aurelia, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 2",
-     "heroes": [
-      {
-       "id": "athena",
-       "pos": "F1"
-      },
-      {
-       "id": "hybris",
-       "pos": "F2"
-      },
-      {
-       "id": "medusa",
-       "pos": "B1"
-      },
-      {
-       "id": "awakened-belinda",
-       "pos": "B2"
-      },
-      {
-       "id": "lavatune",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "athena": "duras-call",
-      "hybris": "duras-eye",
-      "medusa": "duras-eye",
-      "awakened-belinda": "duras-eye",
-      "lavatune": "duras-call"
-     },
-     "score": 66.1,
-     "why": "Built around Hybris (S+ PVP) and Awakened Belinda (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
-     "differs": "Agrees on Athena, Hybris, Medusa. Adds Awakened Belinda, Lavatune, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 3",
-     "heroes": [
-      {
-       "id": "leviathan",
+       "id": "kafka-hibino",
        "pos": "F1"
       },
       {
@@ -3577,11 +3504,11 @@
        "pos": "F2"
       },
       {
-       "id": "thalassa",
+       "id": "awakened-belinda",
        "pos": "B1"
       },
       {
-       "id": "envydiel",
+       "id": "lavatune",
        "pos": "B2"
       },
       {
@@ -3590,15 +3517,87 @@
       }
      ],
      "artifacts": {
-      "leviathan": "duras-call",
+      "kafka-hibino": "duras-call",
       "awakened-athalia": "duras-eye",
-      "thalassa": "duras-call",
-      "envydiel": "duras-eye",
+      "awakened-belinda": "duras-eye",
+      "lavatune": "duras-call",
       "velufira": "duras-call"
      },
-     "score": 65.9,
-     "why": "Built around Envydiel (S+ PVP) and Velufira (S+ PVP). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Leviathan, Thalassa, Envydiel, Velufira. Adds Awakened Athalia, which the community teams don't name.",
+     "score": 64.9,
+     "why": "Built around Velufira (S+ PVP) and Kafka Hibino (S PVP). Covers frontline, sustain, damage, control.",
+     "differs": "Agrees on Kafka Hibino, Velufira. Adds Awakened Athalia, Awakened Belinda, Lavatune, which the community teams don't name.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 2",
+     "heroes": [
+      {
+       "id": "kyno",
+       "pos": "F1"
+      },
+      {
+       "id": "leviathan",
+       "pos": "F2"
+      },
+      {
+       "id": "hybris",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-lyca",
+       "pos": "B2"
+      },
+      {
+       "id": "thalassa",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "kyno": "duras-call",
+      "leviathan": "duras-call",
+      "hybris": "duras-eye",
+      "awakened-lyca": "duras-eye",
+      "thalassa": "duras-call"
+     },
+     "score": 64.9,
+     "why": "Built around Hybris (S+ PVP) and Awakened Lyca (S+ PVP). Covers frontline, sustain, damage, control.",
+     "differs": "Agrees on Kyno, Leviathan, Hybris, Awakened Lyca, Thalassa.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 3",
+     "heroes": [
+      {
+       "id": "athena",
+       "pos": "F1"
+      },
+      {
+       "id": "cha-hae-in",
+       "pos": "F2"
+      },
+      {
+       "id": "medusa",
+       "pos": "B1"
+      },
+      {
+       "id": "sung-jinwoo",
+       "pos": "B2"
+      },
+      {
+       "id": "envydiel",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "athena": "duras-call",
+      "cha-hae-in": "duras-eye",
+      "medusa": "duras-eye",
+      "sung-jinwoo": "duras-eye",
+      "envydiel": "duras-eye"
+     },
+     "score": 67.3,
+     "why": "Built around Sung Jinwoo (S+ PVP) and Envydiel (S+ PVP). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa, Cha Hae-in + Sung Jinwoo.",
+     "differs": "Agrees on Athena, Medusa, Sung Jinwoo, Envydiel. Adds Cha Hae-in, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
@@ -3644,91 +3643,19 @@
      "name": "Team 1",
      "heroes": [
       {
-       "id": "jerome",
-       "pos": "F1"
-      },
-      {
-       "id": "hybris",
-       "pos": "F2"
-      },
-      {
-       "id": "awakened-pippa",
-       "pos": "B1"
-      },
-      {
-       "id": "awakened-solise",
-       "pos": "B2"
-      },
-      {
-       "id": "elijah-lailah",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "jerome": "duras-eye",
-      "hybris": "duras-eye",
-      "awakened-pippa": "duras-eye",
-      "awakened-solise": "duras-call",
-      "elijah-lailah": "duras-call"
-     },
-     "score": 63.5,
-     "why": "Built around Hybris (S+ PVE) and Jerome (S+ PVE). Covers frontline, sustain, damage, control.",
-     "differs": "Agrees on Hybris. Adds Jerome, Awakened Pippa, Awakened Solise, Elijah & Lailah, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 2",
-     "heroes": [
-      {
-       "id": "athena",
-       "pos": "F1"
-      },
-      {
-       "id": "awakened-athalia",
-       "pos": "F2"
-      },
-      {
-       "id": "medusa",
-       "pos": "B1"
-      },
-      {
-       "id": "awakened-baden",
-       "pos": "B2"
-      },
-      {
-       "id": "awakened-lyca",
-       "pos": "B3"
-      }
-     ],
-     "artifacts": {
-      "athena": "duras-call",
-      "awakened-athalia": "duras-eye",
-      "medusa": "duras-eye",
-      "awakened-baden": "duras-eye",
-      "awakened-lyca": "duras-eye"
-     },
-     "score": 61.3,
-     "why": "Built around Awakened Athalia (S+ PVE) and Awakened Baden (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Athena + Medusa.",
-     "differs": "Adds Athena, Awakened Athalia, Medusa, Awakened Baden, Awakened Lyca, which the community teams don't name.",
-     "confidence": "medium"
-    },
-    {
-     "name": "Team 3",
-     "heroes": [
-      {
        "id": "awakened-shemira",
        "pos": "F1"
       },
       {
-       "id": "cha-hae-in",
+       "id": "athena",
        "pos": "F2"
       },
       {
-       "id": "ivan",
+       "id": "cha-hae-in",
        "pos": "B1"
       },
       {
-       "id": "merlin",
+       "id": "medusa",
        "pos": "B2"
       },
       {
@@ -3738,86 +3665,158 @@
      ],
      "artifacts": {
       "awakened-shemira": "duras-call",
+      "athena": "duras-call",
       "cha-hae-in": "duras-eye",
-      "ivan": "duras-call",
-      "merlin": "duras-call",
+      "medusa": "duras-eye",
       "sung-jinwoo": "duras-eye"
      },
-     "score": 60.5,
-     "why": "Built around Ivan (S+ PVE) and Merlin (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Cha Hae-in + Sung Jinwoo.",
-     "differs": "Adds Awakened Shemira, Cha Hae-in, Ivan, Merlin, Sung Jinwoo, which the community teams don't name.",
+     "score": 68.3,
+     "why": "Built around Awakened Shemira (S+ PVE) and Cha Hae-in (S+ PVE). Covers frontline, sustain, damage, control. Synergy: Cha Hae-in + Sung Jinwoo, Medusa + Athena.",
+     "differs": "Adds Awakened Shemira, Athena, Cha Hae-in, Medusa, Sung Jinwoo, which the community teams don't name.",
      "confidence": "medium"
     },
     {
-     "name": "Team 4",
+     "name": "Team 2",
      "heroes": [
       {
        "id": "kyno",
        "pos": "F1"
       },
       {
-       "id": "leonardo",
+       "id": "alna",
        "pos": "F2"
       },
       {
-       "id": "rosaline",
+       "id": "hybris",
        "pos": "B1"
       },
       {
-       "id": "sion",
+       "id": "lavatune",
        "pos": "B2"
       },
       {
-       "id": "talimar",
+       "id": "awakened-belinda",
        "pos": "B3"
       }
      ],
      "artifacts": {
       "kyno": "duras-call",
-      "leonardo": "duras-eye",
-      "rosaline": "duras-call",
-      "sion": "duras-eye",
-      "talimar": "duras-call"
+      "alna": "duras-eye",
+      "hybris": "duras-eye",
+      "lavatune": "duras-call",
+      "awakened-belinda": "duras-eye"
      },
-     "score": 59.5,
-     "why": "Built around Leonardo (S+ PVE) and Rosaline (S+ PVE). Covers frontline, sustain, damage, control.",
-     "differs": "Adds Kyno, Leonardo, Rosaline, Sion, Talimar, which the community teams don't name.",
+     "score": 65.7,
+     "why": "Built around Hybris (S+ PVE) and Kyno (S+ PVE). Covers frontline, sustain, damage, control.",
+     "differs": "Agrees on Hybris. Adds Kyno, Alna, Lavatune, Awakened Belinda, which the community teams don't name.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 3",
+     "heroes": [
+      {
+       "id": "brenna",
+       "pos": "F1"
+      },
+      {
+       "id": "mehira",
+       "pos": "F2"
+      },
+      {
+       "id": "awakened-pippa",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-baden",
+       "pos": "B2"
+      },
+      {
+       "id": "liberta",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "brenna": "duras-eye",
+      "mehira": "duras-eye",
+      "awakened-pippa": "duras-eye",
+      "awakened-baden": "duras-eye",
+      "liberta": "duras-call"
+     },
+     "score": 64.7,
+     "why": "Built around Brenna (S+ PVE) and Awakened Pippa (S+ PVE). Covers frontline, sustain, damage, control.",
+     "differs": "Adds Brenna, Mehira, Awakened Pippa, Awakened Baden, Liberta, which the community teams don't name.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Team 4",
+     "heroes": [
+      {
+       "id": "thoran",
+       "pos": "F1"
+      },
+      {
+       "id": "grezhul",
+       "pos": "F2"
+      },
+      {
+       "id": "awakened-eironn",
+       "pos": "B1"
+      },
+      {
+       "id": "awakened-eluard",
+       "pos": "B2"
+      },
+      {
+       "id": "awakened-safiya",
+       "pos": "B3"
+      }
+     ],
+     "artifacts": {
+      "thoran": "duras-call",
+      "grezhul": "duras-call",
+      "awakened-eironn": "duras-eye",
+      "awakened-eluard": "duras-eye",
+      "awakened-safiya": "duras-call"
+     },
+     "score": 62.5,
+     "why": "Built around Thoran (S+ PVE) and Awakened Eironn (S+ PVE). Covers frontline, sustain, damage, control.",
+     "differs": "Adds Thoran, Grezhul, Awakened Eironn, Awakened Eluard, Awakened Safiya, which the community teams don't name.",
      "confidence": "medium"
     },
     {
      "name": "Team 5",
      "heroes": [
       {
-       "id": "awakened-thoran",
+       "id": "leviathan",
        "pos": "F1"
       },
       {
-       "id": "valeri",
+       "id": "haelia",
        "pos": "F2"
       },
       {
-       "id": "awakened-antandra",
+       "id": "thalassa",
        "pos": "B1"
       },
       {
-       "id": "zohra",
+       "id": "awakened-skriath",
        "pos": "B2"
       },
       {
-       "id": "velufira",
+       "id": "daemia",
        "pos": "B3"
       }
      ],
      "artifacts": {
-      "awakened-thoran": "duras-call",
-      "valeri": "duras-call",
-      "awakened-antandra": "duras-eye",
-      "zohra": "duras-eye",
-      "velufira": "duras-call"
+      "leviathan": "duras-call",
+      "haelia": "duras-eye",
+      "thalassa": "duras-call",
+      "awakened-skriath": "duras-eye",
+      "daemia": "duras-eye"
      },
-     "score": 58,
-     "why": "Built around Zohra (S+ PVE) and Velufira (S+ PVE). Covers frontline, sustain, damage, control.",
-     "differs": "Adds Awakened Thoran, Valeri, Awakened Antandra, Zohra, Velufira, which the community teams don't name.",
+     "score": 62.5,
+     "why": "Built around Thalassa (S+ PVE) and Leviathan (S+ PVE). Covers frontline, sustain, damage, control.",
+     "differs": "Adds Leviathan, Haelia, Thalassa, Awakened Skriath, Daemia, which the community teams don't name.",
      "confidence": "medium"
     }
    ],
@@ -4106,23 +4105,6 @@
   "ai": [
    {
     "heroes": [
-     "athena",
-     "medusa"
-    ],
-    "name": "Athena + Medusa",
-    "why": "Paired in 7 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Cursed Realm…). Athena brings tank, Medusa brings debuffer.",
-    "modes": [
-     "King's Tower",
-     "Arcane Labyrinth",
-     "Abyssal Expedition",
-     "Cursed Realm",
-     "Legends Championship",
-     "Treasure Scramble",
-     "Guild Trials"
-    ]
-   },
-   {
-    "heroes": [
      "cha-hae-in",
      "sung-jinwoo"
     ],
@@ -4140,40 +4122,10 @@
    {
     "heroes": [
      "athena",
-     "awakened-athalia"
-    ],
-    "name": "Athena + Awakened Athalia",
-    "why": "Paired in 5 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Athena brings tank, Awakened Athalia brings burst.",
-    "modes": [
-     "King's Tower",
-     "Arcane Labyrinth",
-     "Abyssal Expedition",
-     "Legends Championship",
-     "Guild Trials"
-    ]
-   },
-   {
-    "heroes": [
-     "awakened-athalia",
      "medusa"
     ],
-    "name": "Awakened Athalia + Medusa",
-    "why": "Paired in 5 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Awakened Athalia brings burst, Medusa brings debuffer.",
-    "modes": [
-     "King's Tower",
-     "Arcane Labyrinth",
-     "Abyssal Expedition",
-     "Legends Championship",
-     "Guild Trials"
-    ]
-   },
-   {
-    "heroes": [
-     "awakened-athalia",
-     "awakened-baden"
-    ],
-    "name": "Awakened Athalia + Awakened Baden",
-    "why": "Paired in 6 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Awakened Athalia brings burst, Awakened Baden brings sustained-dps.",
+    "name": "Athena + Medusa",
+    "why": "Paired in 6 calculated lineups (King's Tower, Arcane Labyrinth, Abyssal Expedition, Legends Championship…). Athena brings tank, Medusa brings debuffer.",
     "modes": [
      "King's Tower",
      "Arcane Labyrinth",
@@ -4181,73 +4133,112 @@
      "Legends Championship",
      "Treasure Scramble",
      "Guild Trials"
-    ],
-    "reviewed": true
+    ]
    },
    {
     "heroes": [
-     "awakened-athalia",
-     "awakened-lyca"
+     "awakened-belinda",
+     "lavatune"
     ],
-    "name": "Awakened Athalia + Awakened Lyca",
-    "why": "Paired in 4 calculated lineups (King's Tower, Abyssal Expedition, Cursed Realm, Guild Trials). Awakened Athalia brings burst, Awakened Lyca brings sustained-dps.",
+    "name": "Awakened Belinda + Lavatune",
+    "why": "Paired in 4 calculated lineups (Campaign, Cursed Realm, Treasure Scramble, Guild Trials). Awakened Belinda brings burst, Lavatune brings buffer.",
     "modes": [
-     "King's Tower",
+     "Campaign",
+     "Cursed Realm",
+     "Treasure Scramble",
+     "Guild Trials"
+    ]
+   },
+   {
+    "heroes": [
+     "awakened-shemira",
+     "cha-hae-in"
+    ],
+    "name": "Awakened Shemira + Cha Hae-in",
+    "why": "Paired in 4 calculated lineups (Abyssal Expedition, Cursed Realm, Arena of Heroes, Guild Trials). Awakened Shemira brings tank, Cha Hae-in brings sustained-dps.",
+    "modes": [
      "Abyssal Expedition",
      "Cursed Realm",
+     "Arena of Heroes",
+     "Guild Trials"
+    ]
+   },
+   {
+    "heroes": [
+     "awakened-shemira",
+     "sung-jinwoo"
+    ],
+    "name": "Awakened Shemira + Sung Jinwoo",
+    "why": "Paired in 4 calculated lineups (Abyssal Expedition, Cursed Realm, Arena of Heroes, Guild Trials). Awakened Shemira brings tank, Sung Jinwoo brings sustained-dps.",
+    "modes": [
+     "Abyssal Expedition",
+     "Cursed Realm",
+     "Arena of Heroes",
      "Guild Trials"
     ]
    },
    {
     "heroes": [
      "athena",
-     "awakened-baden"
+     "cha-hae-in"
     ],
-    "name": "Athena + Awakened Baden",
-    "why": "Paired in 3 calculated lineups (King's Tower, Arcane Labyrinth, Guild Trials). Athena brings tank, Awakened Baden brings sustained-dps.",
+    "name": "Athena + Cha Hae-in",
+    "why": "Paired in 4 calculated lineups (Nightmare Corridor, Guild Hunts (Wrizz / Soren), Treasure Scramble, Guild Trials). Athena brings tank, Cha Hae-in brings sustained-dps.",
     "modes": [
-     "King's Tower",
-     "Arcane Labyrinth",
+     "Nightmare Corridor",
+     "Guild Hunts (Wrizz / Soren)",
+     "Treasure Scramble",
      "Guild Trials"
     ]
    },
    {
     "heroes": [
      "athena",
-     "awakened-lyca"
+     "sung-jinwoo"
     ],
-    "name": "Athena + Awakened Lyca",
-    "why": "Paired in 3 calculated lineups (King's Tower, Abyssal Expedition, Guild Trials). Athena brings tank, Awakened Lyca brings sustained-dps.",
+    "name": "Athena + Sung Jinwoo",
+    "why": "Paired in 4 calculated lineups (Nightmare Corridor, Guild Hunts (Wrizz / Soren), Treasure Scramble, Guild Trials). Athena brings tank, Sung Jinwoo brings sustained-dps.",
     "modes": [
-     "King's Tower",
-     "Abyssal Expedition",
+     "Nightmare Corridor",
+     "Guild Hunts (Wrizz / Soren)",
+     "Treasure Scramble",
      "Guild Trials"
     ]
    },
    {
     "heroes": [
-     "awakened-baden",
-     "awakened-lyca"
+     "lavatune",
+     "mehira"
     ],
-    "name": "Awakened Baden + Awakened Lyca",
-    "why": "Paired in 3 calculated lineups (King's Tower, Cursed Realm, Guild Trials). Awakened Baden brings sustained-dps, Awakened Lyca brings sustained-dps.",
+    "name": "Lavatune + Mehira",
+    "why": "Paired in 2 calculated lineups (Campaign, Faction Towers). Lavatune brings buffer, Mehira brings cc.",
     "modes": [
-     "King's Tower",
-     "Cursed Realm",
+     "Campaign",
+     "Faction Towers"
+    ]
+   },
+   {
+    "heroes": [
+     "liberta",
+     "mehira"
+    ],
+    "name": "Liberta + Mehira",
+    "why": "Paired in 2 calculated lineups (Campaign, Guild Trials). Liberta brings sustained-dps, Mehira brings cc.",
+    "modes": [
+     "Campaign",
      "Guild Trials"
     ]
    },
    {
     "heroes": [
-     "awakened-baden",
-     "medusa"
+     "athena",
+     "aurelia"
     ],
-    "name": "Awakened Baden + Medusa",
-    "why": "Paired in 3 calculated lineups (King's Tower, Arcane Labyrinth, Guild Trials). Awakened Baden brings sustained-dps, Medusa brings debuffer.",
+    "name": "Athena + Aurelia",
+    "why": "Paired in 2 calculated lineups (King's Tower, Cursed Realm). Athena brings tank, Aurelia brings buffer.",
     "modes": [
      "King's Tower",
-     "Arcane Labyrinth",
-     "Guild Trials"
+     "Cursed Realm"
     ]
    }
   ]

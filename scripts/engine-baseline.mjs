@@ -19,7 +19,8 @@ const GROUP_WORD = { front: 'frontline', sustain: 'sustain', damage: 'damage', c
 function draftWhy(ctx, t) {
   const s = t.score;
   const top = [...s.members].sort((a, b) => b.value - a.value).slice(0, 2);
-  const parts = [`Built around ${top.map((m) => `${name(m.id)} (${m.tier || 'unrated'} ${ctx.tierCategory.toUpperCase()})`).join(' and ')}.`];
+  const where = (id) => (ctx.mode && data.heroById.get(id)?.modeTiers?.[ctx.mode.id] ? `in ${ctx.mode.name}` : ctx.tierCategory.toUpperCase());
+  const parts = [`Built around ${top.map((m) => `${name(m.id)} (${m.tier || 'unrated'} ${where(m.id)})`).join(' and ')}.`];
   const covered = s.coverage.filter((c) => c.ok).map((c) => GROUP_WORD[c.group]);
   const missing = s.coverage.filter((c) => !c.ok).map((c) => GROUP_WORD[c.group]);
   if (covered.length) parts.push(`Covers ${covered.join(', ')}.`);

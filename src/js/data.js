@@ -180,6 +180,7 @@ function normalizeHero(h) {
     counters: [],
     counteredBy: [],
     modes: [],
+    modeTiers: {},
     ...h,
     tiers: {
       overall: tiers.overall || null,

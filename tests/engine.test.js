@@ -221,3 +221,16 @@ test('with combat power on, a much stronger copy beats a higher tier', () => {
   const ctx = ctxFor('arena-of-heroes', { power });
   assert.ok(heroValue(ctx, low).value > heroValue(ctx, top).value, `${low} (A, 20B) should outrank ${top} (S+, 13B)`);
 });
+
+test('a grade for the exact mode beats the category grade', () => {
+  const heroes = new Map(data.heroById);
+  const base = data.heroById.get('athena');
+  heroes.set('athena', { ...base, tiers: { overall: 'S', boss: 'S+' }, modeTiers: { 'twisted-realm': 'B' } });
+  const mk = (id) => makeContext({ heroes, mode: data.modeById.get(id) });
+  const tr = heroValue(mk('twisted-realm'), 'athena');
+  const cr = heroValue(mk('cursed-realm'), 'athena');
+  assert.equal(tr.tier, 'B');
+  assert.equal(cr.tier, 'S+');
+  assert.ok(tr.reasons[0].includes('Twisted Realm'));
+  assert.ok(tr.value < cr.value);
+});

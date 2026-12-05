@@ -1,8 +1,8 @@
 {
- "asOf": "2026-11-28",
- "nextUpdate": "2026-12-05",
- "gameVersion": "Nov 12, 2026 patch (Brenna)",
- "summary": "End of November 2026. A new Celestial hero, Fidella - Witness of Oaths, is announced and already in the game data: a Strength Warrior who binds an oath with her strongest ally and shares their power. No list rates her, Brenna or Greisman yet. Envydiel, Liberta and Palmer are still S+ on every recent list. r/afkarena still blocks automated reading, so the weekly community teams (Cursed Realm, Nightmare Corridor, Treasure Scramble) are from mid-November.",
+ "asOf": "2026-12-05",
+ "nextUpdate": "2026-12-12",
+ "gameVersion": "1.208.01 (store update Nov 30 to Dec 2, 2026; Fidella)",
+ "summary": "Patch 1.208 is out with Fidella - Witness of Oaths, a Celestial Strength Warrior from the Stargazer, and Abyssal Expedition opens a beta season on a new desert map (battles from Dec 6). AllClash (Dec 3) and Pocket Gamer (Dec 4) both rate Fidella A, and AllClash calls her underwhelming; AllClash also rates Brenna S and Greisman A, and its per-mode grades now steer the team builder for Campaign, King's Tower, Nightmare Corridor, Cursed Realm and Twisted Realm. Envydiel, Liberta, Palmer, Hybris and Daemia stay S+, while r/afkarena still blocks automated reading, so the weekly community teams are from mid-November.",
  "mustBuild": [
   "envydiel",
   "liberta",
@@ -16,6 +16,10 @@
   "sung-jinwoo"
  ],
  "metaShifts": [
+  {
+   "date": "2026-12",
+   "text": "Patch 1.208 (store update Nov 30 to Dec 2): Fidella - Witness of Oaths joins the Stargazer, and an Abyssal Expedition beta season runs on the new Behemoth's Husk map (enrollment Dec 2, battles from Dec 6). AllClash's Dec 3 list rates Fidella A ('honestly underwhelming'), Brenna S and Greisman A; Pocket Gamer's Dec 4 list rates Fidella A. Jerome drops from S+ to A and Awakened Solise from S+ to S once Pocket Gamer's full list counts; Kafka Hibino, Atheus and Awakened Belinda rise to S."
+  },
   {
    "date": "2026-11",
    "text": "Fidella - Witness of Oaths (Celestial Strength Warrior) announced about Nov 26 and added to the game data; release date not confirmed. Brenna's game data tags her as tank and control."
@@ -73,23 +77,23 @@
    "text": "Approximate date (v1.163, estimated from the patch cadence): Envydiel – Venomous Desire (Awakened Hypogean) released. By 2026 every source rates Envydiel S+ and afk.guide calls Envydiel the strongest DPS in the game. Now the #1 Awakened priority (AllClash)."
   }
  ],
- "method": "Every week Claude reads the newest community tier lists and guides, maps each source's grades onto one S+ to D scale (SS counts as S+), and keeps each source's raw grade so you can check the merge. A rating with fewer than two agreeing sources is marked as mixed or single-source. The AI analysis column is calculated, not crowd-sourced: the rules engine scores every hero from this week's ratings, game-data roles, synergies and each mode's needs, builds the best lineups from the full roster, and Claude reviews them and explains where they differ from the community.",
+ "method": "Every week Claude reads the newest community tier lists and guides, maps each source's grades onto one S+ to D scale (SS counts as S+; A+, B+ and C+ count as A, B and C), and keeps each source's raw grade so you can check the merge. A hero's overall grade is the median (rounded down) of the lists from the last two months. PvE, PvP and Bosses grades are the median of the lists' grades for that kind of content: AllClash's Campaign and Tower columns count for PvE and its Nightmare Corridor, Cursed Realm and Twisted Realm columns for Bosses, alongside Pocket Gamer's PvE, PvP and Bosses tables; a list with no grade for that content counts with its overall grade. Where a source grades one exact mode (AllClash's Campaign, Tower, Nightmare Corridor, Cursed Realm and Twisted Realm columns), the team builder uses that grade for that mode. A rating with fewer than two agreeing sources is marked as mixed or single-source. The AI analysis column is calculated, not crowd-sourced: the rules engine scores every hero from this week's ratings, game-data roles, synergies and each mode's needs, builds the best lineups from the full roster, and Claude reviews them and explains where they differ from the community.",
  "gaps": [
-  "Since Nov 21 (still on Nov 28), r/afkarena sends automated readers to a login page, so its weekly guides (Manuel Alcayaga's Cursed Realm, Nightmare Corridor and Treasure Scramble teams, Groody's guides, usage tier lists, patch-note screenshots) can't be read by the update. The Cursed Realm teams are for Burning Brute (Nov 8-14) and may not match this week's boss. Screenshots or links the user shares can still be read.",
+  "Since Nov 21 (still on Nov 28 and Dec 5), r/afkarena sends automated readers to a login page, so its weekly guides (Manuel Alcayaga's Cursed Realm, Nightmare Corridor and Treasure Scramble teams, Groody's guides, usage tier lists, patch-note screenshots) can't be read by the update. The Cursed Realm teams are for Burning Brute (Nov 8-14) and may not match this week's boss. Screenshots or links the user shares can still be read.",
   "Most community teams this week are cores of 1-3 named heroes, not full 5-hero lineups. Guide sites show lineups as images that could not be read. Partial lineups are labelled.",
   "Formation positions were published only for the Twisted Realm teams. All other positions are inferred from hero class and role, and are labelled.",
   "Kits were verified for 23 heroes. The rest use the game's own role tags (main and secondary role).",
   "No current community team sets were found for King's Tower or the faction towers. Legends Championship (Groody, Oct 24), Cursed Realm (boss Idre), Treasure Scramble (Pure Realm debuff only) and Nightmare Corridor (current rotation) now have full teams; their positions are inferred.",
-  "PvP ratings are thin for many Lightbearer, Mauler and Wilder heroes. Where a category rating is missing, the overall rating is used.",
+  "PvP grades rest on Pocket Gamer's PvP table, the only current PvP list. It looks dated (many 2019-2021 heroes sit in its top tier), so each PvP grade is the median of that table, the hero's overall grade on the other lists and last week's PvP grade where there was one. AllClash has no PvP column.",
   "Signature Item caps: patch 1.134 raised the cap to +50, but some 2025 guides still stop at +40. Check in game.",
   "Seraphic Tide (Support artifact) has no effect text or rating yet.",
   "Beast ratings come from one overall tier list (AFK Global, Oct 22 2026). PvE, PvP and boss grades only differ where a guide says a beast stands out in that mode, and beast picks per Nightmare Corridor comp could not be read. Bosses ratings now come from the r/afkarena usage tier list (Sept 2026) where it lists the beast.",
-  "113 heroes were missing from the tier lists as first read. 109 now have ratings from AFK Global's list and Pocket Tactics (Apr 30, 2026). AFK Global's list (page dated Oct 3) is AllClash's Aug 20, 2026 list with the bottom two tiers relabelled (AllClash C+ and C shown as C and D), so it counts as one source with AllClash. AllClash's A+ counts as A. Kafka Hibino is A from the r/afkarena usage tier list's notes (its full list is an image not read yet). Kikoru Shinomiya, Oren and Greisman are not rated by any list yet and count as B in team building. Awakened Theowyn is A from the October usage tier list only; AllClash's list now includes her too, but its grade could not be read (AllClash blocks scripts; a PDF or copy of the page from the user would fill it in).",
+  "All 232 heroes now have an AllClash grade from its Dec 3, 2026 list, read in full with its per-mode grades (Campaign, Tower, Nightmare Corridor, Cursed Realm, Twisted Realm; no PvP column). Pocket Gamer's Dec 4 list (General, PvE, PvP, Bosses) was also read in full; it leaves out 38 heroes (mostly Draconis, newer Awakened and collab heroes) and lists 13 heroes twice with different grades (for example Scarlet, Selene, Kren, Lucilla, Melusina as 'Baba Yaga'), and those double grades are not counted. AFK Global's list is AllClash's relabelled and still counts as one source with it. Brenna, Greisman, Oren and 42 other heroes have only one usable current grade (marked single-source).",
   "Counter data (which heroes beat which) exists for almost no hero this week, so the counter builds your strongest team for the mode, adjusted for faction advantage, and says so on the result. AllClash's C+ and C tiers both count as C.",
   "afk.guide's 2026 PvP and Legends Championship pages list teams but say nothing about which team beats which; its counter guides date from 2020 and 2023 and are not used. Its January 2026 Legends Championship guide (22 teams) is left out in favour of Groody's October 2026 one. Arena of Heroes now has afk.guide's eight full PvP lineups (June 2026) in place of the partial cores; positions are inferred.",
   "Team-vs-team results come from Groody's Legends Championship guides on r/afkarena (May to October 2026; for most older guides only the first gallery image could be read) and the 'Counter a team' thread (Sep 30 2026). Results the author or a player tested count fully, commenters' suggestions half. Opinions and 'beats every team' claims are not used.",
-  "Fidella (announced Nov 26), Brenna (Nov 12) and Greisman (Oct 29) are not rated by any list yet and have only one-line kits from official announcements; Fidella's release date is not confirmed.",
-  "Pages on afk.global, MrGuider, LOLVVV and BoostBot can't be opened from the update environment (their hosts don't resolve), so patch and code checks rely on search summaries and r/afkarena. Groody's Nightmare Corridor profiles and Cursed Realm guide, and TheAFKGuys' Treasure Scramble guides, were found but not read. Treasure Scramble teams cover the Fog debuff only; Legends Championship team-vs-team results still come from the October guides."
+  "Fidella, Brenna and Greisman now have ratings, but their kits are still one-liners from the official announcements. AllClash's Fidella build page (Dec 2) gives SI +40 (+30 at least), 9 furniture and E30, and hides artifacts behind its paid tier. Fidella's exact release date is unclear: Google Play shows the 1.208 update on Nov 30 and APKPure on Dec 2.",
+  "Pages on afk.global, MrGuider, LOLVVV, BoostBot, the AFK Arena fandom wiki and APKPure can't be opened from the update environment (their hosts don't resolve), so patch and code checks rely on search summaries and r/afkarena. Groody's Nightmare Corridor profiles and Cursed Realm guide, and TheAFKGuys' Treasure Scramble guides, were found but not read. Treasure Scramble teams cover the Fog debuff only; Legends Championship team-vs-team results still come from the October guides. Patch 1.207 and 1.208 notes could not be read in full; what is known comes from search summaries of AFK Global's news page and the store listings."
  ],
  "limits": {
   "level": 800,
@@ -187,16 +191,16 @@
  "sources": [
   {
    "id": "pocketgamer",
-   "name": "Pocket Gamer - AFK Arena tier list (Misfortis update)",
+   "name": "Pocket Gamer - AFK Arena tier list (updated Dec 4, 2026, v1.208.01, Fidella added; read in full)",
    "url": "https://www.pocketgamer.com/afk-arena/tier-list/",
-   "date": "2026-10-02",
+   "date": "2026-12-04",
    "kind": "tiers"
   },
   {
    "id": "allclash",
-   "name": "AllClash - The Best Heroes in AFK Arena Tier List 2026 (with Valeri)",
+   "name": "AllClash - The Best Heroes in AFK Arena Tier List 2026 (with Fidella; read in full, with per-mode grades)",
    "url": "https://www.allclash.com/the-best-heroes-in-afk-arena-tier-list/",
-   "date": "2026-08-20",
+   "date": "2026-12-03",
    "kind": "tiers"
   },
   {
@@ -890,9 +894,32 @@
    "url": "https://x.com/AFK_Arena/status/2125529127872872744",
    "date": "2026-11-26 (about)",
    "kind": "patch"
+  },
+  {
+   "name": "AllClash - Best Build for Fidella in AFK Arena",
+   "url": "https://www.allclash.com/best-build-for-fidella-in-afk-arena-artifact-furniture-signature-item-engraving/",
+   "date": "2026-12-02",
+   "kind": "hero"
+  },
+  {
+   "name": "AFK Global - AFK Arena News (patch 1.207/1.208 and Abyssal Expedition beta season, via search summary)",
+   "url": "https://www.afk.global/afk-arena/news",
+   "date": "2026-12",
+   "kind": "patch"
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "changes": [
+    "Tier lists: AllClash's Dec 3 list and Pocket Gamer's Dec 4 list were read in full for the first time, replacing search snippets. 17 overall grades changed: Fidella A, Brenna S, Greisman A, Kikoru Shinomiya B and Oren B are rated for the first time; Kafka Hibino, Atheus and Awakened Belinda rise to S; Jerome (S+ to A), Awakened Solise (S+ to S), Antandra (A to C), Anasta, Estrilda and Raine (A to B) and Oscar, Seirus and Thane (C to D) fall.",
+    "PvE and Bosses grades now come from AllClash's per-mode columns and Pocket Gamer's tables, so about 190 heroes gained or changed a PvE, PvP or Bosses grade.",
+    "New per-mode grades: the team builder and counter use AllClash's Campaign, Tower, Nightmare Corridor, Cursed Realm and Twisted Realm grades for those exact modes, and the hero page lists them. The Twisted Realm AI team changed most: Athena, Cha Hae-in and Sung Jinwoo are only B there.",
+    "Patch 1.208: Fidella joins the Stargazer; Abyssal Expedition beta season on Behemoth's Husk (battles from Dec 6).",
+    "Codes: the six codes that expired on Nov 30 are marked expired; no new codes. The Thanksgiving pair (until Dec 31) is still unverified.",
+    "AI lineups recalculated and the King's Tower, Twisted Realm, Cursed Realm, Nightmare Corridor and Arena of Heroes notes rewritten. r/afkarena is still blocked, so no new community teams this week."
+   ]
+  },
   {
    "date": "2026-11-28",
    "changes": [

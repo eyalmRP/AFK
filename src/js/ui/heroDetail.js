@@ -29,6 +29,15 @@ function heroLink(id, why) {
     <span class="heroes">${portrait(h, { size: 40 })}</span><span class="txt"><strong>${esc(h.name)}</strong>${why ? `<p>${esc(why)}</p>` : ''}</span></button>`;
 }
 
+// Grades for single modes (AllClash's per-mode columns), which the team
+// builder uses ahead of the broader PvE / PvP / Bosses grade.
+function modeTierLine(h) {
+  const items = Object.entries(h.modeTiers || {}).filter(([m]) => data.modeById.get(m));
+  if (!items.length) return '';
+  const cells = items.map(([m, t]) => `<span class="tag">${esc(data.modeById.get(m).name)} ${esc(t)}</span>`).join(' ');
+  return `<p class="small muted" style="margin:6px 0 0">By mode: ${cells}</p>`;
+}
+
 export function openHeroDetail(id) {
   const h = getHero(id);
   if (!h) return;
@@ -59,6 +68,7 @@ export function openHeroDetail(id) {
       </div>
     </div>
     <div class="tier-grid">${tiers}</div>
+    ${modeTierLine(h)}
     ${h.tierNote ? `<p class="prose">${esc(h.tierNote)}${h.consensus ? ` <span class="tag">${esc(h.consensus)} consensus</span>` : ''}</p>` : ''}
     ${
       raw.length

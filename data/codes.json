@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30",
- "lastChecked": "2026-11-30",
+ "asOf": "2026-12-05",
+ "lastChecked": "2026-12-05",
  "howToRedeem": [
   "There is no code box inside the game (removed in Dec 2020). Codes are redeemed on Lilith's web portal.",
   "In AFK Arena, tap your avatar (top-left) and copy your UID, the number shown under your player name. Classic and Companions accounts have different UIDs.",
@@ -27,7 +27,7 @@
     "https://www.dexerto.com/gaming/afk-arena-codes-may-2021-how-to-redeem-rewards-more-1569624/",
     "https://x.com/AFK_Arena/status/2125907420732064236"
    ],
-   "note": "Thanksgiving 2026 code (Classic), most likely: the official @AFK_Arena post announces a Thanksgiving pair valid 2026-11-20 00:00 to 2026-12-31 (UTC+8), one redemption per UID, and Dexerto lists this Classic code with the same Dec 31 expiry. The string comes from a search summary of Dexerto's page (the page and the X post couldn't be opened), so check it on the redemption site. Paired with Companions code A7NP3SGEAV."
+   "note": "Thanksgiving 2026 code (Classic), most likely: the official @AFK_Arena post announces a Thanksgiving pair valid 2026-11-20 00:00 to 2026-12-31 (UTC+8), one redemption per UID, and Dexerto lists this Classic code with the same Dec 31 expiry. The string comes from a search summary of Dexerto's page (the page and the X post couldn't be opened), so check it on the redemption site. Paired with Companions code A7NP3SGEAV. Dec 5 check: Dexerto still lists it with the Dec 31 expiry and BoostBot (verified Dec 4) shows one active pair; no source quotes the string from the official post, so it stays unverified."
   },
   {
    "code": "A7NP3SGEAV",
@@ -40,7 +40,7 @@
     "https://www.dexerto.com/gaming/afk-arena-codes-may-2021-how-to-redeem-rewards-more-1569624/",
     "https://x.com/AFK_Arena/status/2125907420732064236"
    ],
-   "note": "Thanksgiving 2026 code (Companions), most likely: the official @AFK_Arena post announces a Thanksgiving pair valid 2026-11-20 00:00 to 2026-12-31 (UTC+8), one redemption per UID, and Dexerto lists this Companions code with the same Dec 31 expiry. The string comes from a search summary of Dexerto's page (the page and the X post couldn't be opened), so check it on the redemption site. Paired with Classic code A7F3HZIR3Q."
+   "note": "Thanksgiving 2026 code (Companions), most likely: the official @AFK_Arena post announces a Thanksgiving pair valid 2026-11-20 00:00 to 2026-12-31 (UTC+8), one redemption per UID, and Dexerto lists this Companions code with the same Dec 31 expiry. The string comes from a search summary of Dexerto's page (the page and the X post couldn't be opened), so check it on the redemption site. Paired with Classic code A7F3HZIR3Q. Dec 5 check: Dexerto still lists it with the Dec 31 expiry and BoostBot (verified Dec 4) shows one active pair; no source quotes the string from the official post, so it stays unverified."
   },
   {
    "code": "a7g7e7hyj3",
@@ -48,7 +48,7 @@
    "rewards": null,
    "firstSeen": "2026-10-31",
    "expires": "2026-11-30",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://www.reddit.com/r/afkarena/comments/1xk8kvm/fine_shyt_and_code/"
    ],
@@ -60,7 +60,7 @@
    "rewards": null,
    "firstSeen": "2026-10-31",
    "expires": "2026-11-30",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://www.reddit.com/r/afkarena/comments/1xk8kvm/fine_shyt_and_code/"
    ],
@@ -72,7 +72,7 @@
    "rewards": null,
    "firstSeen": "2026-10-01",
    "expires": "2026-11-30",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://www.mrguider.org/codes/afk-arena-codes/",
     "https://boostbot.org/blog/afk-arena-codes/",
@@ -87,7 +87,7 @@
    "rewards": null,
    "firstSeen": "2026-10-01",
    "expires": "2026-11-30",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://www.mrguider.org/codes/afk-arena-codes/",
     "https://boostbot.org/blog/afk-arena-codes/",
@@ -102,7 +102,7 @@
    "rewards": null,
    "firstSeen": "2026-09-25",
    "expires": "2026-11-30",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://www.mrguider.org/codes/afk-arena-codes/",
     "https://boostbot.org/blog/afk-arena-codes/",
@@ -118,7 +118,7 @@
    "rewards": null,
    "firstSeen": "2026-09-25",
    "expires": "2026-11-30",
-   "status": "active",
+   "status": "expired",
    "sources": [
     "https://www.mrguider.org/codes/afk-arena-codes/",
     "https://boostbot.org/blog/afk-arena-codes/",
@@ -855,6 +855,7 @@
   "Case-sensitivity is disputed between sources. Codes are recorded as most sources print them.",
   "Many large sites (Pocket Tactics Oct 7, Dexerto, PocketGamer, Gaming Deputy) still list codes from Dec 2025 to May 2026 as active even though their official expiry has passed. Treat those lists as stale.",
   "Lordstrategist lists a code 'HALLOWEEN' with no date or rewards. It was not found anywhere else and is excluded as unreliable. The 2026 Halloween pair (a7g7e7hyj3 / a7gcuga2tn) was found on 2026-10-31 in a screenshot of the official X post; the post itself was not opened.",
-  "No Reddit r/afkarena or Discord posts came up in search, and Reddit could not be reached directly."
+  "No Reddit r/afkarena or Discord posts came up in search, and Reddit could not be reached directly.",
+  "Dec 5 check: no new codes since the Thanksgiving pair. The Halloween, Mid-Autumn and early-October pairs expired on Nov 30 (one search summary spells the Halloween Classic code a7g7e7huj3; it is expired either way)."
  ]
 }

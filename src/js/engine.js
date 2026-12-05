@@ -287,10 +287,21 @@ export function heroValue(ctx, id) {
   const h = ctx.heroes.get(id);
   if (!h) return { value: 0, reasons: [] };
   const reasons = [];
-  const tier = tierOf(h, ctx.tierCategory);
+  // A grade for this exact mode (heroes.json modeTiers) beats the broader
+  // category grade: a hero can be S across boss modes and still B in one.
+  const modeTier = ctx.mode ? h.modeTiers?.[ctx.mode.id] : null;
+  const tier = modeTier || tierOf(h, ctx.tierCategory);
   let base = tierScore(tier);
   const own = h.tiers?.[ctx.tierCategory];
-  reasons.push(!tier ? 'not rated yet, counted as B' : own || ctx.tierCategory === 'overall' ? `${tier} in ${ctx.tierCategory.toUpperCase()}` : `${tier} overall (no ${ctx.tierCategory.toUpperCase()} rating)`);
+  reasons.push(
+    modeTier
+      ? `${tier} in ${ctx.mode.name}`
+      : !tier
+        ? 'not rated yet, counted as B'
+        : own || ctx.tierCategory === 'overall'
+          ? `${tier} in ${ctx.tierCategory.toUpperCase()}`
+          : `${tier} overall (no ${ctx.tierCategory.toUpperCase()} rating)`
+  );
   const p = modePresence(ctx.mode, id);
   if (p.bonus) {
     base += p.bonus;

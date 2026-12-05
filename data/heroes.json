@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-12-05",
  "count": 232,
  "heroes": [
   {
@@ -26,16 +26,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S / NC S / CR A / TR C)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) A.",
    "gameId": 182
   },
   {
@@ -67,15 +76,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: F-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign A+ / Tower C / NC C / CR B / TR C)",
+    "pocketgamer": "General A, PvE SS, PvP SS, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Overlord collab hero, now not worth investing in. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: F-tier, AllClash C+).",
+   "tierNote": "Overlord collab hero, now not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 98
   },
   {
@@ -102,15 +120,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower A / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP C, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) B.",
    "gameId": 131
   },
   {
@@ -142,16 +169,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: A-tier",
-    "allclash": "B (live list, Oct 2026)",
-    "redditusage": "E usage (Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower C / NC C / CR A+ / TR C)",
+    "redditusage": "E usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Overlord collab. afk.guide's PvP guide still names an Albedo/Merlin/Ezio Dimensional comp, but that page may be outdated. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Dimensional guide v1.190: A-tier, AllClash B).",
+   "tierNote": "Overlord collab. afk.guide's PvP guide still names an Albedo/Merlin/Ezio Dimensional comp, but that page may be outdated. Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 97
   },
   {
@@ -178,16 +215,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S+",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "E usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S+ / Tower S / NC C / CR A / TR C)",
+    "redditusage": "E usage (Oct 2026)",
+    "pocketgamer": "General S, PvE SS, PvP SS, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Celestial. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Celestial guide v1.197: A-tier, AllClash B+).",
+   "tierNote": "Celestial. Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 102
   },
   {
@@ -215,16 +262,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "driffle": "S (DPS / utility)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower S / NC B / CR A+ / TR B)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "DPS/utility hero. AllClash commenters call her one of the newer heroes. Overall updated 2026-10-24 to A from the newest lists (Driffle S, AllClash A+).",
+   "tierNote": "DPS/utility hero. AllClash commenters call her one of the newer heroes. Rated 2026-12-05 from AllClash (Dec 3) A+, Pocket Gamer (Dec 4) A and Driffle (Oct) S.",
    "gameId": 220
   },
   {
@@ -251,15 +307,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "B",
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign B / Tower S+ / NC A+ / CR A / TR B)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "trend": "falling",
+   "tierNote": "Overall moved from A to B on 2026-12-05 (AllClash (Dec 3) A and Pocket Gamer (Dec 4) B).",
    "gameId": 137
   },
   {
@@ -286,15 +351,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) B.",
    "gameId": 87
   },
   {
@@ -321,16 +395,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "C",
+    "pve": "B",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "pocketgamer": "PvP SS ('Dragonflame Spear')",
+    "pocketgamer": "General C, PvE B, PvP C, Bosses C (Dec 4, 2026)",
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign B / Tower S / NC S / CR B / TR B)"
    },
-   "consensus": "strong",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "consensus": "mixed",
+   "trend": "falling",
+   "tierNote": "Overall moved from A to C on 2026-12-05 (AllClash (Dec 3) A and Pocket Gamer (Dec 4) C).",
    "gameId": 47
   },
   {
@@ -357,15 +440,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: D-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower C / NC C / CR B / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses D (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Dimensional. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: D-tier, AllClash C+).",
+   "tierNote": "Dimensional. Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) S.",
    "gameId": 78
   },
   {
@@ -392,11 +484,19 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "General C",
-    "allclash": "B (live list, Oct 2026)"
+    "pocketgamer": "General C, PvE C, PvP C, Bosses C (Dec 4, 2026)",
+    "allclash": "B (Dec 3, 2026; Campaign B / Tower S / NC C / CR A / TR C)"
    },
    "consensus": "strong",
    "trend": null,
@@ -427,15 +527,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign A / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 55
   },
   {
@@ -475,11 +585,20 @@
     "guild-hunt-soren"
    ],
    "tiers": {
-    "overall": "S"
+    "overall": "S",
+    "pve": "S+",
+    "boss": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026)",
-    "pocketgamer": "General SS",
+    "allclash": "S (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR S+ / TR B)",
+    "pocketgamer": "General SS (Dec 4, 2026)",
     "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "strong",
@@ -511,16 +630,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "driffle": "S (control / debuffs); #9 in its boss-damage ranking",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "E usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC A / CR S / TR C)",
+    "redditusage": "E usage (Oct 2026)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Control and debuffs, with decent boss damage. Overall updated 2026-10-24 to A from the newest lists (Driffle S, AllClash A+).",
+   "trend": "rising",
+   "tierNote": "Control and debuffs, with decent boss damage. Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) A+, Pocket Gamer (Dec 4) S and Driffle (Oct) S).",
    "gameId": 179
   },
   {
@@ -547,15 +674,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: F-tier",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign B / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses S (Dec 4, 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Not worth investing in. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Celestial guide v1.197: F-tier, AllClash B).",
+   "tierNote": "Not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 132
   },
   {
@@ -583,18 +720,28 @@
    "modes": [],
    "tiers": {
     "overall": "A",
-    "pvp": "S+"
+    "pve": "S",
+    "pvp": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: S-tier",
     "rosenberry": "PvP S+ ('Dimensional team')",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "A usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S / CR S+ / TR C+)",
+    "redditusage": "A usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Celestial, S-tier in afk.guide's June 2026 guide and part of the PvP 'Dimensional team' comp. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Celestial guide v1.197: S-tier, AllClash A+).",
+   "tierNote": "Celestial, S-tier in afk.guide's June 2026 guide and part of the PvP 'Dimensional team' comp. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 202
   },
   {
@@ -623,10 +770,18 @@
    "tiers": {
     "overall": "S"
    },
-   "raw": {
-    "allclash": "S (live list, Oct 2026)"
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "S+",
+    "twisted-realm": "S"
    },
-   "consensus": "single-source",
+   "raw": {
+    "allclash": "S (Dec 3, 2026; Campaign S / Tower S+ / NC B / CR S+ / TR S)",
+    "pocketgamer": "General S, PvP SS (Dec 4, 2026)"
+   },
+   "consensus": "strong",
    "trend": null,
    "tierNote": "S tier on AFK Global.",
    "gameId": 196
@@ -657,14 +812,23 @@
     "dream/other"
    ],
    "tiers": {
-    "overall": "S+"
+    "overall": "S+",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "S+"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S / TR S+)",
     "driffle": "S+ (in its PvP team)",
     "pockettactics": "SS",
     "afkguide": "Celestial guide v1.197: S-tier",
-    "redditusage": "D usage (Oct 2026)"
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -700,14 +864,21 @@
    "tiers": {
     "overall": "S+"
    },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "A"
+   },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S+ / TR A+)",
     "driffle": "S+",
     "pockettactics": "SS"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Awakened DPS rated S+ by all four overall lists. Base Baden is a C (Pocket Gamer).",
+   "tierNote": "Awakened DPS. S+ on AllClash (Dec 3) and Driffle; Pocket Gamer's list leaves the Awakened form out. Base Baden is a C.",
    "gameId": 148
   },
   {
@@ -734,18 +905,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A",
-    "pvp": "S+"
+    "overall": "S",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "driffle": "S (mage / burst DPS)",
     "rosenberry": "PvP S+",
-    "allclash": "A+ (live list, Oct 2026); earlier: Awakened priority #2 (after Envydiel)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC B / CR S+ / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
-   "trend": null,
-   "tierNote": "Awakened burst mage and the second Awakened build priority after Envydiel. Overall updated 2026-10-24 to A from the newest lists (Driffle S, AllClash A+).",
+   "consensus": "mixed",
+   "trend": "rising",
+   "tierNote": "Awakened burst mage and the second Awakened build priority after Envydiel. Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) A+, Pocket Gamer (Dec 4) SS and Driffle (Oct) S).",
    "gameId": 153
   },
   {
@@ -772,15 +951,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S / CR S / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 139
   },
   {
@@ -807,15 +996,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC A / CR S+ / TR C+)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) S, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 201
   },
   {
@@ -842,15 +1040,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR A / TR B)",
     "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+.",
    "gameId": 248
   },
   {
@@ -877,15 +1083,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "A usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC S+ / CR S / TR B)",
+    "redditusage": "A usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 221
   },
   {
@@ -912,15 +1128,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower A+ / NC S+ / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP A, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) B.",
    "gameId": 130
   },
   {
@@ -947,15 +1173,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC A / CR A / TR B+)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General SS and S (listed twice) (Dec 4, 2026)"
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS and S (listed twice).",
    "gameId": 232
   },
   {
@@ -982,16 +1217,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S / TR C)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) S, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 181
   },
   {
@@ -1018,14 +1263,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "S+",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "S+"
    },
    "raw": {
     "pockettactics": "SS",
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S / NC S+ / CR A+ / TR S+)",
     "redditusage": "C usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
    "tierNote": "Awakened Wilder rated top tier by both overall lists that include her.",
    "gameId": 170
@@ -1056,14 +1309,21 @@
    "modes": [],
    "tiers": {
     "overall": "S",
-    "pve": "S+",
-    "boss": "S"
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026)",
-    "redditusage": "A usage (Oct 2026)"
+    "allclash": "S (Dec 3, 2026; Campaign S+ / Tower S+ / NC S / CR S / TR B)",
+    "redditusage": "A usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "strong",
    "trend": null,
    "tierNote": "Awakened hero released ~2026-01. Strong in Campaign and Towers. Not a top-3 Awakened build, but PvP-focused players pick her early.",
    "gameId": 238
@@ -1092,16 +1352,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower S+ / NC S+ / CR S / TR C)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General S, PvE SS, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 165
   },
   {
@@ -1128,16 +1398,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC A+ / CR S+ / TR C)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) S, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 173
   },
   {
@@ -1164,15 +1443,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S+ / Tower S+ / NC B / CR B / TR B)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General A (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) A.",
    "gameId": 228
   },
   {
@@ -1199,15 +1488,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "S"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
-    "pockettactics": "SS"
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S / NC S+ / CR S / TR S)",
+    "pockettactics": "SS",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Top healer and support. Base Solise is a D (Pocket Tactics).",
+   "trend": "falling",
+   "tierNote": "Top healer and support. Base Solise is a D (Pocket Tactics). Overall moved from S+ to S on 2026-12-05 (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) S).",
    "gameId": 143
   },
   {
@@ -1235,15 +1532,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: C-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower S / NC C / CR B / TR B)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Low-priority Awakened. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Celestial guide v1.197: C-tier, AllClash B+).",
+   "tierNote": "Low-priority Awakened. Rated 2026-12-05 from AllClash (Dec 3) B+.",
    "gameId": 124
   },
   {
@@ -1270,15 +1575,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "pvp": "B",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A+ / Tower S+ / NC A+ / CR B / TR C)",
+    "pocketgamer": "General S, PvE S, PvP B, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 134
   },
   {
@@ -1305,14 +1621,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "B"
    },
    "raw": {
-    "redditusage": "A usage (Oct 2026)"
+    "redditusage": "A usage (Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC S / CR S / TR B)"
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Rated 2026-11-07: A on Manuel Alcayaga's r/afkarena usage tier list (October 2026), the only list that rates her so far. AllClash's list now includes her too, but its grade could not be read.",
+   "tierNote": "Awakened Graveborn support from v1.205 (Oct 2026). AllClash (Dec 3) A+ (S in Campaign, Tower, Nightmare Corridor and Cursed Realm) but 'not too interesting or high priority' for most players; Manuel Alcayaga's October usage list also has her at A.",
    "gameId": 258
   },
   {
@@ -1339,12 +1665,21 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S"
+    "overall": "S",
+    "pvp": "A"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Graveborn guide: S-tier",
-    "allclash": "S (live list, Oct 2026)",
-    "redditusage": "E usage (Oct 2026)"
+    "allclash": "S (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S / TR C)",
+    "redditusage": "E usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1375,11 +1710,19 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "A",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "pocketgamer": "General C",
-    "allclash": "B (live list, Oct 2026)"
+    "pocketgamer": "General C, PvE C, PvP C, Bosses A (Dec 4, 2026)",
+    "allclash": "B (Dec 3, 2026; Campaign C / Tower B / NC A+ / CR B / TR B)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1412,13 +1755,20 @@
    "tiers": {
     "overall": "A"
    },
+   "modeTiers": {
+    "campaign": "A",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
+   },
    "raw": {
     "afkguide": "Draconis guide v1.191: S-tier ('top-tier buffer across all game modes')",
     "driffle": "A (support / utility)",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "A usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A+ / Tower DF S+ / NC A / CR A / TR B)",
+    "redditusage": "A usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Draconis buffer usable in every mode.",
    "gameId": 231
@@ -1448,15 +1798,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pvp": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "A",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign C / Tower B / NC A / CR B / TR C)",
+    "pocketgamer": "General B, PvE B, PvP C, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) B.",
    "gameId": 20
   },
   {
@@ -1482,11 +1841,22 @@
    "counteredBy": [],
    "investment": null,
    "modes": [],
-   "tiers": {},
-   "raw": {},
-   "consensus": null,
+   "tiers": {
+    "overall": "S",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
+   },
+   "raw": {
+    "allclash": "S (Dec 3, 2026; Campaign S+ / Tower DF S+ / NC S / CR S+ / TR B)"
+   },
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "New Draconis (Highborn Dragon) Warrior from the Nov 12, 2026 patch. Not rated by any list yet; counts as B in team building. Added by hand from the patch notes, then linked to the game data on Nov 21. Front line is inferred from 'Vanguard' and her class.",
+   "tierNote": "Draconis Strength Warrior from the Nov 12, 2026 patch. AllClash (Dec 3) S, the only list that rates her: 'very powerful but as Draconic hard to get', and it expects her to be meta soon. Front line is inferred from 'Vanguard' and her class.",
    "gameId": 260
   },
   {
@@ -1513,15 +1883,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "C",
+    "twisted-realm": "A"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower S+ / NC B / CR C / TR A)",
+    "pocketgamer": "General A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) A.",
    "gameId": 183
   },
   {
@@ -1548,16 +1927,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S / Tower S / NC C / CR B / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses D (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) B.",
    "gameId": 9
   },
   {
@@ -1584,15 +1973,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S / Tower S / NC C / CR A+ / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+.",
    "gameId": 146
   },
   {
@@ -1619,15 +2017,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: D-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B+ / Tower DF A+ / NC C+ / CR A+ / TR C)"
    },
-   "consensus": "mixed",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Draconis. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Draconis guide v1.191: D-tier, AllClash B+).",
+   "tierNote": "Draconis. Rated 2026-12-05 from AllClash (Dec 3) B+.",
    "gameId": 189
   },
   {
@@ -1654,15 +2059,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 66
   },
   {
@@ -1694,16 +2108,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+",
-    "pve": "S"
+    "overall": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
     "driffle": "S+",
     "afkguide": "Dimensional guide v1.190: A-tier (event-only)",
-    "pocketgamer": "PvE S",
-    "allclash": "S+ (live list, Oct 2026)"
+    "pocketgamer": "General S, PvE S (Dec 4, 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR S+ / TR B)"
    },
-   "consensus": "mixed",
+   "consensus": "strong",
    "trend": null,
    "tierNote": "Solo Leveling collab DPS, paired with Sung Jinwoo in Cursed Realm. afk.guide ranks her a tier below him.",
    "gameId": 225
@@ -1732,15 +2152,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign C / Tower S / NC S+ / CR B / TR C)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 158
   },
   {
@@ -1767,16 +2196,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+",
-    "pve": "S",
-    "boss": "S"
+    "overall": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "S+"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S+ / TR S+)",
     "driffle": "S+",
     "pockettactics": "SS (top-tier pick)",
     "afkguide": "Celestial guide v1.197: S-tier; Meta in most modes",
-    "redditusage": "B usage (Oct 2026)"
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -1807,15 +2242,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "SS",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A+ / Tower S / NC A / CR A / TR C)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses SS (Dec 4, 2026)"
    },
-   "consensus": "mixed",
+   "consensus": "strong",
    "trend": null,
-   "tierNote": "Top tier only in Pocket Tactics (April 2026). A low-reliability site also lists Daimon as an early-game S+. Overall updated 2026-10-24 to A from the newest lists (Pocket Tactics (Apr) SS, AllClash A).",
+   "tierNote": "Top tier only in Pocket Tactics (April 2026). A low-reliability site also lists Daimon as an early-game S+. Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 90
   },
   {
@@ -1844,14 +2288,21 @@
    "tiers": {
     "overall": "B"
    },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
+   },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)",
+    "allclash": "B (Dec 3, 2026; Campaign B / Tower S / NC C / CR B / TR B)",
     "redditusage": "F usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B.",
    "gameId": 109
   },
   {
@@ -1879,15 +2330,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "S usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower A / NC B+ / CR B+ / TR B)",
+    "redditusage": "S usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 242
   },
   {
@@ -1914,15 +2374,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign C / Tower S / NC C / CR B / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) A.",
    "gameId": 77
   },
   {
@@ -1949,16 +2419,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "A",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "Bosses SS",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses SS (Dec 4, 2026)",
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower A+ / NC A / CR A / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 156
   },
   {
@@ -1985,15 +2464,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S+",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "SS (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S+ / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) SS, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 48
   },
   {
@@ -2021,17 +2510,24 @@
    "modes": [],
    "tiers": {
     "overall": "S",
-    "pve": "S+"
+    "boss": "S+"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "S+"
    },
    "raw": {
-    "pocketgamer": "General SS, PvE SS (PvP SS appeared in one snippet only, so it is not counted)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)",
     "afkguide": "Celestial guide v1.197: B-tier",
-    "allclash": "S (live list, Oct 2026)",
+    "allclash": "S (Dec 3, 2026; Campaign B / Tower S / NC S+ / CR S+ / TR S+)",
     "redditusage": "C usage (Oct 2026)"
    },
-   "consensus": "mixed",
+   "consensus": "strong",
    "trend": null,
-   "tierNote": "INT supports that add haste and healing. Pocket Gamer still rates them highly, afk.guide treats them as a low-priority investment. Overall updated 2026-10-24 to S from the newest lists (Pocket Gamer General SS, PvE SS, afk.guide (Jun) Celestial guide v1.197: B-tier, AllClash S).",
+   "tierNote": "INT supports that add haste and healing. Pocket Gamer still rates them highly, afk.guide treats them as a low-priority investment. Rated 2026-12-05 from AllClash (Dec 3) S and Pocket Gamer (Dec 4) SS.",
    "gameId": 62
   },
   {
@@ -2059,14 +2555,21 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower DF S+ / NC S+ / CR A+ / TR B)",
     "afkguide": "Draconis guide v1.191: S-tier",
     "redditusage": "S usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
    "tierNote": "Draconis all-rounder that only pays off with deep investment (SI +30, E60).",
    "gameId": 234
@@ -2097,13 +2600,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+.",
    "gameId": 105
   },
   {
@@ -2130,14 +2640,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "C",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: A-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S+ / Tower C / NC S / CR S / TR C)",
+    "pocketgamer": "General SS, PvE S, PvP SS, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Re:Zero collab Dimensional hero.",
    "gameId": 159
@@ -2166,19 +2686,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+",
-    "pve": "S",
-    "pvp": "S+",
-    "boss": "S+"
+    "overall": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "S+"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR S+ / TR S+)",
     "driffle": "S+ (DPS / damage dealer)",
     "afkguide": "Hypogean guide v1.194: S-tier; 'strongest DPS hero in the entire game, great on literally all game modes'",
     "rosenberry": "PvP S+ (core of 'Dimensional team')",
-    "redditusage": "A usage (Oct 2026)"
+    "redditusage": "A usage (Oct 2026)",
+    "pocketgamer": "General A, PvE A, PvP S, Bosses C (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Awakened Hypogean DPS ('Venomous Desire', added v1.163, ~2025). Clears every mode without relying on the ultimate. Top Awakened build priority (AllClash).",
    "gameId": 214
@@ -2207,15 +2732,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower S+ / NC S / CR A+ / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A and B (listed twice), Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) A.",
    "gameId": 141
   },
   {
@@ -2242,16 +2776,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "B",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "S"
    },
    "raw": {
-    "pocketgamer": "PvP S, Bosses S ('Crimson Reaver')",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses S (Dec 4, 2026)",
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign C / Tower A+ / NC S / CR A+ / TR S)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "trend": "falling",
+   "tierNote": "Overall moved from A to B on 2026-12-05 (AllClash (Dec 3) A and Pocket Gamer (Dec 4) B).",
    "gameId": 4
   },
   {
@@ -2278,15 +2820,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Hypogean guide v1.194: B-tier",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S / CR S / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Hypogean. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Hypogean guide v1.194: B-tier, AllClash A+).",
+   "tierNote": "Hypogean. Rated 2026-12-05 from AllClash (Dec 3) A+.",
    "gameId": 178
   },
   {
@@ -2313,13 +2864,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: C-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign A / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Dimensional.",
    "gameId": 92
@@ -2348,15 +2908,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "A"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower S / NC C / CR A / TR A)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS.",
    "gameId": 56
   },
   {
@@ -2383,15 +2952,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP B, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 129
   },
   {
@@ -2418,15 +2996,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 37
   },
   {
@@ -2453,15 +3040,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 41
   },
   {
@@ -2487,11 +3084,23 @@
    "counteredBy": [],
    "investment": null,
    "modes": [],
-   "tiers": {},
-   "raw": {},
-   "consensus": null,
+   "tiers": {
+    "overall": "A"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "A",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
+   },
+   "raw": {
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower A+ / NC A / CR S / TR C)",
+    "pocketgamer": "General A (Dec 4, 2026)"
+   },
+   "consensus": "strong",
    "trend": null,
-   "tierNote": "New Celestial Warrior, announced about Nov 26, 2026; release date not confirmed. Not rated by any list yet; counts as B in team building.",
+   "tierNote": "Celestial Strength Warrior from patch 1.208 (store update Nov 30 to Dec 2, 2026). AllClash (Dec 3) A: 'honestly underwhelming', with low survivability and weak against crowd control; it wants SI +40 (+30 at least), 9 furniture and E30. Pocket Gamer (Dec 4) A.",
    "gameId": 261
   },
   {
@@ -2518,16 +3127,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: B-tier",
-    "allclash": "C+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Celestial. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Celestial guide v1.197: B-tier, AllClash C+).",
+   "tierNote": "Celestial. Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) S.",
    "gameId": 89
   },
   {
@@ -2554,15 +3172,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign A+ / Tower A+ / NC C / CR B / TR C)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 125
   },
   {
@@ -2589,15 +3217,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower S / NC S / CR S+ / TR C)",
     "redditusage": "C usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
    "tierNote": "Celestial.",
    "gameId": 177
@@ -2626,13 +3262,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: C-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign S / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Dimensional.",
    "gameId": 144
@@ -2661,15 +3306,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign C / Tower S / NC C / CR A / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 162
   },
   {
@@ -2698,13 +3353,21 @@
    "tiers": {
     "overall": "A"
    },
-   "raw": {
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "A usage (Oct 2026)"
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
-   "consensus": "single-source",
+   "raw": {
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower A / NC A / CR A / TR B)",
+    "redditusage": "A usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
+   },
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS.",
    "gameId": 229
   },
   {
@@ -2731,16 +3394,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower S+ / NC S / CR A+ / TR C)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 208
   },
   {
@@ -2767,15 +3439,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE S, PvP B, Bosses C (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 57
   },
   {
@@ -2802,15 +3483,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) B.",
    "gameId": 118
   },
   {
@@ -2836,11 +3527,22 @@
    "counteredBy": [],
    "investment": null,
    "modes": [],
-   "tiers": {},
-   "raw": {},
-   "consensus": null,
+   "tiers": {
+    "overall": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
+   },
+   "raw": {
+    "allclash": "A (Dec 3, 2026; Campaign A+ / Tower A / NC A / CR A / TR B+)"
+   },
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "New Graveborn Mage from the Oct 29, 2026 patch (v1.206). Not rated by any list yet; counts as B in team building. Added by hand from the patch notes, then linked to the game data on Nov 7.",
+   "tierNote": "Graveborn Mage from patch 1.206 (Oct 29, 2026). AllClash (Dec 3) A, the only list that rates him: 'interesting for summoners' when paired with a meta summoner hero.",
    "gameId": 259
   },
   {
@@ -2868,17 +3570,25 @@
    "modes": [],
    "tiers": {
     "overall": "S",
-    "boss": "S+"
+    "pve": "S+",
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "S"
    },
    "raw": {
-    "pocketgamer": "Bosses SS ('ideal tank for boss encounters')",
+    "pocketgamer": "General SS, PvE SS, PvP S, Bosses SS (Dec 4, 2026)",
     "afkguide": "Graveborn guide: A-tier",
-    "allclash": "S (live list, Oct 2026)",
+    "allclash": "S (Dec 3, 2026; Campaign S / Tower S+ / NC A / CR A+ / TR S)",
     "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "The standard tank for boss fights. Overall updated 2026-10-24 to S from the newest lists (afk.guide (Jun) Graveborn guide: A-tier, AllClash S).",
+   "tierNote": "The standard tank for boss fights. Rated 2026-12-05 from AllClash (Dec 3) S and Pocket Gamer (Dec 4) SS.",
    "gameId": 25
   },
   {
@@ -2905,13 +3615,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: C-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Draconis.",
    "gameId": 60
@@ -2940,13 +3659,20 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "nightmare-corridor": "B",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ ('Gwyneth (Dragonic)'; listed as 'Awakened Gwyneth' on AFK Global) (2026-08-20)"
+    "allclash": "B+ (Dec 3, 2026; Campaign C / Tower DF S+ / NC B / CR S+ / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
    "tierNote": "AllClash B+ (Aug 2026; AFK Global shows the same list and calls her 'Awakened Gwyneth'), Pocket Tactics A (Apr 2026).",
    "gameId": 186
@@ -2975,13 +3701,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier",
     "pockettactics": "S",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower DF S+ / NC S / CR S+ / TR C)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S, PvE SS, PvP S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3012,15 +3747,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: C-tier",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S / NC B / CR A / TR B)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Celestial. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Celestial guide v1.197: C-tier, AllClash A).",
+   "tierNote": "Celestial. Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS.",
    "gameId": 121
   },
   {
@@ -3049,14 +3794,22 @@
    "tiers": {
     "overall": "A"
    },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "A"
+   },
    "raw": {
     "afkguide": "Hypogean guide v1.194: B-tier",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower S / NC A / CR A / TR A)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Hypogean (v1.189, 2026-03-10). Mid-tier investment. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Hypogean guide v1.194: B-tier, AllClash A+).",
+   "tierNote": "Hypogean (v1.189, 2026-03-10). Mid-tier investment. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) A.",
    "gameId": 241
   },
   {
@@ -3083,15 +3836,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign B / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses D (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) A.",
    "gameId": 50
   },
   {
@@ -3118,16 +3881,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier ('buy from store; do not spend temple cards')",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower DF S+ / NC C / CR A+ / TR C)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Available from the store. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Draconis guide v1.191: A-tier, AllClash B+).",
+   "tierNote": "Available from the store. Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 185
   },
   {
@@ -3154,15 +3926,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign B / Tower S / NC S / CR A+ / TR B)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 115
   },
   {
@@ -3191,10 +3972,17 @@
    "tiers": {
     "overall": "S+"
    },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "S"
+   },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR S+ / TR S)",
     "driffle": "S+",
-    "pocketgamer": "General SS",
+    "pocketgamer": "General SS (Dec 4, 2026)",
     "afkguide": "Hypogean guide v1.194: S-tier; afk.guide Guild Trials team guide is built around Hybris",
     "redditusage": "S usage (Oct 2026)"
    },
@@ -3227,15 +4015,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "B+ (live list, Oct 2026)",
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower A / NC B+ / CR B / TR B)",
     "redditusage": "F usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+.",
    "gameId": 239
   },
   {
@@ -3262,15 +4058,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Graveborn guide: F-tier",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower B / NC C / CR C / TR C)",
+    "pocketgamer": "General C, PvE B, PvP C, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Not worth investing in. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Graveborn guide: F-tier, AllClash C).",
+   "tierNote": "Not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) C.",
    "gameId": 33
   },
   {
@@ -3297,14 +4102,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "S+",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "S"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S / TR S)",
     "driffle": "S+ (in its PvP team)",
     "pockettactics": "SS (top-tier pick)",
     "afkguide": "Graveborn guide: S-tier",
-    "redditusage": "F usage (Oct 2026)"
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3335,15 +4150,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign B / Tower S / NC C / CR B / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 71
   },
   {
@@ -3370,15 +4195,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: F-tier",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign B / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Not worth investing in. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: F-tier, AllClash C).",
+   "tierNote": "Not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) A.",
    "gameId": 101
   },
   {
@@ -3407,15 +4241,25 @@
     "cursed-realm"
    ],
    "tiers": {
-    "overall": "S+"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "S+"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "S+ (Dec 3, 2026; Campaign A+ / Tower S / NC S+ / CR S / TR S+)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General A, PvE S, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "single-source",
-   "trend": null,
-   "tierNote": "Buffer who is strong in boss content and has some PvP use. Driffle's placement was unclear ('close behind' its S+ group), so it is not counted.",
+   "consensus": "mixed",
+   "trend": "falling",
+   "tierNote": "Buffer who is strong in boss content and has some PvP use. Driffle's placement was unclear ('close behind' its S+ group), so it is not counted. Overall moved from S+ to A on 2026-12-05 (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) A).",
    "gameId": 171
   },
   {
@@ -3444,9 +4288,17 @@
    "tiers": {
     "overall": "B"
    },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "C",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
+   },
    "raw": {
     "afkguide": "Dimensional guide v1.190: B-tier ('best Lab Store Dimensional, but not meta')",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower C / NC A+ / CR A+ / TR C)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3477,11 +4329,19 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "General SS",
-    "allclash": "A (live list, Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)",
+    "allclash": "A (Dec 3, 2026; Campaign S+ / Tower S+ / NC A / CR A / TR C)",
     "driffle": "A (mage / control)",
     "redditusage": "C usage (Oct 2026)"
    },
@@ -3516,11 +4376,17 @@
    "tiers": {
     "overall": "A"
    },
+   "modeTiers": {
+    "campaign": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
+   },
    "raw": {
-    "allclash": "A (live list, Oct 2026)",
+    "allclash": "A (Dec 3, 2026; Campaign S+ / Tower DF A / NC A / CR A+ / TR C+)",
     "driffle": "A (DPS / utility)",
     "afkguide": "Draconis guide v1.191: A-tier",
-    "pocketgamer": "S (category unclear in snippet)",
+    "pocketgamer": "General S, PvE S, PvP A (Dec 4, 2026)",
     "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "strong",
@@ -3564,14 +4430,23 @@
    },
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
-    "redditusage": "A usage (Oct 2026)"
+    "redditusage": "A usage (Oct 2026)",
+    "allclash": "S (Dec 3, 2026; Campaign S / Tower S / NC S+ / CR S+ / TR B+)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
-   "consensus": "single-source",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: r/afkarena usage list A.",
+   "consensus": "strong",
+   "trend": "rising",
+   "tierNote": "Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) S and Pocket Gamer (Dec 4) S).",
    "gameId": 256
   },
   {
@@ -3600,13 +4475,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+.",
    "gameId": 138
   },
   {
@@ -3633,13 +4515,21 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Hypogean guide v1.194: B-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower S / NC B / CR A+ / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
    "tierNote": "Hypogean.",
    "gameId": 184
@@ -3668,15 +4558,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower B / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) B.",
    "gameId": 14
   },
   {
@@ -3703,14 +4602,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP B, Bosses C (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) A.",
    "gameId": 58
   },
   {
@@ -3739,13 +4648,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) B.",
    "gameId": 26
   },
   {
@@ -3772,15 +4689,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S / Tower S / NC C / CR A+ / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 76
   },
   {
@@ -3811,11 +4738,24 @@
    "counteredBy": [],
    "investment": null,
    "modes": [],
-   "tiers": {},
-   "raw": {},
-   "consensus": null,
+   "tiers": {
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "B",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
+   },
+   "raw": {
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower B+ / NC B / CR B / TR B)",
+    "pocketgamer": "General S (Dec 4, 2026)"
+   },
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": null,
+   "tierNote": "Kaiju No. 8 collab hero. AllClash (Dec 3) B+: 'not anywhere where she should be in terms of DPS or utility'. Pocket Gamer (Dec 4) S; the median of the two is B.",
    "gameId": 257
   },
   {
@@ -3842,13 +4782,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC A / CR S+ / TR C+)",
     "afkguide": "Hypogean guide v1.194: S-tier; highest Hypogean ascension priority",
     "mobigg": "S+? (tentative)",
-    "redditusage": "B usage (Oct 2026)"
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -3880,14 +4829,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: B-tier",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B+ / Tower DF S+ / NC C+ / CR A / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Draconis.",
    "gameId": 203
@@ -3916,15 +4874,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower S+ / NC A / CR A / TR C)",
+    "pocketgamer": "General S and A (listed twice), PvE S and A (listed twice), PvP S and A (listed twice), Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S and A (listed twice).",
    "gameId": 103
   },
   {
@@ -3955,15 +4922,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S"
+    "overall": "S",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026); earlier: build guide: Campaign S+, Dragonforge S+, NC S, CR S+",
+    "allclash": "S (Dec 3, 2026; Campaign S+ / Tower DF S+ / NC S / CR S+ / TR B)",
     "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash S.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) S.",
    "gameId": 250
   },
   {
@@ -3990,13 +4964,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Graveborn guide: A-tier",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign B / Tower S / NC A / CR S / TR C)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Graveborn.",
    "gameId": 174
@@ -4040,18 +5023,24 @@
    },
    "modes": [],
    "tiers": {
-    "overall": "B",
-    "boss": "S"
+    "overall": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "pocketgamer": "Bosses S",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)",
     "afkguide": "Dimensional guide v1.190: S-tier",
-    "allclash": "B (live list, Oct 2026)",
+    "allclash": "B (Dec 3, 2026; Campaign B+ / Tower B / NC C+ / CR B / TR B)",
     "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Dimensional collab hero (Delicious in Dungeon). Good in boss content. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Dimensional guide v1.190: S-tier, AllClash B).",
+   "tierNote": "Dimensional collab hero (Delicious in Dungeon). Good in boss content. Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 218
   },
   {
@@ -4078,18 +5067,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: S-tier; 'one of the strongest supports in the game'",
     "pockettactics": "S",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower DF S+ / NC S / CR S / TR B)",
     "redditusage": "S usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Draconis support, one of the strongest in the game. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Draconis guide v1.191: S-tier, Pocket Tactics (Apr) S, AllClash A+).",
+   "tierNote": "Draconis support, one of the strongest in the game. Rated 2026-12-05 from AllClash (Dec 3) A+.",
    "gameId": 199
   },
   {
@@ -4117,18 +5113,26 @@
    "modes": [],
    "tiers": {
     "overall": "A",
+    "pve": "S+",
     "pvp": "S+",
-    "boss": "S+"
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "PvP SS, Bosses SS",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)",
     "afkguide": "Hypogean guide v1.194: S-tier",
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S / TR C)",
     "redditusage": "B usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Hypogean 'Abyssal Rocker'. Top tier in both PvP and boss content. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Hypogean guide v1.194: S-tier, AllClash A+).",
+   "tierNote": "Hypogean 'Abyssal Rocker'. Top tier in both PvP and boss content. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 175
   },
   {
@@ -4157,13 +5161,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C.",
    "gameId": 111
   },
   {
@@ -4191,15 +5202,23 @@
    "modes": [],
    "tiers": {
     "overall": "B",
-    "pve": "S+"
+    "pve": "S+",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "PvE SS",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)",
     "afkguide": "Dimensional guide v1.190: B-tier ('no longer meta')",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S+ / Tower C / NC C / CR A+ / TR C)"
    },
-   "consensus": "strong",
-   "trend": "falling",
+   "consensus": "mixed",
+   "trend": null,
    "tierNote": "Challenger Store Dimensional that afk.guide says is no longer meta.",
    "gameId": 119
   },
@@ -4227,14 +5246,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "A",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S / Tower A / NC B+ / CR B / TR C)"
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+.",
    "gameId": 233
   },
   {
@@ -4261,12 +5288,20 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S"
+    "overall": "S",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: S-tier",
-    "allclash": "S (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "S (Dec 3, 2026; Campaign S+ / Tower DF S+ / NC S+ / CR S+ / TR B)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4297,17 +5332,21 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+",
-    "pve": "S",
-    "pvp": "S+",
-    "boss": "S+"
+    "overall": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "S+"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR S+ / TR S+)",
     "driffle": "S+ (also in its PvP team)",
     "pockettactics": "SS",
     "afkguide": "Celestial guide v1.197: S-tier; Meta in Nightmare Corridor, Temporal Rift, Campaign/King's Tower",
-    "pocketgamer": "Bosses SS",
+    "pocketgamer": "General SS, PvE S, PvP SS, Bosses SS (Dec 4, 2026)",
     "rosenberry": "PvP S+",
     "redditusage": "E usage (Oct 2026)"
    },
@@ -4340,16 +5379,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC S+ / CR A / TR B)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General A, PvE A, PvP S, Bosses SS (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) A.",
    "gameId": 65
   },
   {
@@ -4377,15 +5425,22 @@
    "modes": [],
    "tiers": {
     "overall": "A",
-    "boss": "S+"
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "S"
    },
    "raw": {
-    "pocketgamer": "Bosses SS",
+    "pocketgamer": "General SS and S (listed twice), PvE A, PvP S, Bosses SS (Dec 4, 2026)",
     "afkguide": "Hypogean guide v1.194: A-tier",
     "driffle": "listed in its PvP team (no grade)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A / Tower A+ / NC S / CR A / TR S)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
    "tierNote": "Hypogean boss damage. Also appears in Driffle's PvP team.",
    "gameId": 168
@@ -4420,15 +5475,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 44
   },
   {
@@ -4455,15 +5519,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S+ / Tower S+ / NC B / CR B / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 93
   },
   {
@@ -4490,17 +5564,27 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "S",
     "mobigg": "S+? (tentative)",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S / Tower S / NC A+ / CR C / TR C)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Base Lyca. The Awakened form is rated higher. Overall updated 2026-10-24 to B from the newest lists (Pocket Tactics (Apr) S, AllClash B+).",
+   "tierNote": "Base Lyca. The Awakened form is rated higher. Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 16
   },
   {
@@ -4529,10 +5613,17 @@
    "tiers": {
     "overall": "A"
    },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "C",
+    "twisted-realm": "A"
+   },
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier ('great across all game modes, works even at Elite')",
     "driffle": "A (support / buffs)",
-    "allclash": "A (live list, Oct 2026)",
+    "allclash": "A (Dec 3, 2026; Campaign A+ / Tower S / NC S / CR C / TR A+)",
     "redditusage": "B usage (Oct 2026)"
    },
    "consensus": "strong",
@@ -4564,12 +5655,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Hypogean guide v1.194: A-tier",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S / NC B / CR S / TR C)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S, PvE SS, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -4600,15 +5701,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: D-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower S / NC A / CR A / TR C)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Celestial. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Celestial guide v1.197: D-tier, AllClash B+).",
+   "tierNote": "Celestial. Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 180
   },
   {
@@ -4640,18 +5751,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B",
-    "boss": "S"
+    "overall": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "pocketgamer": "Bosses S",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)",
     "afkguide": "Dimensional guide v1.190: S-tier",
-    "allclash": "B (live list, Oct 2026)",
+    "allclash": "B (Dec 3, 2026; Campaign B+ / Tower B / NC C+ / CR B / TR B)",
     "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Dimensional collab hero (Delicious in Dungeon). Good in boss content. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Dimensional guide v1.190: S-tier, AllClash B).",
+   "tierNote": "Dimensional collab hero (Delicious in Dungeon). Good in boss content. Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 217
   },
   {
@@ -4688,10 +5805,19 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S"
+    "overall": "S",
+    "pve": "S+",
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026)",
+    "allclash": "S (Dec 3, 2026; Campaign S+ / Tower S+ / NC S / CR A+ / TR B+)",
     "redditusage": "C usage (Oct 2026)"
    },
    "consensus": "single-source",
@@ -4724,17 +5850,24 @@
    "modes": [],
    "tiers": {
     "overall": "A",
-    "pve": "S",
-    "boss": "D"
+    "pve": "S+",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "General SS, PvE SS (PvP SS appeared in one snippet only, so it is not counted)",
+    "pocketgamer": "General SS, PvE SS, PvP S, Bosses SS (Dec 4, 2026)",
     "afkguide": "Hypogean guide v1.194: B-tier; Meta in Campaign/King's Tower & Faction Tower, Useless in CR/NC/Treasure Scramble",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S+ / Tower S+ / NC B / CR B / TR C)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Campaign and Tower specialist that works at low ascension. No use in end-game boss modes. Overall updated 2026-10-24 to A from the newest lists (Pocket Gamer General SS, PvE SS, afk.guide (Jun) Hypogean guide v1.194: B-tier, AllClash A).",
+   "tierNote": "Campaign and Tower specialist that works at low ascension. No use in end-game boss modes. Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS.",
    "gameId": 59
   },
   {
@@ -4761,16 +5894,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "nightmare-corridor": "B",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign C / Tower DW S+ / NC B / CR S / TR C)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Got adjustments in v1.191 (2026-04, mostly bug fixes). Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Draconis guide v1.191: A-tier, AllClash B+).",
+   "tierNote": "Got adjustments in v1.191 (2026-04, mostly bug fixes). Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 197
   },
   {
@@ -4799,13 +5940,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
+   },
    "raw": {
     "afkguide": "Dimensional guide v1.190: D-tier",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR B / TR C)",
+    "pocketgamer": "General A and B (listed twice), PvE A and B (listed twice), PvP A and B (listed twice), Bosses A and B (listed twice) (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Dimensional. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: D-tier, AllClash C).",
+   "tierNote": "Dimensional. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) A and B (listed twice).",
    "gameId": 128
   },
   {
@@ -4833,15 +5982,23 @@
    "modes": [],
    "tiers": {
     "overall": "B",
-    "pve": "S+"
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "PvE SS (healer)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses S (Dec 4, 2026)",
     "afkguide": "Dimensional guide v1.190: B-tier ('no longer meta')",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower C / NC C / CR B / TR C)"
    },
-   "consensus": "strong",
-   "trend": "falling",
+   "consensus": "mixed",
+   "trend": null,
    "tierNote": "Challenger Store healer that afk.guide says is no longer meta.",
    "gameId": 112
   },
@@ -4871,13 +6028,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) S.",
    "gameId": 85
   },
   {
@@ -4905,17 +6070,24 @@
    "modes": [],
    "tiers": {
     "overall": "B",
-    "boss": "S"
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "Bosses S",
+    "pocketgamer": "PvE S, PvP S, Bosses S (Dec 4, 2026)",
     "afkguide": "Graveborn guide: A-tier",
-    "allclash": "B+ (live list, Oct 2026)",
+    "allclash": "B+ (Dec 3, 2026; Campaign S / Tower S+ / NC B / CR B / TR C)",
     "redditusage": "E usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Graveborn, good in boss content. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Graveborn guide: A-tier, AllClash B+).",
+   "tierNote": "Graveborn, good in boss content. Rated 2026-12-05 from AllClash (Dec 3) B+.",
    "gameId": 213
   },
   {
@@ -4945,17 +6117,25 @@
    "modes": [],
    "tiers": {
     "overall": "A",
-    "boss": "A"
+    "pve": "S",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "A (live list, Oct 2026)",
-    "pocketgamer": "General SS (not in PvE/PvP SS)",
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S / NC B+ / CR B+ / TR B)",
+    "pocketgamer": "General SS (Dec 4, 2026)",
     "afkguide": "Celestial guide v1.197: S-tier; 'strongest Celestial for PvP'; Good in CR/NC, Meta in Treasure Scramble",
     "redditusage": "A usage (Oct 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Celestial INT tank (v1.193, ~2026-05). afk.guide calls him the strongest PvP Celestial. AllClash says he underperforms outside Tower Showdown. Overall updated 2026-10-24 to A from the newest lists (AllClash A, Pocket Gamer General SS, afk.guide (Jun) Celestial guide v1.197: S-tier).",
+   "tierNote": "Celestial INT tank (v1.193, ~2026-05). afk.guide calls him the strongest PvP Celestial. AllClash says he underperforms outside Tower Showdown. Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS.",
    "gameId": 245
   },
   {
@@ -4982,17 +6162,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "driffle": "S (control / team support)",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A / Tower S+ / NC S / CR S / TR C)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Control / team support. Overall updated 2026-10-24 to A from the newest lists (Driffle S, AllClash A+).",
+   "tierNote": "Control / team support. Rated 2026-12-05 from AllClash (Dec 3) A+, Pocket Gamer (Dec 4) A and Driffle (Oct) S.",
    "gameId": 200
   },
   {
@@ -5019,15 +6208,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S+ / NC B / CR A / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A.",
    "gameId": 120
   },
   {
@@ -5054,15 +6252,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: F-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower B / NC C / CR B / TR B)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Not worth investing in. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Celestial guide v1.197: F-tier, AllClash C+).",
+   "tierNote": "Not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C+.",
    "gameId": 108
   },
   {
@@ -5089,15 +6295,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign B / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE A, PvP B, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) B.",
    "gameId": 116
   },
   {
@@ -5124,15 +6340,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "A"
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower S / NC S / CR S / TR A)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses SS (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) S, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 99
   },
   {
@@ -5159,15 +6385,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: C-tier ('no longer meta')",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower C / NC C / CR A / TR C)",
+    "pocketgamer": "General SS, PvE SS, PvP S, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
-   "trend": "falling",
-   "tierNote": "Challenger Store hero that is no longer meta. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Dimensional guide v1.190: C-tier, AllClash B).",
+   "consensus": "mixed",
+   "trend": null,
+   "tierNote": "Challenger Store hero that is no longer meta. Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) SS.",
    "gameId": 152
   },
   {
@@ -5196,14 +6432,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "afkguide": "Dimensional guide v1.190: F-tier",
-    "pocketgamer": "called 'top tier in PvP' as an assassin in commentary (no grade)",
-    "allclash": "C (live list, Oct 2026)"
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses A (Dec 4, 2026)",
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Sources disagree: afk.guide says do not invest, Pocket Gamer's commentary praises Nakoruru as a PvP assassin. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: F-tier, AllClash C).",
+   "tierNote": "Sources disagree: afk.guide says do not invest, Pocket Gamer's commentary praises Nakoruru as a PvP assassin. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) S.",
    "gameId": 75
   },
   {
@@ -5230,15 +6473,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 39
   },
   {
@@ -5266,15 +6519,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S / CR S+ / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) S, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) A.",
    "gameId": 167
   },
   {
@@ -5301,15 +6563,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP S, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) A.",
    "gameId": 5
   },
   {
@@ -5338,13 +6610,20 @@
    "tiers": {
     "overall": "A"
    },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "A"
+   },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower S / NC S / CR A / TR A)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+.",
    "gameId": 147
   },
   {
@@ -5371,15 +6650,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign C / Tower S / NC C / CR B / TR C)",
+    "pocketgamer": "General A, PvE S, PvP S, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) A.",
    "gameId": 36
   },
   {
@@ -5406,15 +6695,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: B-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B+ / Tower DF C / NC C / CR A / TR C)",
+    "pocketgamer": "General B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Draconis. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Draconis guide v1.191: B-tier, AllClash C+).",
+   "tierNote": "Draconis. Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) B.",
    "gameId": 187
   },
   {
@@ -5441,15 +6738,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "pvp": "B",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "C",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S+ / NC C / CR S / TR C)",
+    "pocketgamer": "General A, PvE A, PvP B, Bosses C (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) A.",
    "gameId": 67
   },
   {
@@ -5476,15 +6784,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "B",
+    "cursed-realm": "S",
+    "twisted-realm": "A"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign B+ / Tower DF S+ / NC B+ / CR S / TR A+)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 240
   },
   {
@@ -5511,15 +6827,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP B, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 133
   },
   {
@@ -5546,15 +6871,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "A",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower A+ / NC S+ / CR B / TR C)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 155
   },
   {
@@ -5580,11 +6914,22 @@
    "counteredBy": [],
    "investment": null,
    "modes": [],
-   "tiers": {},
-   "raw": {},
-   "consensus": null,
+   "tiers": {
+    "overall": "B"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "B",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
+   },
+   "raw": {
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower B+ / NC B / CR B / TR B)"
+   },
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": null,
+   "tierNote": "AllClash (Dec 3) B+, the only list that rates him: 'appears so much stronger than he really is, especially in PvP'.",
    "gameId": 255
   },
   {
@@ -5611,16 +6956,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "A",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: A-tier",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower A+ / NC S / CR A / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Got adjustments in v1.191 (2026-04, mostly bug fixes). Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Celestial guide v1.197: A-tier, AllClash B+).",
+   "tierNote": "Got adjustments in v1.191 (2026-04, mostly bug fixes). Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 69
   },
   {
@@ -5647,15 +7001,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "D",
+    "pve": "C",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General D, PvE C, PvP D, Bosses C (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "trend": "falling",
+   "tierNote": "Overall moved from C to D on 2026-12-05 (AllClash (Dec 3) C and Pocket Gamer (Dec 4) D).",
    "gameId": 72
   },
   {
@@ -5685,16 +7049,20 @@
     "towers"
    ],
    "tiers": {
-    "overall": "S+",
-    "pve": "S",
-    "pvp": "S+",
-    "boss": "S+"
+    "overall": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "S+"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S+ / TR S+)",
     "driffle": "S+",
     "pockettactics": "SS",
-    "pocketgamer": "General SS, PvE SS, PvP SS",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses S (Dec 4, 2026)",
     "rosenberry": "PvP S+",
     "mobigg": "S+? (tentative)",
     "redditusage": "C usage (Oct 2026)"
@@ -5730,13 +7098,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+.",
    "gameId": 107
   },
   {
@@ -5763,12 +7138,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP S, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "strong",
    "trend": null,
    "tierNote": "Base Pippa. The Awakened form is S.",
    "gameId": 94
@@ -5797,15 +7182,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: D-tier",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign B / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP S, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Dimensional. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: D-tier, AllClash C).",
+   "tierNote": "Dimensional. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) A.",
    "gameId": 95
   },
   {
@@ -5834,12 +7228,19 @@
    "tiers": {
     "overall": "A"
    },
-   "raw": {
-    "allclash": "A (live list, Oct 2026)",
-    "driffle": "A (control / support)",
-    "afkguide": "Draconis guide v1.191: D-tier"
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
-   "consensus": "mixed",
+   "raw": {
+    "allclash": "A (Dec 3, 2026; Campaign B+ / Tower DF S / NC S+ / CR A / TR C+)",
+    "driffle": "A (control / support)",
+    "afkguide": "Draconis guide v1.191: D-tier",
+    "pocketgamer": "General S and A (listed twice) (Dec 4, 2026)"
+   },
+   "consensus": "strong",
    "trend": null,
    "tierNote": "Draconis control/support hero. The two newer lists have Pulina at A. afk.guide's April guide had Pulina at D.",
    "gameId": 188
@@ -5868,12 +7269,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: B-tier",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S+ / Tower C / NC C / CR S / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses C (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -5904,16 +7315,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "B",
+    "pve": "S",
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC S / CR A / TR B)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "trend": "falling",
+   "tierNote": "Overall moved from A to B on 2026-12-05 (AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) B).",
    "gameId": 34
   },
   {
@@ -5940,16 +7361,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "PvP S",
+    "pocketgamer": "General S, PvE S, PvP S (Dec 4, 2026)",
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign A+ / Tower S / NC C / CR A+ / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 106
   },
   {
@@ -5976,17 +7406,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Graveborn guide: S-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower S / NC A / CR S+ / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Top Graveborn investment. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Graveborn guide: S-tier, AllClash A).",
+   "tierNote": "Top Graveborn investment. Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 204
   },
   {
@@ -6013,15 +7452,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A / Tower S+ / NC S / CR S / TR B)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 198
   },
   {
@@ -6047,17 +7496,27 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "C",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "A"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: S-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower C / NC S+ / CR S / TR A+)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Re:Zero collab Dimensional hero. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Dimensional guide v1.190: S-tier, AllClash A+).",
+   "tierNote": "Re:Zero collab Dimensional hero. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 160
   },
   {
@@ -6084,15 +7543,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower B / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+.",
    "gameId": 104
   },
   {
@@ -6121,13 +7588,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General C, PvE C, PvP A, Bosses C (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) C.",
    "gameId": 68
   },
   {
@@ -6154,13 +7629,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "driffle": "S (DPS / control / support)",
     "afkguide": "Dimensional guide v1.190: A-tier",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower - / NC S / CR S / TR C)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6193,13 +7677,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
+   },
    "raw": {
     "afkguide": "Dimensional guide v1.190: B-tier ('best Lab Store Dimensional, but not meta')",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR B / TR C)",
+    "pocketgamer": "General A, PvE S, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Lab Store hero. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: B-tier, AllClash C).",
+   "tierNote": "Lab Store hero. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) A.",
    "gameId": 172
   },
   {
@@ -6226,11 +7718,20 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "S+",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S",
+    "twisted-realm": "S"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
-    "driffle": "S+"
+    "allclash": "S+ (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR S / TR S)",
+    "driffle": "S+",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses SS (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6267,16 +7768,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "C",
+    "twisted-realm": "A"
    },
    "raw": {
     "pockettactics": "SS",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S / NC A / CR C / TR A)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Top tier only in Pocket Tactics (April 2026). Mostly valued for early-game and campaign. Overall updated 2026-10-24 to A from the newest lists (Pocket Tactics (Apr) SS, AllClash A).",
+   "tierNote": "Top tier only in Pocket Tactics (April 2026). Mostly valued for early-game and campaign. Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS.",
    "gameId": 52
   },
   {
@@ -6303,15 +7813,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign A / Tower A / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S.",
    "gameId": 51
   },
   {
@@ -6338,17 +7858,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "S",
     "afkguide": "Dimensional guide v1.190: S-tier (event-only)",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign A+ / Tower S / NC B+ / CR B / TR C+)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "One Punch Man collab hero. Got bug-fix adjustments in v1.191 (2026-04). Overall updated 2026-10-24 to B from the newest lists (Pocket Tactics (Apr) S, afk.guide (Jun) Dimensional guide v1.190: S-tier, AllClash B+).",
+   "tierNote": "One Punch Man collab hero. Got bug-fix adjustments in v1.191 (2026-04). Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 236
   },
   {
@@ -6375,15 +7904,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE S, PvP S, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 149
   },
   {
@@ -6410,15 +7948,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower B / NC C / CR C / TR C)",
+    "pocketgamer": "General S and B (listed twice), PvE B, PvP C, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) S and B (listed twice).",
    "gameId": 54
   },
   {
@@ -6445,16 +7992,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
-    "pocketgamer": "Bosses SS ('continuous damage, self-sufficient')",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses SS (Dec 4, 2026)",
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign C / Tower S / NC S / CR A+ / TR B)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 74
   },
   {
@@ -6482,14 +8037,21 @@
    "modes": [],
    "tiers": {
     "overall": "S",
-    "boss": "S+"
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "A"
    },
    "raw": {
     "pockettactics": "SS (top-tier pick)",
-    "pocketgamer": "Bosses SS",
-    "allclash": "S (live list, Oct 2026); earlier: named a strong pick (no grade in snippet)"
+    "pocketgamer": "General SS and S (listed twice), PvE SS and S (listed twice), PvP SS and S (listed twice), Bosses SS and S (listed twice) (Dec 4, 2026)",
+    "allclash": "S (Dec 3, 2026; Campaign S / Tower S+ / NC S+ / CR A+ / TR A+)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
    "tierNote": "Strong boss damage dealer.",
    "gameId": 127
@@ -6518,15 +8080,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "D",
+    "pve": "C",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General D, PvE C, PvP D, Bosses D (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "trend": "falling",
+   "tierNote": "Overall moved from C to D on 2026-12-05 (AllClash (Dec 3) C and Pocket Gamer (Dec 4) D).",
    "gameId": 46
   },
   {
@@ -6553,15 +8125,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC B / CR S+ / TR B)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S and A (listed twice) (Dec 4, 2026)"
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S and A (listed twice).",
    "gameId": 230
   },
   {
@@ -6588,12 +8170,21 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "D",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Hypogean guide v1.194: A-tier",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign D / Tower S+ / NC S+ / CR A+ / TR B)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
@@ -6624,14 +8215,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign B+ / Tower DF A+ / NC B / CR B / TR C)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) SS.",
    "gameId": 243
   },
   {
@@ -6658,15 +8257,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower DF S / NC S+ / CR B+ / TR C+)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 246
   },
   {
@@ -6694,18 +8302,25 @@
    "modes": [],
    "tiers": {
     "overall": "B",
-    "pve": "S",
-    "boss": "S"
+    "pve": "A",
+    "boss": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "A"
    },
    "raw": {
-    "pocketgamer": "PvE S, Bosses S",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)",
     "afkguide": "Dimensional guide v1.190: A-tier",
-    "allclash": "B+ (live list, Oct 2026)",
+    "allclash": "B+ (Dec 3, 2026; Campaign A / Tower A / NC C / CR A / TR A)",
     "redditusage": "D usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Overlord collab Dimensional hero. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Dimensional guide v1.190: A-tier, AllClash B+).",
+   "tierNote": "Overlord collab Dimensional hero. Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 210
   },
   {
@@ -6736,14 +8351,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "afkguide": "Graveborn guide: F-tier",
-    "pocketgamer": "named a strong self-sufficient boss pick for life-leech in commentary (no grade)",
-    "allclash": "C (live list, Oct 2026)"
+    "pocketgamer": "General SS and A (listed twice), PvE SS and A (listed twice), PvP SS and B (listed twice), Bosses SS (Dec 4, 2026)",
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Base Shemira. Awakened Shemira is a separate, much stronger hero but has no letter grade. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Graveborn guide: F-tier, AllClash C).",
+   "tierNote": "Base Shemira. Awakened Shemira is a separate, much stronger hero but has no letter grade. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) SS and A (listed twice).",
    "gameId": 27
   },
   {
@@ -6770,16 +8392,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: S-tier",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "C usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower - / NC S / CR S / TR C)",
+    "redditusage": "C usage (Oct 2026)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "TenSura collab Dimensional hero. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Dimensional guide v1.190: S-tier, AllClash A+).",
+   "tierNote": "TenSura collab Dimensional hero. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 194
   },
   {
@@ -6806,15 +8437,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC A+ / CR A+ / TR B)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 63
   },
   {
@@ -6847,17 +8487,23 @@
     "overall": "A",
     "pve": "S+",
     "pvp": "S+",
-    "boss": "S+"
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "PvE SS, PvP SS, Bosses SS",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)",
     "afkguide": "Draconis guide v1.191: S-tier",
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower DF S+ / NC S / CR S / TR C)",
     "redditusage": "B usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "'Unyielding Wing'. Pocket Gamer puts Sion at SS in all three of its mode rankings. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Draconis guide v1.191: S-tier, AllClash A+).",
+   "tierNote": "'Unyielding Wing'. Pocket Gamer puts Sion at SS in all three of its mode rankings. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 211
   },
   {
@@ -6884,15 +8530,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "A",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower S / NC S / CR B / TR C)",
+    "pocketgamer": "General S, PvE A, PvP SS, Bosses D (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 38
   },
   {
@@ -6919,15 +8575,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S+ / Tower S / NC C / CR B / TR B)",
+    "pocketgamer": "PvE S, PvP S, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+.",
    "gameId": 83
   },
   {
@@ -6954,16 +8619,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: S-tier",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower DF S+ / NC S / CR S / TR B)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Top Draconis investment. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Draconis guide v1.191: S-tier, AllClash A+).",
+   "tierNote": "Top Draconis investment. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS.",
    "gameId": 207
   },
   {
@@ -6990,15 +8664,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "D",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower B / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE A, PvP B, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Base Solise. The Awakened form is S+. Overall updated 2026-10-24 to C from the newest lists (Pocket Tactics (Apr) D, AllClash C).",
+   "tierNote": "Base Solise. The Awakened form is S+. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) B.",
    "gameId": 80
   },
   {
@@ -7027,13 +8710,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower S / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+.",
    "gameId": 136
   },
   {
@@ -7067,15 +8757,20 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+",
-    "pve": "S",
-    "boss": "S+"
+    "overall": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR S+ / TR B)",
     "driffle": "S+",
     "afkguide": "Dimensional guide v1.190: S-tier (event-only)",
-    "pocketgamer": "PvE S",
+    "pocketgamer": "General S, PvE S, PvP A (Dec 4, 2026)",
     "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
@@ -7107,16 +8802,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "S (2026-04-30)",
-    "allclash": "A (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign B / Tower S / NC S+ / CR A / TR B)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) S, AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS.",
    "gameId": 73
   },
   {
@@ -7146,17 +8850,22 @@
     "towers"
    ],
    "tiers": {
-    "overall": "A",
-    "pve": "S+",
-    "pvp": "S+"
+    "overall": "A"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
-    "pocketgamer": "PvE SS, PvP SS",
+    "pocketgamer": "General SS, PvE SS, PvP SS (Dec 4, 2026)",
     "driffle": "A (support / utility)",
-    "allclash": "A (live list, Oct 2026)",
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower A / NC S+ / CR A+ / TR C)",
     "redditusage": "A usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Mauler ('Hook of the Wastes'). afk.guide's v1.198 snippet lists Talimar as a new hero (~2026-07). Pocket Gamer rates Talimar top tier in PvE and PvP, Driffle only A.",
    "gameId": 227
@@ -7185,16 +8894,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S / CR S / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General A, PvE S, PvP A, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) A.",
    "gameId": 154
   },
   {
@@ -7221,15 +8940,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: B-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Celestial. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Celestial guide v1.197: B-tier, AllClash C+).",
+   "tierNote": "Celestial. Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 142
   },
   {
@@ -7256,15 +8984,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign B / Tower S / NC C / CR B / TR C)",
+    "pocketgamer": "General SS, PvE SS, PvP SS, Bosses D (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) SS.",
    "gameId": 28
   },
   {
@@ -7291,14 +9029,22 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "nightmare-corridor": "A",
+    "cursed-realm": "A",
+    "twisted-realm": "B"
    },
    "raw": {
     "afkguide": "Draconis guide v1.191: A-tier",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "B usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower DF S / NC A+ / CR A / TR B+)",
+    "redditusage": "B usage (Oct 2026)",
+    "pocketgamer": "General SS (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Draconis.",
    "gameId": 235
@@ -7327,15 +9073,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: B-tier (event-only)",
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S / NC B+ / CR B / TR C+)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "One Punch Man collab hero. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Dimensional guide v1.190: B-tier, AllClash A).",
+   "tierNote": "One Punch Man collab hero. Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 237
   },
   {
@@ -7375,10 +9131,18 @@
     "pvp"
    ],
    "tiers": {
-    "overall": "S"
+    "overall": "S",
+    "pve": "S+",
+    "boss": "S+"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "S+",
+    "twisted-realm": "B"
    },
    "raw": {
-    "allclash": "S (live list, Oct 2026)",
+    "allclash": "S (Dec 3, 2026; Campaign S+ / Tower DF S+ / NC S+ / CR S+ / TR B)",
     "redditusage": "S usage (Oct 2026)"
    },
    "consensus": "single-source",
@@ -7412,13 +9176,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C.",
    "gameId": 113
   },
   {
@@ -7445,15 +9216,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "D",
+    "pve": "C",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General D, PvE D, PvP D, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "trend": "falling",
+   "tierNote": "Overall moved from C to D on 2026-12-05 (AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) D).",
    "gameId": 45
   },
   {
@@ -7480,15 +9261,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower B / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) B.",
    "gameId": 91
   },
   {
@@ -7517,9 +9307,16 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
-    "pocketgamer": "General C",
-    "allclash": "C+ (live list, Oct 2026)"
+    "pocketgamer": "General C, PvE C, PvP C, Bosses C (Dec 4, 2026)",
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A+ / NC C / CR C / TR C)"
    },
    "consensus": "strong",
    "trend": null,
@@ -7551,16 +9348,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S+",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Graveborn guide: A-tier",
     "mobigg": "S+? (tentative)",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S+ / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE SS, PvP S, Bosses D (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Base Thoran. The Awakened form is S. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Graveborn guide: A-tier, AllClash B+).",
+   "tierNote": "Base Thoran. The Awakened form is S. Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 32
   },
   {
@@ -7587,15 +9394,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE A, PvP S, Bosses B (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 70
   },
   {
@@ -7624,13 +9440,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "afkguide": "Celestial guide v1.197: F-tier",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General A, PvE S, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Not worth investing in. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Celestial guide v1.197: F-tier, AllClash C).",
+   "tierNote": "Not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) A.",
    "gameId": 114
   },
   {
@@ -7657,15 +9481,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower B / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE B, PvP B, Bosses B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) B.",
    "gameId": 88
   },
   {
@@ -7692,15 +9525,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower A+ / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP A, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) S.",
    "gameId": 122
   },
   {
@@ -7727,15 +9569,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S",
+    "boss": "S"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "S+",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign A+ / Tower S / NC S / CR S+ / TR C)",
+    "pocketgamer": "General S, PvE SS, PvP A, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash A+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 164
   },
   {
@@ -7762,14 +9614,23 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "boss": "B"
+   },
+   "modeTiers": {
+    "campaign": "A",
+    "kings-tower": "A",
+    "nightmare-corridor": "S+",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
-    "allclash": "A (live list, Oct 2026)"
+    "allclash": "A (Dec 3, 2026; Campaign A / Tower A / NC S+ / CR B+ / TR C)",
+    "pocketgamer": "General S (Dec 4, 2026)"
    },
-   "consensus": "single-source",
+   "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: AllClash A.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S.",
    "gameId": 249
   },
   {
@@ -7798,14 +9659,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
-    "pocketgamer": "General C",
+    "pocketgamer": "General C, PvE C, PvP C, Bosses B (Dec 4, 2026)",
     "afkguide": "Dimensional guide v1.190: F-tier (do not invest past SI 10/20)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign B / Tower C / NC C / CR C / TR C)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Not worth investing in. Overall updated 2026-10-24 to C from the newest lists (Pocket Gamer General C, afk.guide (Jun) Dimensional guide v1.190: F-tier, AllClash C).",
+   "tierNote": "Not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) C.",
    "gameId": 86
   },
   {
@@ -7834,13 +9702,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General C, PvE C, PvP C, Bosses D (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) C.",
    "gameId": 42
   },
   {
@@ -7868,17 +9744,23 @@
    "modes": [],
    "tiers": {
     "overall": "B",
-    "pvp": "S",
-    "boss": "S"
+    "pve": "A",
+    "pvp": "S"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
-    "pocketgamer": "PvP S, Bosses S ('Ashlight Sentinel')",
+    "pocketgamer": "General S, PvE A, PvP S, Bosses S (Dec 4, 2026)",
     "afkguide": "Draconis guide v1.191: C-tier",
-    "allclash": "B+ (live list, Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign B / Tower DF S+ / NC C / CR B+ / TR B)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Sources split by three tiers: S in Pocket Gamer's PvP and boss lists, C as an afk.guide investment. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Draconis guide v1.191: C-tier, AllClash B+).",
+   "tierNote": "Sources split by three tiers: S in Pocket Gamer's PvP and boss lists, C as an afk.guide investment. Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 222
   },
   {
@@ -7920,8 +9802,15 @@
     "pve": "S",
     "boss": "B"
    },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
+   },
    "raw": {
-    "allclash": "A (live list, Oct 2026)",
+    "allclash": "A (Dec 3, 2026; Campaign S / Tower S / NC B+ / CR B+ / TR C+)",
     "driffle": "A (tank / frontline)",
     "redditusage": "D usage (Oct 2026)"
    },
@@ -7954,16 +9843,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S+",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: B-tier",
-    "allclash": "A+ (live list, Oct 2026)",
-    "redditusage": "D usage (Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S+ / NC S / CR A+ / TR C)",
+    "redditusage": "D usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Celestial. Overall updated 2026-10-24 to A from the newest lists (afk.guide (Jun) Celestial guide v1.197: B-tier, AllClash A+).",
+   "tierNote": "Celestial. Rated 2026-12-05 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S.",
    "gameId": 151
   },
   {
@@ -7992,13 +9890,20 @@
    "tiers": {
     "overall": "S+"
    },
+   "modeTiers": {
+    "campaign": "S+",
+    "nightmare-corridor": "A",
+    "cursed-realm": "S+",
+    "twisted-realm": "S+"
+   },
    "raw": {
-    "allclash": "S+ (live list, Oct 2026)",
+    "allclash": "S+ (Dec 3, 2026; Campaign S+ / Tower DF S+ / NC A / CR S+ / TR S+)",
     "driffle": "S+",
     "afkguide": "Draconis guide v1.191: A-tier",
-    "redditusage": "S usage (Oct 2026)"
+    "redditusage": "S usage (Oct 2026)",
+    "pocketgamer": "General SS, PvE SS, PvP S (Dec 4, 2026)"
    },
-   "consensus": "mixed",
+   "consensus": "strong",
    "trend": null,
    "tierNote": "Three 2026 lists put her at S+, but afk.guide's Draconis investment guide (Apr 2026) has her at A.",
    "gameId": 216
@@ -8027,15 +9932,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "B",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A / NC C / CR B / TR C)",
+    "pocketgamer": "General B, PvE B, PvP B (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) B.",
    "gameId": 176
   },
   {
@@ -8062,15 +9976,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "S",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "driffle": "S (DPS / damage support)",
-    "allclash": "A+ (live list, Oct 2026)"
+    "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC S / CR A+ / TR C)",
+    "pocketgamer": "General S and A (listed twice) (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "DPS / damage support. Overall updated 2026-10-24 to A from the newest lists (Driffle S, AllClash A+).",
+   "tierNote": "DPS / damage support. Rated 2026-12-05 from AllClash (Dec 3) A+, Pocket Gamer (Dec 4) S and A (listed twice) and Driffle (Oct) S.",
    "gameId": 193
   },
   {
@@ -8097,15 +10020,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "A"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "A",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "C (2026-04-30)",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign C / Tower A / NC C / CR C / TR C)",
+    "pocketgamer": "General B, PvE A, PvP C, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) C, AllClash C+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) B.",
    "gameId": 35
   },
   {
@@ -8134,13 +10066,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C.",
    "gameId": 135
   },
   {
@@ -8169,13 +10108,20 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C.",
    "gameId": 110
   },
   {
@@ -8202,15 +10148,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "C"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "A",
+    "cursed-realm": "B",
+    "twisted-realm": "B"
    },
    "raw": {
     "pockettactics": "B (2026-04-30)",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign C / Tower B / NC A+ / CR B / TR B)",
+    "pocketgamer": "General S and A (listed twice), PvE S and A (listed twice), PvP B, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) B, AllClash B.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) S and A (listed twice).",
    "gameId": 43
   },
   {
@@ -8237,17 +10192,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "B",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "D",
     "afkguide": "Celestial guide v1.197: F-tier",
-    "allclash": "C (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower B / NC C / CR C / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE S, PvP SS, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Not worth investing in. Overall updated 2026-10-24 to C from the newest lists (Pocket Tactics (Apr) D, afk.guide (Jun) Celestial guide v1.197: F-tier, AllClash C).",
+   "tierNote": "Not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) S.",
    "gameId": 84
   },
   {
@@ -8274,15 +10238,24 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "C"
+    "overall": "C",
+    "pve": "B"
+   },
+   "modeTiers": {
+    "campaign": "B",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "A",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Dimensional guide v1.190: D-tier",
-    "allclash": "C+ (live list, Oct 2026)"
+    "allclash": "C+ (Dec 3, 2026; Campaign B / Tower C / NC C / CR A / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Dimensional. Overall updated 2026-10-24 to C from the newest lists (afk.guide (Jun) Dimensional guide v1.190: D-tier, AllClash C+).",
+   "tierNote": "Dimensional. Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) S.",
    "gameId": 145
   },
   {
@@ -8309,15 +10282,25 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S",
+    "kings-tower": "S",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "afkguide": "Celestial guide v1.197: D-tier",
-    "allclash": "B (live list, Oct 2026)"
+    "allclash": "B (Dec 3, 2026; Campaign S / Tower S / NC C / CR C / TR C)",
+    "pocketgamer": "General SS and S (listed twice), PvE SS and S (listed twice), PvP SS, Bosses SS and A (listed twice) (Dec 4, 2026)"
    },
-   "consensus": "mixed",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Celestial. Overall updated 2026-10-24 to B from the newest lists (afk.guide (Jun) Celestial guide v1.197: D-tier, AllClash B).",
+   "tierNote": "Celestial. Rated 2026-12-05 from AllClash (Dec 3) B and Pocket Gamer (Dec 4) SS and S (listed twice).",
    "gameId": 96
   },
   {
@@ -8346,13 +10329,21 @@
    "tiers": {
     "overall": "C"
    },
+   "modeTiers": {
+    "campaign": "C",
+    "kings-tower": "C",
+    "nightmare-corridor": "C",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
+   },
    "raw": {
     "pockettactics": "D (2026-04-30)",
-    "allclash": "C (live list, Oct 2026)"
+    "allclash": "C (Dec 3, 2026; Campaign C / Tower C / NC C / CR C / TR C)",
+    "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) D, AllClash C.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) C and Pocket Gamer (Dec 4) S.",
    "gameId": 117
   },
   {
@@ -8382,13 +10373,20 @@
     "overall": "A",
     "pve": "S+"
    },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S+",
+    "nightmare-corridor": "B",
+    "cursed-realm": "A",
+    "twisted-realm": "A"
+   },
    "raw": {
-    "pocketgamer": "PvE SS",
+    "pocketgamer": "General SS, PvE SS (Dec 4, 2026)",
     "afkguide": "Celestial guide v1.197: A-tier",
-    "allclash": "A+ (live list, Oct 2026)",
+    "allclash": "A+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC B / CR A+ / TR A)",
     "redditusage": "C usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
    "tierNote": "Strong in PvE (AoE). Mid-priority as an investment.",
    "gameId": 209
@@ -8417,16 +10415,26 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "B"
+    "overall": "B",
+    "pve": "S",
+    "boss": "C"
+   },
+   "modeTiers": {
+    "campaign": "S+",
+    "kings-tower": "S",
+    "nightmare-corridor": "B",
+    "cursed-realm": "C",
+    "twisted-realm": "C"
    },
    "raw": {
     "pockettactics": "A (2026-04-30)",
-    "allclash": "B+ (live list, Oct 2026)",
-    "redditusage": "F usage (Oct 2026)"
+    "allclash": "B+ (Dec 3, 2026; Campaign S+ / Tower S / NC B / CR C / TR C)",
+    "redditusage": "F usage (Oct 2026)",
+    "pocketgamer": "General S, PvE A, PvP SS, Bosses A (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "mixed",
    "trend": null,
-   "tierNote": "Added 2026-10-24 from the newest lists: Pocket Tactics (Apr) A, AllClash B+.",
+   "tierNote": "Rated 2026-12-05 from AllClash (Dec 3) B+ and Pocket Gamer (Dec 4) S.",
    "gameId": 64
   }
  ]

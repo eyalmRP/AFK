@@ -74,6 +74,13 @@ for (const m of modesFile.modes) {
   if (!m.builderOnly && !(m.ai || []).length) warn.push(`mode ${m.id}: no AI analysis`);
   for (const t of m.ai || []) if (!t.reviewed) warn.push(`mode ${m.id}: AI team "${t.name}" not reviewed`);
 }
+// Per-mode grades (one source's grade for one exact mode).
+for (const h of heroesFile.heroes) {
+  for (const [k, v] of Object.entries(h.modeTiers || {})) {
+    if (!modeIds.has(k)) err(`${h.id}: modeTiers has unknown mode "${k}"`);
+    if (!TIERS.has(v)) err(`${h.id}: bad modeTiers ${k} tier ${v}`);
+  }
+}
 for (const side of ['community', 'ai']) (modesFile.combos?.[side] || []).forEach((c, i) => c.heroes.forEach((id) => known(id, `combo ${side}[${i}]`)));
 for (const a of modesFile.pvpArchetypes || []) [...(a.core || []), ...(a.counteredBy || [])].forEach((id) => known(id, `archetype ${a.name}`));
 // Team-vs-team results: who the source says beats a lineup. Each needs a source.
