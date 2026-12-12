@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05",
+ "asOf": "2026-12-12",
  "count": 232,
  "heroes": [
   {
@@ -323,7 +323,7 @@
     "pocketgamer": "General B, PvE B, PvP B, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Overall moved from A to B on 2026-12-05 (AllClash (Dec 3) A and Pocket Gamer (Dec 4) B).",
    "gameId": 137
   },
@@ -412,7 +412,7 @@
     "allclash": "A (Dec 3, 2026; Campaign B / Tower S / NC S / CR B / TR B)"
    },
    "consensus": "mixed",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Overall moved from A to C on 2026-12-05 (AllClash (Dec 3) A and Pocket Gamer (Dec 4) C).",
    "gameId": 47
   },
@@ -646,7 +646,7 @@
     "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "rising",
+   "trend": null,
    "tierNote": "Control and debuffs, with decent boss damage. Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) A+, Pocket Gamer (Dec 4) S and Driffle (Oct) S).",
    "gameId": 179
   },
@@ -923,7 +923,7 @@
     "pocketgamer": "General SS, PvE SS, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "mixed",
-   "trend": "rising",
+   "trend": null,
    "tierNote": "Awakened burst mage and the second Awakened build priority after Envydiel. Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) A+, Pocket Gamer (Dec 4) SS and Driffle (Oct) S).",
    "gameId": 153
   },
@@ -1503,7 +1503,7 @@
     "pocketgamer": "General S, PvE S, PvP S, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Top healer and support. Base Solise is a D (Pocket Tactics). Overall moved from S+ to S on 2026-12-05 (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) S).",
    "gameId": 143
   },
@@ -2792,7 +2792,7 @@
     "allclash": "A (Dec 3, 2026; Campaign C / Tower A+ / NC S / CR A+ / TR S)"
    },
    "consensus": "strong",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Overall moved from A to B on 2026-12-05 (AllClash (Dec 3) A and Pocket Gamer (Dec 4) B).",
    "gameId": 4
   },
@@ -4258,7 +4258,7 @@
     "pocketgamer": "General A, PvE S, PvP A, Bosses A (Dec 4, 2026)"
    },
    "consensus": "mixed",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Buffer who is strong in boss content and has some PvP use. Driffle's placement was unclear ('close behind' its S+ group), so it is not counted. Overall moved from S+ to A on 2026-12-05 (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) A).",
    "gameId": 171
   },
@@ -4445,7 +4445,7 @@
     "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "rising",
+   "trend": null,
    "tierNote": "Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) S and Pocket Gamer (Dec 4) S).",
    "gameId": 256
   },
@@ -5231,7 +5231,7 @@
    "type": "Agility",
    "release": "2025-11",
    "awakened": false,
-   "isNew": true,
+   "isNew": false,
    "img": "img/heroes/lethos.webp",
    "roles": [
     "sustained-dps",
@@ -7018,7 +7018,7 @@
     "pocketgamer": "General D, PvE C, PvP D, Bosses C (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Overall moved from C to D on 2026-12-05 (AllClash (Dec 3) C and Pocket Gamer (Dec 4) D).",
    "gameId": 72
   },
@@ -7333,7 +7333,7 @@
     "pocketgamer": "General B, PvE B, PvP B, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Overall moved from A to B on 2026-12-05 (AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) B).",
    "gameId": 34
   },
@@ -8097,7 +8097,7 @@
     "pocketgamer": "General D, PvE C, PvP D, Bosses D (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Overall moved from C to D on 2026-12-05 (AllClash (Dec 3) C and Pocket Gamer (Dec 4) D).",
    "gameId": 46
   },
@@ -9233,7 +9233,7 @@
     "pocketgamer": "General D, PvE D, PvP D, Bosses A (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": "falling",
+   "trend": null,
    "tierNote": "Overall moved from C to D on 2026-12-05 (AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) D).",
    "gameId": 45
   },
