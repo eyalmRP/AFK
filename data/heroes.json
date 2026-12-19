@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-12",
- "count": 232,
+ "asOf": "2026-12-19",
+ "count": 234,
  "heroes": [
   {
    "id": "adrian-elyse",
@@ -95,6 +95,50 @@
    "trend": null,
    "tierNote": "Overlord collab hero, now not worth investing in. Rated 2026-12-05 from AllClash (Dec 3) C+ and Pocket Gamer (Dec 4) A.",
    "gameId": 98
+  },
+  {
+   "id": "ais-wallenstein",
+   "name": "Ais Wallenstein",
+   "title": "Sword Princess",
+   "faction": "Dimensional",
+   "class": "Ranger",
+   "type": "Agility",
+   "release": "2026-12",
+   "awakened": false,
+   "isNew": true,
+   "img": "img/heroes/ais-wallenstein.webp",
+   "roles": [
+    "sustained-dps",
+    "burst"
+   ],
+   "position": "back",
+   "kit": "DanMachi crossover hero (patch 1.209). Skills named in AFK Global's patch summary: Lil Rafaga, Ariel, Phantom Thrust and Raging Gale. The live version cut some Lil Rafaga and Ariel damage and raised Phantom Thrust and Raging Gale damage compared with the test server. An early Discord analysis calls her a high-damage boss carry with almost no survivability. Game role tags: continuous damage and burst. Skill text not read yet.",
+   "kitConfidence": "low",
+   "synergies": [
+    {
+     "id": "hestia",
+     "why": "Hestia's skills treat Ais differently when both are in the team (AFK Global, search summary)"
+    }
+   ],
+   "counters": [],
+   "counteredBy": [],
+   "investment": {
+    "si": 30,
+    "furniture": 9,
+    "note": "AllClash's build page (via search summaries): SI +30, 9/9 furniture, E60 (E68 max), and no engraving needed for a minimal build."
+   },
+   "modes": [],
+   "tiers": {
+    "overall": "A"
+   },
+   "modeTiers": {},
+   "raw": {
+    "allclash": "A+ overall (about Dec 18, 2026; search summaries only, page blocked; its build page reportedly gives Campaign S+ / Tower S+ / NC B+ / CR S, not used until confirmed)"
+   },
+   "consensus": "single-source",
+   "trend": null,
+   "tierNote": "Dimensional Ranger from the DanMachi crossover (patch 1.209, event from Dec 16, 2026; Limited-Time Exchange). Provisional: AllClash rates her A+, but its page blocked the update and the grade comes from search summaries, so mode grades are left out. Pocket Gamer (Dec 4) does not list her yet. Early community analysis sees her as a strong boss carry.",
+   "gameId": 263
   },
   {
    "id": "alaro",
@@ -263,7 +307,8 @@
    "modes": [],
    "tiers": {
     "overall": "A",
-    "pve": "S"
+    "pve": "S",
+    "boss": "B"
    },
    "modeTiers": {
     "campaign": "S+",
@@ -280,7 +325,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "DPS/utility hero. AllClash commenters call her one of the newer heroes. Rated 2026-12-05 from AllClash (Dec 3) A+, Pocket Gamer (Dec 4) A and Driffle (Oct) S.",
+   "tierNote": "DPS/utility hero. AllClash commenters call her one of the newer heroes. Rated 2026-12-19 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) A; Driffle's October S no longer counts.",
    "gameId": 220
   },
   {
@@ -630,7 +675,9 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S"
+    "overall": "A",
+    "pve": "S",
+    "pvp": "S"
    },
    "modeTiers": {
     "campaign": "S",
@@ -646,8 +693,8 @@
     "pocketgamer": "General S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Control and debuffs, with decent boss damage. Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) A+, Pocket Gamer (Dec 4) S and Driffle (Oct) S).",
+   "trend": "falling",
+   "tierNote": "Control and debuffs, with decent boss damage. Overall moved from S to A on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S).",
    "gameId": 179
   },
   {
@@ -812,8 +859,8 @@
     "dream/other"
    ],
    "tiers": {
-    "overall": "S+",
-    "pve": "S"
+    "overall": "S",
+    "pvp": "S+"
    },
    "modeTiers": {
     "campaign": "S",
@@ -831,8 +878,8 @@
     "pocketgamer": "General S, PvE S, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Awakened Celestial carry. Strong in Nightmare Corridor bosses and used in PvP. One of the core Awakened priorities.",
+   "trend": "falling",
+   "tierNote": "Awakened Celestial carry. Strong in Nightmare Corridor bosses and used in PvP. One of the core Awakened priorities. Overall moved from S+ to S on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) S).",
    "gameId": 161
   },
   {
@@ -862,7 +909,8 @@
    },
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "S+",
+    "pve": "S"
    },
    "modeTiers": {
     "campaign": "S",
@@ -876,9 +924,9 @@
     "driffle": "S+",
     "pockettactics": "SS"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Awakened DPS. S+ on AllClash (Dec 3) and Driffle; Pocket Gamer's list leaves the Awakened form out. Base Baden is a C.",
+   "tierNote": "Awakened DPS. AllClash (Dec 3) S+ is the only current grade: Pocket Gamer's list leaves the Awakened form out, and Driffle's October S+ is now outside the two-month window. Base Baden is a C.",
    "gameId": 148
   },
   {
@@ -905,8 +953,10 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S",
-    "pve": "S+"
+    "overall": "A",
+    "pve": "S+",
+    "pvp": "S",
+    "boss": "B"
    },
    "modeTiers": {
     "campaign": "S+",
@@ -923,8 +973,8 @@
     "pocketgamer": "General SS, PvE SS, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "mixed",
-   "trend": null,
-   "tierNote": "Awakened burst mage and the second Awakened build priority after Envydiel. Overall moved from A to S on 2026-12-05 (AllClash (Dec 3) A+, Pocket Gamer (Dec 4) SS and Driffle (Oct) S).",
+   "trend": "falling",
+   "tierNote": "Awakened burst mage and the second Awakened build priority after Envydiel. Overall moved from S to A on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS).",
    "gameId": 153
   },
   {
@@ -1753,7 +1803,8 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S+"
    },
    "modeTiers": {
     "campaign": "A",
@@ -1770,7 +1821,7 @@
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Draconis buffer usable in every mode.",
+   "tierNote": "Draconis buffer usable in every mode. Rated 2026-12-19 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS; Driffle's October A no longer counts.",
    "gameId": 231
   },
   {
@@ -2108,7 +2159,9 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "S",
+    "pve": "S+",
+    "pvp": "S+"
    },
    "modeTiers": {
     "campaign": "S+",
@@ -2124,8 +2177,8 @@
     "allclash": "S+ (Dec 3, 2026; Campaign S+ / Tower S+ / NC S+ / CR S+ / TR B)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Solo Leveling collab DPS, paired with Sung Jinwoo in Cursed Realm. afk.guide ranks her a tier below him.",
+   "trend": "falling",
+   "tierNote": "Solo Leveling collab DPS, paired with Sung Jinwoo in Cursed Realm. afk.guide ranks her a tier below him. Overall moved from S+ to S on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) S).",
    "gameId": 225
   },
   {
@@ -2215,7 +2268,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Celestial buffer, one of the strongest in the game. Still a top Celestial ascension priority.",
+   "tierNote": "Celestial buffer, one of the strongest in the game. Still a top Celestial ascension priority. Rated 2026-12-19 from AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) SS; Driffle's October S+ no longer counts.",
    "gameId": 163
   },
   {
@@ -2686,7 +2739,10 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "A",
+    "pve": "S+",
+    "pvp": "S+",
+    "boss": "S+"
    },
    "modeTiers": {
     "campaign": "S+",
@@ -2704,8 +2760,8 @@
     "pocketgamer": "General A, PvE A, PvP S, Bosses C (Dec 4, 2026)"
    },
    "consensus": "mixed",
-   "trend": null,
-   "tierNote": "Awakened Hypogean DPS ('Venomous Desire', added v1.163, ~2025). Clears every mode without relying on the ultimate. Top Awakened build priority (AllClash).",
+   "trend": "falling",
+   "tierNote": "Awakened Hypogean DPS ('Venomous Desire', added v1.163, ~2025). Clears every mode without relying on the ultimate. Top Awakened build priority (AllClash). Overall moved from S+ to A on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) A).",
    "gameId": 214
   },
   {
@@ -3858,6 +3914,52 @@
    "gameId": 50
   },
   {
+   "id": "hestia",
+   "name": "Hestia",
+   "title": "Goddess of the Hearth",
+   "faction": "Dimensional",
+   "class": "Support",
+   "type": "Intelligence",
+   "release": "2026-12",
+   "awakened": false,
+   "isNew": true,
+   "img": "img/heroes/hestia.webp",
+   "roles": [
+    "buffer",
+    "debuffer",
+    "healer"
+   ],
+   "position": "back",
+   "kit": "DanMachi crossover hero (patch 1.209). From search summaries of AFK Global's hero page and community kit analyses, partly test-server values: her normal attacks keep healing the ally with the lowest health; her skills choose a partner ally to fight beside her (with extra effects when the partner is Ais), and the partner recovers Energy when Hestia gains Energy; a 'Battlefield Temperature' gauge summons her Celestial Hearth at 30 points. Community analyses also mention cheat death for herself and her partner and a permanent 30% enemy stat reduction that needs SI +30. Before launch her upgraded heal was cut from 35% to 25% of max health. Game role tags: buff and debuff.",
+   "kitConfidence": "low",
+   "synergies": [
+    {
+     "id": "ais-wallenstein",
+     "why": "Her skills treat Ais differently when both are in the team (AFK Global, search summary)"
+    }
+   ],
+   "counters": [],
+   "counteredBy": [],
+   "investment": {
+    "si": 30,
+    "furniture": 9,
+    "engrave": 60,
+    "note": "AllClash's build page (via search summaries): SI +40, 9/9 furniture, E60 (E67 max). Community kit analyses say SI +30 already keeps her 30% enemy stat reduction permanent."
+   },
+   "modes": [],
+   "tiers": {
+    "overall": "S+"
+   },
+   "modeTiers": {},
+   "raw": {
+    "allclash": "S+ overall (about Dec 18, 2026; search summaries only, page blocked; one summary gives Campaign S+ / Tower S+ / NC S+ / CR S+ / TR B+, another gives that row to Ais, so mode grades are not used)"
+   },
+   "consensus": "single-source",
+   "trend": null,
+   "tierNote": "Dimensional Support from the DanMachi crossover (patch 1.209, event from Dec 16, 2026; Limited-Time Exchange). Provisional: AllClash rates her S+, but its page blocked the update and the grade comes from search summaries, so mode grades are left out. Pocket Gamer (Dec 4) does not list her yet. An early Discord kit analysis recommends Ais over Hestia for most players.",
+   "gameId": 262
+  },
+  {
    "id": "hildwin",
    "name": "Hildwin",
    "title": "Crimson Sovereign",
@@ -3988,7 +4090,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Hypogean released in v1.192 (2026-04-21). Combines damage with debuffs and crowd control, and was S+ almost at once.",
+   "tierNote": "Hypogean released in v1.192 (2026-04-21). Combines damage with debuffs and crowd control, and was S+ almost at once. Rated 2026-12-19 from AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) SS; Driffle's October S+ no longer counts.",
    "gameId": 244
   },
   {
@@ -4102,9 +4204,8 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+",
-    "pve": "S",
-    "boss": "S"
+    "overall": "S",
+    "pvp": "S+"
    },
    "modeTiers": {
     "campaign": "S",
@@ -4122,8 +4223,8 @@
     "pocketgamer": "General S, PvE S, PvP SS, Bosses S (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Graveborn support who buffs damage and energy and lowers enemy protection. Included in Driffle's PvP team.",
+   "trend": "falling",
+   "tierNote": "Graveborn support who buffs damage and energy and lowers enemy protection. Included in Driffle's PvP team. Overall moved from S+ to S on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) S).",
    "gameId": 166
   },
   {
@@ -4347,7 +4448,7 @@
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Dimensional INT mage (v1.195, 2026-05-28). Pocket Gamer rates it much higher than the other two lists.",
+   "tierNote": "Dimensional INT mage (v1.195, 2026-05-28). Pocket Gamer rates it much higher than the other two lists. Rated 2026-12-19 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) SS; Driffle's October A no longer counts.",
    "gameId": 247
   },
   {
@@ -4374,7 +4475,8 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "S"
    },
    "modeTiers": {
     "campaign": "S+",
@@ -4391,7 +4493,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Draconis DPS/utility hero that needs heavy investment. AllClash lists Kaelon as a recent release.",
+   "tierNote": "Draconis DPS/utility hero that needs heavy investment. AllClash lists Kaelon as a recent release. Rated 2026-12-19 from AllClash (Dec 3) A and Pocket Gamer (Dec 4) S; Driffle's October A no longer counts.",
    "gameId": 226
   },
   {
@@ -5352,7 +5454,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Celestial carry who also heals and buffs energy, and works in every mode. Needs SI +30 to function.",
+   "tierNote": "Celestial carry who also heals and buffs energy, and works in every mode. Needs SI +30 to function. Rated 2026-12-19 from AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) SS; Driffle's October S+ no longer counts.",
    "gameId": 169
   },
   {
@@ -5442,7 +5544,7 @@
    },
    "consensus": "single-source",
    "trend": null,
-   "tierNote": "Hypogean boss damage. Also appears in Driffle's PvP team.",
+   "tierNote": "Hypogean boss damage. Also appears in Driffle's PvP team. Rated 2026-12-19 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) SS and S (listed twice, not counted); Driffle's October list no longer counts.",
    "gameId": 168
   },
   {
@@ -5626,9 +5728,9 @@
     "allclash": "A (Dec 3, 2026; Campaign A+ / Tower S / NC S / CR C / TR A+)",
     "redditusage": "B usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "A cheap buffer that already works at Elite ascension.",
+   "tierNote": "A cheap buffer that already works at Elite ascension. Rated 2026-12-19 from AllClash (Dec 3) A; Driffle's October A no longer counts.",
    "gameId": 215
   },
   {
@@ -6162,8 +6264,7 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A",
-    "boss": "S"
+    "overall": "A"
    },
    "modeTiers": {
     "campaign": "A",
@@ -6181,7 +6282,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Control / team support. Rated 2026-12-05 from AllClash (Dec 3) A+, Pocket Gamer (Dec 4) A and Driffle (Oct) S.",
+   "tierNote": "Control / team support. Rated 2026-12-19 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) A; Driffle's October S no longer counts.",
    "gameId": 200
   },
   {
@@ -7069,7 +7170,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Lightbearer buffer that AllClash calls the best support in the game. Rated S+ by every source in every mode except end-game Campaign.",
+   "tierNote": "Lightbearer buffer that AllClash calls the best support in the game. Rated S+ by every source in every mode except end-game Campaign. Rated 2026-12-19 from AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) SS; Driffle's October S+ no longer counts.",
    "gameId": 150
   },
   {
@@ -7226,7 +7327,8 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A"
+    "overall": "A",
+    "pve": "B"
    },
    "modeTiers": {
     "campaign": "B",
@@ -7240,9 +7342,9 @@
     "afkguide": "Draconis guide v1.191: D-tier",
     "pocketgamer": "General S and A (listed twice) (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Draconis control/support hero. The two newer lists have Pulina at A. afk.guide's April guide had Pulina at D.",
+   "tierNote": "Draconis control/support hero. AllClash (Dec 3) A is the only current grade: Pocket Gamer (Dec 4) lists Pulina twice (S and A), which is not counted, and Driffle's October A is now outside the two-month window. afk.guide's April guide had Pulina at D.",
    "gameId": 188
   },
   {
@@ -7629,9 +7731,7 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "A",
-    "pve": "S",
-    "boss": "S"
+    "overall": "A"
    },
    "modeTiers": {
     "campaign": "S",
@@ -7648,7 +7748,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "TenSura collab Dimensional hybrid.",
+   "tierNote": "TenSura collab Dimensional hybrid. Rated 2026-12-19 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) A; Driffle's October S no longer counts.",
    "gameId": 195
   },
   {
@@ -7718,8 +7818,8 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+",
-    "pve": "S"
+    "overall": "S",
+    "pvp": "S+"
    },
    "modeTiers": {
     "campaign": "S",
@@ -7734,8 +7834,8 @@
     "pocketgamer": "General S, PvE S, PvP S, Bosses SS (Dec 4, 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Lightbearer support who feeds energy and damage to the main carry. A universal buffer.",
+   "trend": "falling",
+   "tierNote": "Lightbearer support who feeds energy and damage to the main carry. A universal buffer. Overall moved from S+ to S on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) S).",
    "gameId": 61
   },
   {
@@ -8757,7 +8857,9 @@
    "investment": null,
    "modes": [],
    "tiers": {
-    "overall": "S+"
+    "overall": "S",
+    "pve": "S+",
+    "pvp": "S+"
    },
    "modeTiers": {
     "campaign": "S+",
@@ -8774,8 +8876,8 @@
     "redditusage": "D usage (Oct 2026)"
    },
    "consensus": "strong",
-   "trend": null,
-   "tierNote": "Solo Leveling collab Dimensional DPS. Along with Cha Hae-In, a main damage dealer in Cursed Realm. Only obtainable in Dimensional events.",
+   "trend": "falling",
+   "tierNote": "Solo Leveling collab Dimensional DPS. Along with Cha Hae-In, a main damage dealer in Cursed Realm. Only obtainable in Dimensional events. Overall moved from S+ to S on 2026-12-19 when Driffle's October list left the two-month window (AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) S).",
    "gameId": 224
   },
   {
@@ -8867,7 +8969,7 @@
    },
    "consensus": "mixed",
    "trend": null,
-   "tierNote": "Mauler ('Hook of the Wastes'). afk.guide's v1.198 snippet lists Talimar as a new hero (~2026-07). Pocket Gamer rates Talimar top tier in PvE and PvP, Driffle only A.",
+   "tierNote": "Mauler ('Hook of the Wastes'). afk.guide's v1.198 snippet lists Talimar as a new hero (~2026-07). Pocket Gamer rates Talimar top tier in PvE and PvP; AllClash (Dec 3) A. Driffle's October A no longer counts.",
    "gameId": 227
   },
   {
@@ -9814,9 +9916,9 @@
     "driffle": "A (tank / frontline)",
     "redditusage": "D usage (Oct 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "Mauler tank (v1.201, 2026-08-25). Good free-to-play pick for Campaign and Towers, weak in boss modes.",
+   "tierNote": "Mauler tank (v1.201, 2026-08-25). Good free-to-play pick for Campaign and Towers, weak in boss modes. Rated 2026-12-19 from AllClash (Dec 3) A; Driffle's October A no longer counts.",
    "gameId": 254
   },
   {
@@ -9905,7 +10007,7 @@
    },
    "consensus": "strong",
    "trend": null,
-   "tierNote": "Three 2026 lists put her at S+, but afk.guide's Draconis investment guide (Apr 2026) has her at A.",
+   "tierNote": "Three 2026 lists put her at S+, but afk.guide's Draconis investment guide (Apr 2026) has her at A. Rated 2026-12-19 from AllClash (Dec 3) S+ and Pocket Gamer (Dec 4) SS; Driffle's October S+ no longer counts.",
    "gameId": 216
   },
   {
@@ -9991,9 +10093,9 @@
     "allclash": "A+ (Dec 3, 2026; Campaign S / Tower S / NC S / CR A+ / TR C)",
     "pocketgamer": "General S and A (listed twice) (Dec 4, 2026)"
    },
-   "consensus": "strong",
+   "consensus": "single-source",
    "trend": null,
-   "tierNote": "DPS / damage support. Rated 2026-12-05 from AllClash (Dec 3) A+, Pocket Gamer (Dec 4) S and A (listed twice) and Driffle (Oct) S.",
+   "tierNote": "DPS / damage support. Rated 2026-12-19 from AllClash (Dec 3) A+ and Pocket Gamer (Dec 4) S and A (listed twice, not counted); Driffle's October S no longer counts.",
    "gameId": 193
   },
   {
